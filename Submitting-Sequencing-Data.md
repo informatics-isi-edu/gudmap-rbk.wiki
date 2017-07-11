@@ -1,0 +1,94 @@
+<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
+
+## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
+
+### 0. Join the `kidney-writers` group. 
+* Send an email request to [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org). After you are approved, an invitation to join the `kidney-writers` group will be emailed to you via Globus (the authentication system we use). 
+
+Note: When you click the invite link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
+
+### 1. Create metadata using data explorer
+* [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study)
+* On the detail page of the study, click `Add` on top of the `Sample` table to add new samples. 
+* On the detail page of the sample, click `Add` on top of the `Replicate` table to add new replicates. 
+
+### 2. Assay submission
+#### Submit files to the HUB using `rsync`, `scp`
+* Get an account with the hub. 
+  - Generate ssh keys. The instruction on how to generate ssh keys can be found [here](https://github.com/informatics-isi-edu/rbk-public/wiki/Access-our-server#generate-ssh-keys).
+  - Send an account creation request along with preferred userid and the public key (generated from the previous step) to help@rebuildingakidney.org.
+* Upload files to `data-staging.isrd.isi.edu`. Please follow the file naming convention below.
+  * To sync up a directory, use the `rsync` command. 
+```
+# Copy the directory <local_dir> to ~/<destination_dir>
+# rsync -rvz <local_dir> <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
+rsync -rvz /home/rbkcc/NPC_stability  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq
+
+# Copy all files under <local_dir> and place them under ~/<destination_dir>
+# rsync -rvz <local_dir>/* <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
+rsync -rvz /home/rbkcc/NPC_stability/*  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability
+
+# Copy files that fit a pattern such as *.bam from <local_dir> to ~/<destination_dir>
+# rsync -tvz <local_dir>/*.bam <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
+rsync -rvz /home/rbkcc/NPC_stability/*.bam  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability
+
+```
+
+  * To upload a particular file.  
+```
+# rsync -vz <local_path>/<original file> <userid>@data-staging.isrd.isi.edu:~/<userid>/<destination dir>/
+rsync -vz /home/rbkcc/mNPC_RNA_#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability/mNPC_RNA_#1.R1.fastq.gz
+
+```
+
+#### File naming convention
+`nraseq/<study_internal_id>/<sample_internal_id>_#<replicate_number>_<custom>.<file_extension>`
+
+where
+  - `<study_internal_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq`
+  - `<sample_internal_id>` is what is specified in the sample metadata e.g. `mNPC_RNA`
+  - `<replicate_number>` is the replicate number associated with the file e.g. `1`
+  - `<custom>` is other metadata associated with the file e.g. `sorted`
+  - `<file_extension>` is one of the following file extensions that we current supported
+
+|File Type | File Extension |
+|---|---|
+| F read fastq | `R1.fastq.gz` |
+| R read fastq | `R2.fastq.gz` |
+| Alignment bam | `bam` |
+| Positive regions | `bed` |
+| Visualization track | `bw` |
+| Expression value | `txt` |
+
+Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data explorer, the files will be uploaded and associated with the specified study, sample, and replicate. 
+
+
+#### Directory Structure
+```
+$userid
+  \- rnaseq
+    \- <study_internal_id>
+      \- <sample_internal_id>_#<replicate_number>_<custom>.R1.fastq.gz
+      \- <sample_internal_id>_#<replicate_number>_<custom>.R2.fastq.gz
+      \- <sample_internal_id>_#<replicate_number>_<custom>.bed
+      \- <sample_internal_id>_#<replicate_number>_<custom>.bw
+      \- <sample_internal_id>_#<replicate_number>_<custom>.txt
+    \- NPC_stability
+      \- mNPC_RNA_#1.R1.fastq.gz
+      \- mNPC_RNA_#1.R2.fastq.gz
+      \- mNPC_RNA_#1_sorted.bed
+      \- mNPC_RNA_#1_normalized_profile.bw
+      \- mNPC_RNA_#1.kpm.txt
+      \- ...
+    \- NPC_MARIS_RNASeq
+      \- ...
+  \- antibodies
+  \- gene_expression
+```
+
+### 3. Data Submission Dashboard
+|Lab | Asset type | To-date-total | To-date-pending | This-month-total | This-month-pending |
+|---|---|---|---|---|---|
+| Andrew McManhon | RNASeq-Study  | 3  | 0 | 1 | 0 |
+| Andrew McManhon | RNASeq-Sample | 35 | 2 | 2 | 2 |
+| Andrew McManhon | RNASeq-Files | 291 | 276 | 0 | 276 |

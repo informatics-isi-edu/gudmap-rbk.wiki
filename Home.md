@@ -1,1 +1,22 @@
-Welcome to the gudmap-rbk wiki!
+This is the home of public documentation for the GUDMAP/RBK Consortiums. If you find anything that needs correcting or have suggestions for more documentation, please send email to:
+
+- For GUDMAP: [help@mailman.gudmap.org](mailto:help@mailman.gudmap.org)
+- For RBK: [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
+
+
+## Submitting Data
+
+To use our self-curation tools to add or edit data, see:
+
+- [Submitting Sequencing Data](Submitting-Sequencing-Data)
+- [Submitting Protocol](Submitting-Protocols)
+- [Submitting Antibody Data](Submitting-Antibodies)
+- Submitting Cell Lines (Coming soon)
+
+Note that [you must have the correct access](Accessing-RBK-and-GUDMAP-Resources) before you are able to submit any data.
+
+## Access to Internal Resources
+
+If you need access to GUDMAP/RBK resources such as the ability to submit/curate data or access the Internal site, go to [Accessing GUDMAP and RBK Resources](Accessing-RBK-and-GUDMAP-Resources).
+
+
