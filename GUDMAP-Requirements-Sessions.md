@@ -148,4 +148,32 @@ Sunder and Jackie will be the contacts for future testing.
 
 ## Keast
 
-TBD
+Focus on nerves science/neuronal anatomy. Still contributing data from GUDMAP2 and then via the [SPARC](https://commonfund.nih.gov/sparc) program. Species is rat
+
+No rat ontology available.
+
+What kinds of searches do you perform on current site?
+Use the gene expression database to search gene of interest and look if there's gene expression profile. What is there on it? is gene expressed in urinary tract, etc?
+
+Janet notes some QC issues - in the last annual meeting there were discussions about whether to submit raw data or should it go through analysis. Thinks there should be some kind of validation of the data before uploaded to Hub.
+
+Data submission plans over next 6 months? Still finished GUDMAP2. Edinburgh has RNA-Seq. Waiting to send any further data to new Hub. Will be images of neurons and ganglia with description and numerical data. Excited that new Hub would be able to visualize the numerical data (histogram/plots)
+
+Uses current site:
+- Gene Expression Database
+- Educational tutorials (sometimes just to look up Theiler stages)
+- Protocols
+- Schematics are useful
+- Really liked the data reports and minutes available on internal site
+- Notes that QC page is only for in-situ (which was sole focus of gudmap1). It's lopsided not to have QC parameters for other data types.
+
+Age stage: whatever naming you use is fine as long as there's an easy way to look it up or map it.
+
+Comments on new site:
+- Really like homepage. Like the whitespace, clean
+- Issue with attributes in sidebar - useful ones hidden, some extraneous ones there (Date created), also seems short enough list to just display all attributes from the get go. (NOTE: Hub has deprecated this version of the sidebar - but are taking steps to make sure attributes listed in new version are logical to user).
+- Like the heatmap - easier to read (tho labels are hard to read). Didn't quite understand the 'x' and 'y' coordinates at first.
+- Usability note: immediately used eye/view icon as designed.
+- Would like to be able to see heatmap in search results.
+
+Contact for future testing: Janet, but Victoria will be data contact whenever there's information about data submissions.
