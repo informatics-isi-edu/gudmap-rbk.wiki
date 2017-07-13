@@ -90,7 +90,61 @@ Comments on old site (at the hour mark):
 
 ## Tissue Hub
 
-TBD
+Not a typical user - interaction with GUDMAP is mostly sending data on tissues delivered to spokes. To that point, Luke is working with Hub - sent 20 data elements proposed for describing the tissue. Samples are barcoded and ultimately want to link tissues with experiments (submitted data) that used them.
+
+Data submission by Tissue Hub:
+After sending sample to project (on Thursday) then send clinical information to the Hub (the following Friday or Monday). It's de-identified so don't think there are privacy issues but should verify that it can be publicly viewable.
+
+Had sent some 'dummy' data. Hub said it looked good but still waiting on policy issues. 
+
+How much data? depends on demand but generally send 0 - 7 samples a week.
+
+Sunny and Jackie - run kidney development labs - _do_ use the GUDMAP site, so they showed us how they use the site.
+
+What kinds of searches do you do?
+do a lot of rna-sequencing on different compartments of kidney. get a list of top candidate genes. i want to know if expressed in the cmopartment i'm interested in. look in microarray or rna-seq data. then look for where in the tissue it is by whole-mount or in-situ. 
+
+Go to "Gene Expression Database", type in gene of interest, and find the microarray analysis, click on kidney one, and see the expression profile. Go back and look at in-situ data.
+
+Use it in conjunction with eurexpress.org because it's the whole embryo - from one side to the other. In fact, excited about gudmap3 site because the interface looks close to eurexpress.org in the sense you can zoom in and out of high resolution images. note they liked the anatomical tree on that site that appears next to search results because it highlights anatomical regions where the gene is expressed.
+
+what searches would you like to do but haven't been able to do
+like to do batch genes - now it's one gene at a time. but may have ten candidate genes.
+
+give a list and it spat out - 8 of these genes are in the tissue of interest.
+
+if some way to store some of those searches in your own profile, would be good.
+
+hongsuda: we do have a way in the new site. you can bookmark using the 'permalink' and can go back to it.
+
+good - but still would be nice to have your recent searches, saved searches (doesn't have to be the results themselves), etc. and then share with grad students.
+
+also if we have a gene of interest look at how much sequencing data is in db and which tissue it's expressed in. in the current site, you access the info but it's cumberson - by sample or by series. but you just want to know is this present in what age stages?
+
+What system do you prefer for age stages? (sunder/jackie with mouse work)
+typically go by embryonic day. fine to use theiler stage but would be nice to have a simple link to the equivalence in embryonic day.
+
+Human age stage - we've been going back and forth between conceptual and gestational age. 
+Some sort of clarification on that on the website would be helpful. All the investigators want 'heel-toe' measurement.
+We provide conceptual or gestational AND heel-toe
+
+Sunder and Jackie will be submitting "small RNA" or microRNA. Looks like this is a new data type for the Hub.
+
+Comments on new site:
+- Antibody information is very useful
+- Eye icon on high rez image means something different than the "View" eye in search results.
+- Would like heat maps to show up in search results as they do on current website
+- Heatmaps look better on new site: easier to read and better laid out (labels are hard to read) - could add a legend and then use shorter terms in the labels.
+- Suggest youtube tutorials
+- homepage is fine. 
+- navigation should be closer to existing site (ie, Gene Expressions is not under Resources)
+- Data Browser links below seem fine except Mouse Strains don't fit under "Cell Lines" should maybe change to "Transgenic Lines"
+
+Side usability notes as they used new site:
+- Seemed to miss when pointing at the submenus in the navigation a couple of times
+- Did not recognize that the "eye" icon was what they should click to see the detail page for a record.
+
+Sunder and Jackie will be the contacts for future testing.
 
 ## Keast
 
