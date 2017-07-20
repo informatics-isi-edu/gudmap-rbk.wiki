@@ -3,9 +3,10 @@
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
 ### 0. Join the `kidney-writers` group. 
-* Send an email request to [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org). After you are approved, an invitation to join the `kidney-writers` group will be emailed to you via Globus (the authentication system we use). 
+* Join the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). 
+* When you click the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. 
+* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
 
-Note: When you click the invite link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
 
 ### 1. Create metadata using data explorer
 * [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study)
@@ -37,12 +38,12 @@ rsync -rvz /home/rbkcc/NPC_stability/*.bam  rbkcc@data-staging.isrd.isi.edu:~/rb
   * To upload a particular file.  
 ```
 # rsync -vz <local_path>/<original file> <userid>@data-staging.isrd.isi.edu:~/<userid>/<destination dir>/
-rsync -vz /home/rbkcc/mNPC_RNA_#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability/mNPC_RNA_#1.R1.fastq.gz
+rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability/mNPC_RNA#1.R1.fastq.gz
 
 ```
 
 #### File naming convention
-`nraseq/<study_internal_id>/<sample_internal_id>_#<replicate_number>_<custom>.<file_extension>`
+`rnaseq/<study_internal_id>/<sample_internal_id>#<replicate_number>_<custom>.<file_extension>`
 
 where
   - `<study_internal_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq`
@@ -68,17 +69,17 @@ Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_numbe
 $userid
   \- rnaseq
     \- <study_internal_id>
-      \- <sample_internal_id>_#<replicate_number>_<custom>.R1.fastq.gz
-      \- <sample_internal_id>_#<replicate_number>_<custom>.R2.fastq.gz
-      \- <sample_internal_id>_#<replicate_number>_<custom>.bed
-      \- <sample_internal_id>_#<replicate_number>_<custom>.bw
-      \- <sample_internal_id>_#<replicate_number>_<custom>.txt
+      \- <sample_internal_id>#<replicate_number>_<custom>.R1.fastq.gz
+      \- <sample_internal_id>#<replicate_number>_<custom>.R2.fastq.gz
+      \- <sample_internal_id>#<replicate_number>_<custom>.bed
+      \- <sample_internal_id>#<replicate_number>_<custom>.bw
+      \- <sample_internal_id>#<replicate_number>_<custom>.txt
     \- NPC_stability
-      \- mNPC_RNA_#1.R1.fastq.gz
-      \- mNPC_RNA_#1.R2.fastq.gz
-      \- mNPC_RNA_#1_sorted.bed
-      \- mNPC_RNA_#1_normalized_profile.bw
-      \- mNPC_RNA_#1.kpm.txt
+      \- mNPC_RNA#1.R1.fastq.gz
+      \- mNPC_RNA#1.R2.fastq.gz
+      \- mNPC_RNA#1_sorted.bed
+      \- mNPC_RNA#1_normalized_profile.bw
+      \- mNPC_RNA#1.kpm.txt
       \- ...
     \- NPC_MARIS_RNASeq
       \- ...
