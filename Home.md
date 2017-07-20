@@ -17,6 +17,6 @@ Note that [you must have the correct access](Accessing-RBK-and-GUDMAP-Resources)
 
 ## Access to Internal Resources
 
-If you need access to GUDMAP/RBK resources such as the ability to submit/curate data or access the Internal site, go to [Accessing GUDMAP and RBK Resources](Accessing-RBK-and-GUDMAP-Resources).
+If you need access to GUDMAP/RBK resources such as the ability to submit/curate data or access the Internal site, go to [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
 
