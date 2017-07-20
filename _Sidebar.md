@@ -8,7 +8,7 @@
 
 # Access
 * [Access our servers](Access-our-server)
-* [Accessing GUDMAP and RBK Resources](Accessing-RBK-and-GUDMAP-Resources)
+* [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources)
 
 # Data Model
 * [Data submission curation state diagram](Data-submission---curation-state-diagram)
