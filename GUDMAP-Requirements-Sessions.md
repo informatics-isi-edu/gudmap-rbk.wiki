@@ -5,6 +5,31 @@ This page will compile summaries of requirements/feedback from each group in Jul
 * [Tissue Hub](#tissue-hub)
 * [Keast](#keast)
 
+# Questions
+
+- Introduction: 
+  - We would like to focus on the data and functionality that you find useful to your research and  community. Please don't worry about whether its achievable. We will gather all the suggestions, evaluate the potential solutions and prioritize the work later.
+  - We are working on the new GUDMAP site that has a soft launch in November 2017, and is targeted to release in April 2018. 
+- Questions about data: 
+  - What kinds of information do you need for your research?
+  - What kinds of searches do you perform on genitourinary data?
+  - What kinds of searches would you like to perform that you may not be able to? 
+  - What are your data submission plans for the next six months?
+- Old GUDMAP site
+  - How often do you or your lab members use the old GUDMAP site? Every week, a few times a month, etc. 
+  - What do you usually use the site for? 
+  - What features do you like most about the current site? 
+  - What features do you wish to have improved?  
+- New GUDMAP site (if time permits)
+  - Are you familiar with the new site? Have you used the site? 
+  - Get general feedback on the static site
+  - Get feedback on the gene data. 
+    - What's missing on the main gene page. 
+    - What's missing on the individual gene detailed page. 
+    - Heatmap 
+  - If user plans to submit RNASeq data, introduce them to the RNASeq sample page containing metadata. 
+
+# Sessions
 ## Southard-Smith
 
 Tend to look for:
