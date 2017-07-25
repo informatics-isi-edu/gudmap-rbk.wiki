@@ -1,9 +1,10 @@
 This page will compile summaries of requirements/feedback from each group in July 2017.
-
+* [Questions](#questions)
 * [Southard-Smith](#southard-smith)
 * [Vezina](#vezina)
 * [Tissue Hub](#tissue-hub)
 * [Keast](#keast)
+* [Li](#li)
 
 # Questions
 
@@ -202,3 +203,54 @@ Comments on new site:
 - Would like to be able to see heatmap in search results.
 
 Contact for future testing: Janet, but Victoria will be data contact whenever there's information about data submissions.
+
+## Li
+
+Research focuses on morphogenesis of lower urinary tract and molecular basis of penile urethral tube formation.
+
+What info do you need for your research?
+
+- Expression data - especially want to know the sex of the organism after 14.5 embryonic days. Would like to see all expression data by sex and age stage, including protein expression, sutures, etc.
+- Enhancer data mapped to current genomic sequence (latest release) and updated automatically. 
+
+What kids of searches do you perform?
+Keyword search on gene. Not much by anatomical structure, but that could interesting in the future.
+
+What kinds of searches would you like to be able to perform but cannot now?
+Nothing really. Though it would be interesting to be able to do more specific searches on how pathways differed in stages.
+
+What are your data submission plans over the next 6 months?
+
+- already have images and video to submit now. 
+    - Videos: morphological transformations over developmental changes. Region of anatomy over time.
+    - Images: 3-D
+    - May be good for Education site
+- May have transcriptome data (rna-seq)
+- Some of the data may need to be embargoed.
+
+Old site: 
+
+Did you use the old site? How often?
+Not much. But if I did use it, I would generally go to the gene expression database.
+
+Another site I use: genepaint.org and use keyword search
+
+Putting on your 'researcher' hat (as opposed to this project's PI), what kind of information would you find useful?
+
+Cell type specificity for lower urinary tract. It's usually generalized, but there are 
+Any microarray, for specific cell types and tissues.
+
+Enhancers - regulatory element embedded in genome (DNA). Associated with specific genes. No standard naming. related to physical location. Range of addresses on a chromosome. Example of source for enhancer data is ENCODE.
+
+New site:
+Give us your impressions of the new homepage:
+- Full name in header is too long
+- Resource Links are too wordy - would like to see main category by itself as a bullet and then chunk the related links
+- Don't like new pages when navigating through data browser (chaise). End up with too many tabs.
+- Data: shows sex, which is good! liked external links.
+- Most people will be searching specifically for data for a particular hypothesis. what would _really_ help is by showing genes' association with other genes. For a given genes, who which genes are associated with it by functionality, disease, encoder protein, pathways, etc. Li will email a website where the Hub could find this information.
+- Gene search page - don't need list, just search box (ala google)
+- Gene detail page is fine
+- RNA-Seq example page - wanted metafile description (how the data was generated, etc). Hub pointed him to Sample Settings section and Li said that info would suffice.
+- Would like more of a dashboard summarizing available data in the browser. Hub showed him a dashboard in teh chaise navigation - he said that should be the front page.
+
