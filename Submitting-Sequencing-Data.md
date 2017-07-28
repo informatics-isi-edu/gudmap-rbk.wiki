@@ -10,8 +10,10 @@
 
 ### 1. Create metadata using data explorer
 * [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study)
-* On the detail page of the study, click `Add` on top of the `Sample` table to add new samples. 
+* On the detail page of the study, click `Add` on top of the `Sample` table to add new samples. If you don't see any table listed on the page, please click "Show All Related Records" at the upper right corner of the page.
+* On the detail page of the sample, click `Add` on top of the `Sample Settings` table to add the detail related to the data processing process. 
 * On the detail page of the sample, click `Add` on top of the `Replicate` table to add new replicates. 
+
 
 ### 2. Assay submission
 #### Submit files to the HUB using `rsync`, `scp`
