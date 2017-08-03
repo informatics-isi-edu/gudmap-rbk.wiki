@@ -5,6 +5,8 @@ This page will compile summaries of requirements/feedback from each group in Jul
 * [Tissue Hub](#tissue-hub)
 * [Keast](#keast)
 * [Li](#li)
+* [Mendelsohn](#mendelsohn)
+* [Cohn](#cohn)
 
 # Questions
 
@@ -253,4 +255,56 @@ Give us your impressions of the new homepage:
 - Gene detail page is fine
 - RNA-Seq example page - wanted metafile description (how the data was generated, etc). Hub pointed him to Sample Settings section and Li said that info would suffice.
 - Would like more of a dashboard summarizing available data in the browser. Hub showed him a dashboard in teh chaise navigation - he said that should be the front page.
+
+## Mendelsohn
+
+What kinds of information are you interested in?
+
+Is this gene expressed in this tissue on that day?
+
+What kinds of searches would you like to be able to perform that you can't already?
+
+* Boolean: E14 AND upk NOT cancer
+* Link to images from journals (ie Development)
+
+What are your data submission plans over the next 6 months?
+
+Immunohistochemical - 3 or 4 channels 
+50 images
+in-site - 10-20
+single-cell RNA-Seq and RNA-Seq mouse
+
+How do you use original site?
+Do use it - it's useful
+Don't love the way it's set up but you can get good info from it.
+
+Enter a search on a gene like upk1b.
+Looks bad and to type in a term, it has to be exactly right
+Then look at microarray, hover mouse and it tells you which structure, how much it's expressed there. Click on it to look at the distribution of the expression of the gene in different parts of the lower urinary tract timeline.
+
+Also look at images.
+
+What else would be good to show on the results page?
+MGI is the place that has everything. GEO annotations could be good.
+
+Pain points with current site?
+
+It's been so long I don't use the things that were driving me crazy anymore : )
+
+Some data could be better curated. Esp whole mount in situ hybridization data. 
+Would be nice for PIs to be able to flag content that needed curation or had an issue.
+
+Looking at gudmap3 beta:
+- Pretty cool
+- Slow going (cris: in chaise, there was a performance bug that's being worked out)
+- Like the look of it. Much better
+- Gene page - searched for a gene
+- Note: clicked on 'homo sapiens' to see more results - which doesn't take you to the details page. We asked why she clicked it = "Because it's blue and looks like a link". We pointed out the eye would take her to the details page but she didn't think that would be noticed by users. Needs a better, more obvious way to choose the details for that Gene.
+- Likes detail page - but couldn't see heatmap because of an ad-blocker extension she's using for Chrome (UBlockOrigin).
+- What else should be on the details page? Disease or OMIM 
+- don't need both 'antibody' and 'antibody test' path should be one or other (and maybe antibody test should read antibody validation)
+- Use 'Mouse Lines' instead of 'Alleles' (Allele makes you think of mutation)
+- Too many clicks: Had an issue with how far down you had to drill through some records to actually get to data. People want the data files asap. And downloadable data files should be higher up on page instead of scrolling through so much info to get to it.
+- .czi isn't a great format (nobody can't open it) - but there should be a thumbnail (screenshot) so you can have an idea of what's in it before you take trouble to download.
+- Metadata shown is good. But wouldn't put it on top - would put it below. Data you want people to click on should be on top. The way they presented the microarray in current gudmap search results, it immediately gives a sense of what's there.
 
