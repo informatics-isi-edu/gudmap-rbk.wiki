@@ -308,3 +308,42 @@ Looking at gudmap3 beta:
 - .czi isn't a great format (nobody can't open it) - but there should be a thumbnail (screenshot) so you can have an idea of what's in it before you take trouble to download.
 - Metadata shown is good. But wouldn't put it on top - would put it below. Data you want people to click on should be on top. The way they presented the microarray in current gudmap search results, it immediately gives a sense of what's there.
 
+## Cohn
+
+With Brooke and Emily Merton (data submitter)
+
+Typically curious where a gene is expressed
+
+Interested in in-situ hybridized, immunofluorescence
+
+Microarray is of limited to no use. 3D data will be useful at some point.
+
+Biggest issue is lack of data on gene expression. Shouldn't have to go to another site when GUDMAP is missing a expression data for a gene. But until that data is added to the gudmap site, could at least still show a result for that gene with links to where there is info on external resources: Allan Brain Atlas, Mouse Atlas, etc. Be a gateway. It should appear in the search results.
+
+Data submission plans - over next 6 months
+Unfortunately because of issues getting tissue, probably not in the next 6 months. But after that timeframe hope to provide:
+1. RNA-Seq
+2. histological data - sending slides to USC scanner and from there to the Hub (just like Andy's data)
+3. microCT data
+
+How would you typically search for data on original site?
+Search gene, see where expressed. Never use the Expression Profile column. look for expression images, in situ data. If no in-situ, may go to the array data to see where expressed.
+
+What I like about current site - covers our area of domain. expression raw data. gene expression patterns.
+
+Brooke searches differently - not by gene. Instead clicks on the microarray link in Database Statistics. Compares what's found in bladder with what's in urethra. Show all related genes and see which genes are common to both. Can do that in current gudmap but it's not intuitive.
+
+(Bluejeans issues - had to stop for a few minutes)
+
+Brooke: Wants to find part of the anatomy on a heatmap: anatomical region vs time point
+
+Marty says no one cares about the Database Statistics section of the current homepage. Too much distracting info.
+
+Checking out gudmap3 beta
+- Accessible info is better, more intuitive
+- Where's the search box? Want as few clicks as possible. Jump straight into a gene search.
+- Gene page - don't like it when it gives you results before you hit the button (auto-suggest/complete)
+- Gene detail page. Looks much better. nice! Likes external sources link.
+- Might want to discuss with PIs _if_ we want to link to external gene expression databases. Link to MGI might be enough.
+- When there's a heatmap (microarray) on a gene detail page, there should be metadata for it. Who it came from, which lab produced it, info about the experiment, etc. 
+- Brooke: on gene detail would like to know if there's a mouse model (mouse strain).
