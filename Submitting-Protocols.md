@@ -12,17 +12,16 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 - Starting within the Data Browser ([the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol)), make sure you are logged in (click "Log In").
 - In the navigation bar at the top of the page, click "Create", then "Protocol" and choose "Protocol" again. An empty Protocol Record appears.
 - Fill in the fields. Note that fields marked with a red asterisk are required. Text fields accept Markdown, a simple markup language used by GitHub and elsewhere. This allows you to add formatting to your text. For more information go to <https://guides.github.com/features/mastering-markdown/>.
-- When finished, scroll back to the top of the page and click "Submit Data". Your initial protocol record is created.
+- When finished, scroll back to the top of the page and click "**Submit Data**". Your initial protocol record is created.
 
 ### Base protocol fields:
 The protocol should have the following sections. You can take a look at [RBK Existing Protocols](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol) for examples.
-  * Title (*)
-  * Authors (First Name, Last Name, Email, Affiliation) (*)
-  * Abstract (*)
+  * **Title (*)**
+  * **Abstract (*)**
   * Introduction
   * Reagents
   * Equipment
-  * Procedure (*)
+  * **Procedure (*)**
   * Timing
   * Trouble Shooting
   * Anticipated Results
@@ -31,9 +30,21 @@ The protocol should have the following sections. You can take a look at [RBK Exi
 
 (*) : Required
 
+## 2. Add Protocol Author(s)
+- From your new protocol record, scroll down until you see the section "Protocol Authors".
+- Click the "Add" link in the upper right corner of the "Protocol Authors" section. A new tab opens to "Create Protocol Author Record". (Note: You can click the "+" sign to add one or more author forms on the same screen)
+- In the "Correspondence Author" field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
+- In the "Author" field, search for the person you want to add. If the person appears, click the check mark to select them.
+- If no results are found, click the "+" button to create a new author record. A new tab appears.
+- Add the author's full name and email address at the minimum.
+- Click **Submit Data**. The new record has now been created. You may close this tab.
+- Go to the previous tab and the new person record will appear in the results now. Click the checkmark to select it.
+- Click **Submit Data** to add the person as a protocol author. A new Protocol Author record has been created. You may close this tab now.
+- Go back to the base Protocols tab and you will see the new author(s) appear in the Protocol Author's section.
+
 ## 2. Link to subject terms
 
-- From your new protocol record, click "Show All Related Records" (If you only see a link for "Hide Empty Related Records" skip this step)
+- From the base protocol record, click "Show All Related Records" (If you only see a link for "Hide Empty Related Records" skip this step)
 - Scroll down until you see the section "Protocol Subject"
 - Click the "Add" link in the upper right corner of the "Protocol Subject" section. A new tab opens "Create Protocol Subject Record"
 - We would like at least three subject terms for each protocol (the full list is available at <https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Subject>). Click the plus icon under "Submit Data" twice to display two other subject term forms.
