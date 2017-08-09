@@ -3,15 +3,9 @@
 This page provides instructions for adding protocols to the RBK Data Explorer, based on the Nature Protocols format.
 
 ## 0. Join the `kidney-writers` group. 
-* Send an email request to [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org). After you are approved, an invitation to join the `kidney-writers` group will be emailed to you via **Globus Online** (the authentication system we use). 
+* Go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
 
-When you click the invite link, you will be given various choices for logging in: 
-- via existing credentials (your institution, Google, or ORCID ID)
-- by creating a new Globus ID. 
-
-We recommend using an existing credential if that is available. 
-
-If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
+You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
 ## 1. Create the basic Protocol Record
 
