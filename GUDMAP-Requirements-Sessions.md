@@ -5,6 +5,7 @@ This page will compile summaries of requirements/feedback from each group in Jul
 * [Tissue Hub](#tissue-hub)
 * [Keast](#keast)
 * [Li](#li)
+* [McMahon](#mcmahon)
 * [Mendelsohn](#mendelsohn)
 * [Cohn](#cohn)
 
@@ -255,6 +256,45 @@ Give us your impressions of the new homepage:
 - Gene detail page is fine
 - RNA-Seq example page - wanted metafile description (how the data was generated, etc). Hub pointed him to Sample Settings section and Li said that info would suffice.
 - Would like more of a dashboard summarizing available data in the browser. Hub showed him a dashboard in teh chaise navigation - he said that should be the front page.
+
+## McMahon
+
+What kinds of searches would you like to do?
+Batch: Not just one gene - 15 genes, paste those in, press enter, then get a page with the RNA-Seq profile.
+Anything analytical, want to see everything, then drill down from there.
+
+Look for genes - in situ microarray, usually not through tissue but through gene.
+
+GUDMAP did have a batch search but it's too complicated.
+
+On way system from MGI db ot GUDMAP but not the other way around - have to click multiple times to look.
+
+Data submission plans?
+75 TIF stacks - confocal images, AMIRA segmented subjects.
+Large number mirror - 350 NIFTI
+30 AVI movie files - linked to TIF/AMIRA objects
+5 Excel files
+
+Associated with age, anatomical feature, proteins and genes. 
+Will work with Hub for a new data model, allow movies to be viewed in browser.
+
+Do you use current site? Daily basis. Gene in search bar. SISH first if available, and if I see where expressed, scroll to interesting slide. Move around and zoom in and look at details
+Go back to opening and search on kidney expression, see where most likely expressed.
+Tried to use other search but not successful (query/browse db). Boolean search but not sure how to interpret results.
+And then in cases like search bmp7 in nephro, don't trust the results. Could be annotation issue/bug.
+
+Mouse Strains - only if question about specific gene you're not familiar with. More of a reference.
+
+When there's a new person in the lab, send to the Developmental tutorials.
+
+Feedback on new site:
+
+Missing a search bar on the homepage. Emphasis on Data Browser links seems to be on wrong things - if looking at antibodies, first column shouldn't be product, should be Protein Target.
+
+Gene search looks good. when looking at detail page, page title should have a better name. Info on details page could be condensed, images are the more important detail.
+Like the heatmaps, can't read lable. Looks better.
+
+For gene landing page - would like to search on multiple genes. You want more relevant details in the results to see if it's interesting and you want to click for more info. Would really like profile information in the results.
 
 ## Mendelsohn
 
