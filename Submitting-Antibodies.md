@@ -29,9 +29,13 @@ Most of our data entry forms will include menus from which you'll choose from pr
 
 ## 3: Create an antibody record, if one doesn't exist already
 
-From the `Create` menu, select `Antibody`, then `Antibodies`.
-Fill in all the relevant data. Most of the fields should be self-explanatory.
-Click `Submit Data` to save your new antibody test record.
+- From the `Create` menu, select `Antibody`, then `Antibodies`.
+- Fill in all the relevant data. Most of the fields should be self-explanatory.
+- When finished, click `Submit Data` to save your new antibody test record.
+- Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
+- Important notes:
+    - At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
+    - If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
 
 ## 4: Create an antibody test record.
 
