@@ -57,7 +57,11 @@ The protocol should have the following sections. You can take a look at [RBK Exi
 - In the first "Subject Term" field, click the dropdown field "Select a value".
 - Scroll through the list to find one of the subject terms you want to use. You may also start typing a term in the search box to narrow the results. 
 - Click the checkmark icon in the "Actions" column for the desired subject term. Repeat for each subject terms form.
-- When finished, click "Submit Data" in the upper right corner. You will see a "success" notification. Click this tab and return to the protocol record tab.
+- When finished, click "Submit Data" in the upper right corner to save your data.
+- Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
+- Important notes:
+    - At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
+    - If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
 
 ## 3. Link to keywords
 
