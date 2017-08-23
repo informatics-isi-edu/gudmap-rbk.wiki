@@ -13,6 +13,11 @@
 * On the detail page of the study, click `Add` on top of the `Sample` table to add new samples. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
 * On the detail page of the sample, click `Add` on top of the `Sample Settings` table to add the detail related to the data processing process. 
 * On the detail page of the sample, click `Add` on top of the `Replicate` table to add new replicates. 
+* When you are finished, click the 'Submit Data' button at the top of the Study record to save your data. 
+* Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
+* Important notes:
+    * At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
+    * If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
 
 
 ### 2. Assay submission
