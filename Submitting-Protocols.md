@@ -2,6 +2,12 @@
 
 This page provides instructions for adding protocols to the RBK Data Explorer, based on the Nature Protocols format.
 
+***
+
+**New Video Tutorial Available:** https://vimeo.com/230812547
+
+***
+
 ## 0. Join the `kidney-writers` group. 
 * Go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
 
