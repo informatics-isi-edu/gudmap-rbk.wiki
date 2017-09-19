@@ -4,6 +4,7 @@
 * [Submitting Sequencing Data](Submitting-Sequencing-Data)
 * [Submitting Protocols](Submitting-Protocols)
 * [Submitting Antibodies](Submitting-Antibodies)
+* [Submitting Histology Data](Submitting-Histology-Data)
 * Submitting Cell Lines (Coming soon)
 
 # Access
