@@ -50,10 +50,13 @@ rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/
 ```
 
 #### File naming convention
-`rnaseq/<study_internal_id>/<sample_internal_id>#<replicate_number>_<custom>.<file_extension>`
+```
+rnaseq/[<study_internal_id> | <study_accession_id>]/<sample_internal_id>#<replicate_number>_<custom>.<file_extension>
+
+```
 
 where
-  - `<study_internal_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq`
+  - `<study_internal_id>` **or** `<study_accession_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq` **or** `RBKUSC20160727STU1`. You can place the file in either of those directories.
   - `<sample_internal_id>` is what is specified in the sample metadata e.g. `mNPC_RNA`
   - `<replicate_number>` is the replicate number associated with the file e.g. `1`
   - `<custom>` is other metadata associated with the file e.g. `sorted`
@@ -68,7 +71,7 @@ where
 | Visualization track | `bw` |
 | Expression value | `txt` |
 
-Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data explorer, the files will be uploaded and associated with the specified study, sample, and replicate. 
+Note: if the `<study_internal_id>` or <study_accession_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data explorer, the files will be uploaded and associated with the specified study, sample, and replicate. 
 
 
 #### Directory Structure
