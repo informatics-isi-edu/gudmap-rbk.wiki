@@ -75,21 +75,28 @@ Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_numbe
 ```
 $userid
   \- rnaseq
-    \- <study_internal_id>
+    \- <study_internal_id> or <study_accession_id>
       \- <sample_internal_id>#<replicate_number>_<custom>.R1.fastq.gz
       \- <sample_internal_id>#<replicate_number>_<custom>.R2.fastq.gz
       \- <sample_internal_id>#<replicate_number>_<custom>.bed
       \- <sample_internal_id>#<replicate_number>_<custom>.bw
       \- <sample_internal_id>#<replicate_number>_<custom>.txt
-    \- NPC_stability
+    \- NPC_stability or RBKUSC20160930STU1
       \- mNPC_RNA#1.R1.fastq.gz
       \- mNPC_RNA#1.R2.fastq.gz
       \- mNPC_RNA#1_sorted.bed
       \- mNPC_RNA#1_normalized_profile.bw
       \- mNPC_RNA#1.kpm.txt
       \- ...
-    \- NPC_MARIS_RNASeq
+    \- NPC_MARIS_RNASeq or RBKUSC20160727STU1
       \- ...
+  \- sc_rnaseq
+    \- <study_internal_id> or <study_accession_id>
+      \- <sample_internal_id>[#<custom>].R1.fastq.gz
+      \- <sample_internal_id>[#<custom>].R2.fastq.gz
+      \- <sample_internal_id>[#<custom>].bed
+      \- <sample_internal_id>[#<custom>].bw
+      \- <sample_internal_id>[#<custom>].txt
   \- antibodies
   \- gene_expression
 ```
