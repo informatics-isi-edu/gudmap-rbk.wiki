@@ -14,7 +14,7 @@ To use our self-curation tools to add or edit data, see:
 - [Submitting Histology Data](Submitting-Histology-Data)
 - Submitting Cell Lines (Coming soon)
 
-Note that [you must have the correct access](Accessing-RBK-and-GUDMAP-Resources) before you are able to submit any data.
+Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.
 
 ## Access to Internal Resources
 
