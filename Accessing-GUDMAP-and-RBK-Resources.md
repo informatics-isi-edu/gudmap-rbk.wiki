@@ -1,8 +1,8 @@
 This page describes how to get access to certain RBK and GUDMAP applications, such as adding data or entering the RBK Internal site. We use Globus Groups to securely manage these permissions.
 
-## Step 1: Go to the Group page
+## Step 1: Join the correct group
 
-Go to the appropriate Groups page:
+Click on the appropriate link below to request joining that group:
 
 | Group_Name_and_Link      | Description                                                                                                                                                                                                                                                                                                                                                                                                            |
 |-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
