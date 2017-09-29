@@ -9,7 +9,7 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 To use our self-curation tools to add or edit data, see:
 
 - [Submitting Sequencing Data](Submitting-Sequencing-Data)
-- [Submitting Protocol](Submitting-Protocols)
+- [Submitting Protocols](Submitting-Protocols)
 - [Submitting Antibody Data](Submitting-Antibodies)
 - [Submitting Histology Data](Submitting-Histology-Data)
 - Submitting Cell Lines (Coming soon)
