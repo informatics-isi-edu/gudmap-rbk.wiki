@@ -7,6 +7,9 @@
 * [Submitting Histology Data](Submitting-Histology-Data)
 * Submitting Cell Lines (Coming soon)
 
+# Video Players
+* [Video Players](Video-Players)
+
 # Access
 * [Access our servers](Access-our-server)
 * [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources)
