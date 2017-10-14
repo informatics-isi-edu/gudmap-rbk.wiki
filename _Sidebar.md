@@ -8,7 +8,7 @@
 * Submitting Cell Lines (Coming soon)
 
 # Video Players
-* [Video Players](Video-Players)
+* [Available Platforms](Video-Players)
 
 # Access
 * [Access our servers](Access-our-server)
