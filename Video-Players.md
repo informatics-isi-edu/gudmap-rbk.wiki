@@ -6,6 +6,7 @@ We transcode the uploaded video to MPEG-4 AVC with yuv420p pixel format. This ma
 
 The supported platforms are:
  - Mac Sierra
+    - Safari
     - Chrome
     - Firefox
  - Windows 10
