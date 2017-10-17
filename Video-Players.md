@@ -16,6 +16,5 @@ The supported platforms are:
 
 
 Currently, we know the following limitations:
- - Safari (we expect to fix it soon)
  - Linux with Firefox
 
