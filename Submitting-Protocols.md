@@ -10,7 +10,7 @@ Videos coming soon.
 
 ## Overview
 
-Adding a protocol involved the following stages:
+Adding a protocol involves the following stages:
 
 * Make sure you are in the correct authentication group, `kidney-writers`, and that you are logged in.
 * Create the base protocol. This is the heart of the protocol and is based on the _Nature_ protocol format.
