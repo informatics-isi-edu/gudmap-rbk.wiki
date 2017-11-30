@@ -8,6 +8,14 @@ Videos coming soon.
 
 ***
 
+## Overview
+
+Adding a protocol involved the following stages:
+
+1. Make sure you are in the correct authentication group, `kidney-writers`, and that you are logged in.
+2. Create the base protocol. This is the heart of the protocol and is based on the Natures protocol format.
+3. Add Subjects, Keywords and 
+
 ## 0. Join the `kidney-writers` group. 
 * Go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
 
@@ -48,7 +56,7 @@ The protocol should have the following sections. You can take a look at [RBK Exi
 - Click **Submit Data** to add the person as a protocol author. A new Protocol Author record has been created. You may close this tab now.
 - Go back to the base Protocols tab and you will see the new author(s) appear in the Protocol Author's section.
 
-## 2. Link to subject terms
+## 3. Link to subject terms
 
 - From the base protocol record, click "Show All Related Records" (If you only see a link for "Hide Empty Related Records" skip this step)
 - Scroll down until you see the section "Protocol Subject"
@@ -63,7 +71,7 @@ The protocol should have the following sections. You can take a look at [RBK Exi
     - At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
     - If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
 
-## 3. Link to keywords
+## 4. Link to keywords
 
 This is similar to linking subject terms, however you also have the option to create new keywords.
 
@@ -74,31 +82,47 @@ This is similar to linking subject terms, however you also have the option to cr
   You can view existing keywords at <https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Keyword>
 - In the first "Keyword Term" field, click the dropdown field "Select a value".
 
-### 3.a Linking to an existing keyword
+### 4.a Linking to an existing keyword
 - Scroll through the list to find a keyword you want to use. You may also start typing a term in the search box to narrow the results. 
 - Click the checkmark icon in the "Actions" column for the desired keyword. Repeat for each keywords form.
 
-### 3.b Creating new keyword
+### 4.b Creating new keyword
 - If you could not find your keyword, click the plus sign (+) icon in the upper right corner. A new tab called "Create Keyword Record" appears. Enter the term and (optionally) a description and then click "Submit Data"
 
 - When finished, click "Submit Data" in the upper right corner. You will see a "success" notification. Click this tab and return to the protocol record tab.
 
-## Adding and embedding images
-The process of adding images is two-fold - add the images to the protocol record and embed those images where desired in the text fields.
+## 5. Adding and embedding Figures (images, videos, other files)
 
-1. Create a new Protocol or go to an existing Protocol (Make sure you are logged in with membership in the 'kidney-writers' group)
-2. If a new protocol, fill in at least the required fields (Title, Abstract, procedure and entity) and click Submit Edit to create the record
-3. Click "Show Related Records"
-4. Scroll down to the "Figures" section and click Add. A new tab appears with a form
-5. Fill in the XYZ and then upload your figure in the URI field by clicking "Submit File", navigating to your file and clicking 'Open'. Save the record by clicking "Submit Data"
-6. The figure now appears in the Figures section. To embed the image in your protocol, just do the following.
-7. Copy the URI field (the link to the image on our system)
-8. Click Edit to put the Protocol in editing mode.
-9. In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
+Note: The 'Figures' section was primarily intended for adding images to a protocol but is also useful for videos or other supplemental files. For simplicity, we'll refer to image files below.
+
+The process of adding image files to a protocol is two-fold: you add the file to the Figures section and then embed it where desired in the base protocol.
+
+### 5.a Add a Figure record
+
+1. Navigate to the protocol where you want to add the figure, make sure you are logged in and click "Show Related Records" if necessary.
+2. Scroll down to the *Figures* section and click **Add**. A new tab appears with a form
+image
+
+5. Fill in the fields and then upload your figure in the *URI* field by clicking **Submit File**, navigating to your file and clicking **Open**. Save the record by clicking "Submit Data"
+image
+
+6. The figure now appears in the _Figures_ section. 
+
+image
+
+### 5.b Embed figure in the protocol
+
+1. In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
+image
+2. Scroll back up to the top of the protocol and click **Edit**.
+image
+3. In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
 
 `![alt text](URI-of-image-you-copied-in-step#7)`
 
-## Deleting protocols
+image
+
+## 6. Deleting protocols
 
 Before you can delete a protocol, you must first delete any linked records. This means 'un-linking' the keywords, subject terms and authors.
 
