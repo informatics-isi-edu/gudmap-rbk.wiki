@@ -98,3 +98,11 @@ The process of adding images is two-fold - add the images to the protocol record
 
 `![alt text](URI-of-image-you-copied-in-step#7)`
 
+## Deleting protocols
+
+Before you can delete a protocol, you must first delete any linked records. This means 'un-linking' the keywords, subject terms and authors.
+
+0. Navigate to the protocol you wish to delete and log in.
+1. Click "Edit" in the record header.
+
+![Image of the "Edit" link in the record header.](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
