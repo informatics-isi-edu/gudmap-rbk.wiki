@@ -102,7 +102,22 @@ The process of adding images is two-fold - add the images to the protocol record
 
 Before you can delete a protocol, you must first delete any linked records. This means 'un-linking' the keywords, subject terms and authors.
 
-0. Navigate to the protocol you wish to delete and log in.
-1. Click "Edit" in the record header.
+0) Navigate to the protocol you wish to delete and log in.
+1) Scroll down below the base protocol until you see the 'Protocol Subject', 'Protocol Keywords', 'Protocol Authors' and 'Figures' sections.
 
-![Image of the "Edit" link in the record header.](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
+![Records sections](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+
+2) For the 'Protocol Subject' and 'Protocol Keywords'sections, click "Edit" in the upper right corner of the section. Then click the "x" icon in the Actions columns to delete (un-link) each and every record in that section.
+
+![Choose Edit](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-edit.png)
+
+![Un-link Subject](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-subject.png)
+
+3) For the 'Protocol Authors' and 'Figures' section, click the 'garbage can' icon to delete each and every record in that section.
+
+![Delete authors](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-authors.png)
+
+4) Once all of the related records are deleted, scroll back up to the top of the protocol and click the "Delete" link.
+
+![Delete base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-delete-option.png)
+
