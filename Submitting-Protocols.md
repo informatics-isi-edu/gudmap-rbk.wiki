@@ -4,7 +4,7 @@ This page provides instructions for adding protocols to the RBK Data Explorer, b
 
 ***
 
-**New Video Tutorial Available:** https://vimeo.com/230812547
+Videos coming soon.
 
 ***
 
