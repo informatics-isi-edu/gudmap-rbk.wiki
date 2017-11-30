@@ -12,9 +12,10 @@ Videos coming soon.
 
 Adding a protocol involved the following stages:
 
-1. Make sure you are in the correct authentication group, `kidney-writers`, and that you are logged in.
-2. Create the base protocol. This is the heart of the protocol and is based on the Natures protocol format.
-3. Add Subjects, Keywords and 
+* Make sure you are in the correct authentication group, `kidney-writers`, and that you are logged in.
+* Create the base protocol. This is the heart of the protocol and is based on the _Nature_ protocol format.
+* Add related records such as Subjects, Keywords and Authors
+* (Optional) Add Figures (related images or videos) and embed them in the base protocol.
 
 ## 0. Join the `kidney-writers` group. 
 * Go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
