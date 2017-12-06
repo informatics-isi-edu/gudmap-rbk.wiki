@@ -97,11 +97,11 @@ The process for adding Subject Terms and Keywords are basically the same - we'll
 
 ### 3b. Add Protocol Author(s)
 
-1. From your new protocol record, scroll down until you see the section "Protocol Authors".
+* From your new protocol record, scroll down until you see the section "Protocol Authors".
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-authors.png)
 
-2. Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
+* Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-author-add.png)
 
@@ -109,21 +109,23 @@ The 'Create Protocol Author Record' tab appears.
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record.png)
 
-3. Fill out the fields. 
+* Fill out the fields. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record-req-fields.png)
 
-- In the _Correspondence Author_ field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
-- In the _Author_ field, click "Select a value". In the modal window, Search for the person you want to add and select them.
+* In the _Correspondence Author_ field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
 
-
-3a.  If you cannot find the author, click the "+" button to create a new author record. 
+* In the _Author_ field, click "Select a value". In the modal window, Search for the person you want to add and select them.
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-choose-person.png)
 
-A "Create Person Record' tab appears.
+3a.  If you cannot find the author, click the "+" button to create a new author record. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-add-person.png)
+
+A "Create Person Record' tab appears.
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record.png)
 
 - Add the author's full name and email address at the minimum.
 - Click **Submit Data**. Close this tab.
