@@ -12,15 +12,15 @@ This page provides instructions for adding protocols to the GUDMAP/RBK Data Expl
 
 Adding a protocol involves the following stages:
 
-1.  Make sure you are in the correct Globus authentication group, [kidney-writers](#), and that you are logged in.
-2. [Create the base protocol](#). 
-3. Add at least one of each of these records: [Subject Terms, Keywords](#) and [Authors](#)
-4. (Optional) [Add Figures (related images or videos)](#) and embed them in the base protocol.
+1.  Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
+2. [Create the base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#2-create-the-base-protocol-record). 
+3. Add at least one of each of these records: [Subject Terms, Keywords](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) and [Authors](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3b-add-protocol-authors)
+4. (Optional) [Add Figures (related images or videos)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#4-adding-and-embedding-figures-images-videos-other-files) and embed them in the base protocol.
 
 In addition you may need to:
 
 5. [Edit a protocol](#)
-6. [Delete a protocol](#)
+6. [Delete a protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#6-deleting-protocols)
 
 ## Notes
 
