@@ -98,16 +98,37 @@ The process for adding Subject Terms and Keywords are basically the same - we'll
 ### 3b. Add Protocol Author(s)
 
 1. From your new protocol record, scroll down until you see the section "Protocol Authors".
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-authors.png)
+
 2. Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
-IMAGE
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-author-add.png)
+
+The 'Create Protocol Author Record' tab appears.
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record.png)
+
 3. Fill out the fields. 
-- In the "Correspondence Author" field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
-- In the "Author" field, search for the person you want to add. If the person appears, click the check mark to select them.
-- If no results are found, click the "+" button to create a new author record. A new tab appears.
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record-req-fields.png)
+
+- In the _Correspondence Author_ field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
+- In the _Author_ field, click "Select a value". In the modal window, Search for the person you want to add and select them.
+
+
+3a.  If you cannot find the author, click the "+" button to create a new author record. 
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-choose-person.png)
+
+A "Create Person Record' tab appears.
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-add-person.png)
+
 - Add the author's full name and email address at the minimum.
-- Click **Submit Data**. The new record has now been created. You may close this tab.
-- Go to the previous tab and the new person record will appear in the results now. Click the checkmark to select it.
-- Click **Submit Data** to add the person as a protocol author. A new Protocol Author record has been created. You may close this tab now.
+- Click **Submit Data**. Close this tab.
+- Go to the previous tab and click the checkbox to select the new author.
+- Click **Submit Data** to add the person as a protocol author. Close this tab.
 - Go back to the base Protocols tab and you will see the new author(s) appear in the Protocol Author's section.
 
 
@@ -117,7 +138,7 @@ Note: The 'Figures' section was primarily intended for adding images to a protoc
 
 The process of adding image files to a protocol is two-fold: you add the file to the Figures section and then embed it where desired in the base protocol.
 
-### 5.a Add a Figure record
+### 4.a Add a Figure record
 
 1. Navigate to the protocol where you want to add the figure, make sure you are logged in and click "Show Related Records" if necessary.
 2. Scroll down to the *Figures* section and click **Add**. A new tab appears with a form
@@ -130,7 +151,7 @@ image
 
 image
 
-### 5.b Embed figure in the protocol
+### 4.b Embed figure in the protocol
 
 1. In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
 image
