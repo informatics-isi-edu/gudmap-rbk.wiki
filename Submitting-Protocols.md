@@ -4,7 +4,7 @@ This page provides instructions for adding protocols to the GUDMAP/RBK Data Expl
 
 ***
 
-Videos coming soon.
+**Videos coming soon.**
 
 ***
 
@@ -18,10 +18,11 @@ Adding a protocol involves the following stages:
 4. (Optional) [Add Figures (related images or videos)](#) and embed them in the base protocol.
 
 In addition you may need to:
-* [Edit a protocol](#)
-* [Delete a protocol](#)
 
-## 0. General tips
+5. [Edit a protocol](#)
+6. [Delete a protocol](#)
+
+## Notes
 
 * When we talk about the Data Browser, we refer to the RBK/GUDMAP data repository pages with the blue header saying "RBK/GUDMAP Resources" that look like this:
 
@@ -45,20 +46,24 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 1. Go to [the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol), and log in.
 
-2. In the record header, click Create.
+2. In the record header, click _Create_.
 
 ![Screenshot pointing to the "Create" link in the record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
 
-3. Fill in the fields. Note that fields marked with a red asterisk are required: Title, Abstract, Procedure, Curation Status, Data Provider. ([Find more information about formatting your larger text fields here](#).)
-  * Title: Please provide a concise but informative title that describes the protocol to unfamiliar users.
-  * Abstract: Add a short paragraph describing the protocol further
-  * Procedure: Enter the actual steps to perform the protocol.
-  * Data Provider: This is your lab's institution. If you need to add an institution, please contact the Hub.
+3. Fill in the fields. Note that the following fields marked with a red asterisk are required: ([Find more information about formatting your larger text fields here](#).)
+
+  * _Title_: Please provide a concise but informative title that describes the protocol to unfamiliar users.
+  * _Abstract_: Add a short paragraph describing the protocol further
+  * _Procedure_: Enter the actual steps to perform the protocol.
+  * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
   
-3a. Curation Status: This is also a required field, but requires more explanation. Use them as follows:
-* _In Preparation_: while you are working on your submission. This is equivalent to a draft and even after you click Submit Data, it will only remain visible to your lab. You may keep this while you are working on your submission.
-* _PI Review_: when you are ready to have your PI or designated lab reviewer approve this record. This is still only visible to your group.
-* _Submitted_: when the PI (or designated reviewer for your lab) has determined the protocol is ready to become visible and submitted to the Hub and/or Biocurator Review. At this time the protocol will be visible to the public. 
+3a. _Curation Status_: This is also a required field, but requires more explanation.
+
+| Use this Curation Status: | When you are:                                                                                                                      |
+|---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| _In Preparation_            | still working on your data submission (this is the default). Not viewable by the public.                            |
+| _PI Review_                 | ready for your PI (or designated reviewer) to review and approve your work. Not viewable by the public.             |
+| _Submitted_                 | ready for the Hub/Biocurator to review it. **This record is now viewable by the public!** |
 
 [For a complete description of the Curation Process, click here.](#)
 
@@ -69,16 +74,26 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 ### 3a.: Subject Terms and Keywords
 The process for adding Subject Terms and Keywords are basically the same - we'll refer to "Protocol Subject" below. 
 
-* A protocol requires at least one of each but we highly recommend adding two to three of each to make your protocol easier to search.
-* If you need to add a keyword, send email to Todd Valerius at todd@valeriuslab.org
+* We **highly recommend adding two to three of each** to make your protocol easier to search.
+* If you need **to add a keyword, send email to Todd Valerius** at todd@valeriuslab.org
 
 1. From the base protocol record, scroll down until you see the section "Protocol Subject"
-2. Click the "Add" link in the upper right corner of the "Protocol Subject" section. A new tab opens "Create Protocol Subject Record"
-IMAGE
-3. In the first "Subject Term" field, click the dropdown field "Select a value".
-4. Scroll through the list or start typing a term in the search box to narrow the results. 
-5. Click the checkbox to select subject terms.
-6. When finished, click "Submit Data" in the upper right corner to save your data.
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+
+2. Click the "Add" link in the upper right corner of the "Protocol Subject" section. 
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add.png)
+
+3. In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select.png)
+
+4. Click the checkboxes of your desired subject terms.
+
+5. When finished, click _Submit_ in the upper right corner to save your data.
+
+**Remember to do this for both the Protocol Subject and Protocol Keywords sections.**
 
 ### 3b. Add Protocol Author(s)
 
