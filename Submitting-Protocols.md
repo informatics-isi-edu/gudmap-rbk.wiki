@@ -63,9 +63,11 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | _In Preparation_            | still working on your data submission (this is the default). Not viewable by the public.                            |
 | _PI Review_                 | ready for your PI (or designated reviewer) to review and approve your work. Not viewable by the public.             |
-| _Submitted_                 | ready for the Hub/Biocurator to review it. **This record is now viewable by the public!** |
+| _Submitted_                 | ready for the Hub/Biocurator to review it. Not viewable by the public. |
 
 [For a complete description of the Curation Process, click here.](#)
+
+Once the Hub has performed internal review, they will change the status to "Release" and **the record will finally be viewable by the public**.
 
 4. When finished, scroll back to the top of the page and click _Submit Data_.
 
