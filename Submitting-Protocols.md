@@ -1,6 +1,6 @@
 <sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
 
-This page provides instructions for adding protocols to the RBK Data Explorer, based on the Nature Protocols format.
+This page provides instructions for adding protocols to the GUDMAP/RBK Data Explorer, based on the _Nature Protocols_ format.
 
 ***
 
@@ -12,42 +12,80 @@ Videos coming soon.
 
 Adding a protocol involves the following stages:
 
-* Make sure you are in the correct authentication group, `kidney-writers`, and that you are logged in.
-* Create the base protocol. This is the heart of the protocol and is based on the _Nature_ protocol format.
-* Add related records such as Subjects, Keywords and Authors
-* (Optional) Add Figures (related images or videos) and embed them in the base protocol.
+1.  Make sure you are in the correct Globus authentication group, [kidney-writers](#), and that you are logged in.
+2. [Create the base protocol](#). 
+3. Add at least one of each of these records: [Subject Terms, Keywords](#) and [Authors](#)
+4. (Optional) [Add Figures (related images or videos)](#) and embed them in the base protocol.
 
-## 0. Join the `kidney-writers` group. 
-* Go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
+In addition you may need to:
+* [Edit a protocol](#)
+* [Delete a protocol](#)
+
+## 0. General tips
+
+* When we talk about the Data Browser, we refer to the RBK/GUDMAP data repository pages with the blue header saying "RBK/GUDMAP Resources" that look like this:
+
+![Screenshot of typical Data Browser header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/data-browser-header.png)
+
+* **GUDMAP and RBK share the same Data Browser** which allows for the best inter-linking between the both consortiums' data. 
+
+* You can access the Data Browser by going to **either** [beta.gudmap.org](https://beta.gudmap.org) or [www.rebuildingakidney.org](https://www.rebuildingakidney.org) and clicking the data links under _Resources_.
+
+* If you are logged in but don't see the records that you expect, click _Show All Related Records_.
+
+* When adding related records, you may need to refresh the page after submitting to see your results.
+
+## 1. Join the `kidney-writers` group. 
+
+If you haven't already done so, go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
 
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
-## 1. Create the basic Protocol Record
+## 2. Create the base Protocol Record
 
-- Starting within the Data Browser ([the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol)), make sure you are logged in (click "Log In").
-- In the navigation bar at the top of the page, click "Create", then "Protocol" and choose "Protocol" again. An empty Protocol Record appears.
-- Fill in the fields. Note that fields marked with a red asterisk are required. Text fields accept Markdown, a simple markup language used by GitHub and elsewhere. This allows you to add formatting to your text. For more information go to <https://guides.github.com/features/mastering-markdown/>.
-- When finished, scroll back to the top of the page and click "**Submit Data**". Your initial protocol record is created.
+1. Go to [the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol), and log in.
 
-### Base protocol fields:
-The protocol should have the following sections. You can take a look at [RBK Existing Protocols](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol) for examples.
-  * **Title (*)**
-  * **Abstract (*)**
-  * Introduction
-  * Reagents
-  * Equipment
-  * **Procedure (*)**
-  * Timing
-  * Trouble Shooting
-  * Anticipated Results
-  * References
-  * Associated Publications
+2. In the record header, click Create.
 
-(*) : Required
+![Screenshot pointing to the "Create" link in the record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
 
-## 2. Add Protocol Author(s)
-- From your new protocol record, scroll down until you see the section "Protocol Authors".
-- Click the "Add" link in the upper right corner of the "Protocol Authors" section. A new tab opens to "Create Protocol Author Record". (Note: You can click the "+" sign to add one or more author forms on the same screen)
+3. Fill in the fields. Note that fields marked with a red asterisk are required: Title, Abstract, Procedure, Curation Status, Data Provider. ([Find more information about formatting your larger text fields here](#).)
+  * Title: Please provide a concise but informative title that describes the protocol to unfamiliar users.
+  * Abstract: Add a short paragraph describing the protocol further
+  * Procedure: Enter the actual steps to perform the protocol.
+  * Data Provider: This is your lab's institution. If you need to add an institution, please contact the Hub.
+  
+3a. Curation Status: This is also a required field, but requires more explanation. Use them as follows:
+* _In Preparation_: while you are working on your submission. This is equivalent to a draft and even after you click Submit Data, it will only remain visible to your lab. You may keep this while you are working on your submission.
+* _PI Review_: when you are ready to have your PI or designated lab reviewer approve this record. This is still only visible to your group.
+* _Submitted_: when the PI (or designated reviewer for your lab) has determined the protocol is ready to become visible and submitted to the Hub and/or Biocurator Review. At this time the protocol will be visible to the public. 
+
+[For a complete description of the Curation Process, click here.](#)
+
+4. When finished, scroll back to the top of the page and click _Submit Data_.
+
+## 3. Add Related Records: Subject Terms, Keywords and Authors
+
+### 3a.: Subject Terms and Keywords
+The process for adding Subject Terms and Keywords are basically the same - we'll refer to "Protocol Subject" below. 
+
+* A protocol requires at least one of each but we highly recommend adding two to three of each to make your protocol easier to search.
+* If you need to add a keyword, send email to Todd Valerius at todd@valeriuslab.org
+
+1. From the base protocol record, scroll down until you see the section "Protocol Subject"
+2. Click the "Add" link in the upper right corner of the "Protocol Subject" section. A new tab opens "Create Protocol Subject Record"
+IMAGE
+3. In the first "Subject Term" field, click the dropdown field "Select a value".
+4. Scroll through the list or start typing a term in the search box to narrow the results. 
+5. Click the checkbox to select subject terms.
+6. When finished, click "Submit Data" in the upper right corner to save your data.
+
+### 3b. Add Protocol Author(s)
+
+1. From your new protocol record, scroll down until you see the section "Protocol Authors".
+2. Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
+IMAGE
+3. Fill out the fields. 
 - In the "Correspondence Author" field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
 - In the "Author" field, search for the person you want to add. If the person appears, click the check mark to select them.
 - If no results are found, click the "+" button to create a new author record. A new tab appears.
@@ -57,42 +95,8 @@ The protocol should have the following sections. You can take a look at [RBK Exi
 - Click **Submit Data** to add the person as a protocol author. A new Protocol Author record has been created. You may close this tab now.
 - Go back to the base Protocols tab and you will see the new author(s) appear in the Protocol Author's section.
 
-## 3. Link to subject terms
 
-- From the base protocol record, click "Show All Related Records" (If you only see a link for "Hide Empty Related Records" skip this step)
-- Scroll down until you see the section "Protocol Subject"
-- Click the "Add" link in the upper right corner of the "Protocol Subject" section. A new tab opens "Create Protocol Subject Record"
-- We would like at least three subject terms for each protocol (the full list is available at <https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Subject>). Click the plus icon under "Submit Data" twice to display two other subject term forms.
-- In the first "Subject Term" field, click the dropdown field "Select a value".
-- Scroll through the list to find one of the subject terms you want to use. You may also start typing a term in the search box to narrow the results. 
-- Click the checkmark icon in the "Actions" column for the desired subject term. Repeat for each subject terms form.
-- When finished, click "Submit Data" in the upper right corner to save your data.
-- Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
-- Important notes:
-    - At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
-    - If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
-
-## 4. Link to keywords
-
-This is similar to linking subject terms, however you also have the option to create new keywords.
-
-- From your new protocol record, click "Show All Related Records" (If you only see a link for "Hide Empty Related Records" skip this step)
-- Scroll down until you see the section "Protocol Keyword"
-- Click the "Add" link in the upper right corner of the "Protocol Keyword" section. A new tab opens "Create Protocol Keyword Record"
-- To add more than one keyword, click the plus icon under "Submit Data" to display more keyword forms.
-  You can view existing keywords at <https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Keyword>
-- In the first "Keyword Term" field, click the dropdown field "Select a value".
-
-### 4.a Linking to an existing keyword
-- Scroll through the list to find a keyword you want to use. You may also start typing a term in the search box to narrow the results. 
-- Click the checkmark icon in the "Actions" column for the desired keyword. Repeat for each keywords form.
-
-### 4.b Creating new keyword
-- If you could not find your keyword, click the plus sign (+) icon in the upper right corner. A new tab called "Create Keyword Record" appears. Enter the term and (optionally) a description and then click "Submit Data"
-
-- When finished, click "Submit Data" in the upper right corner. You will see a "success" notification. Click this tab and return to the protocol record tab.
-
-## 5. Adding and embedding Figures (images, videos, other files)
+## 4. Adding and embedding Figures (images, videos, other files)
 
 Note: The 'Figures' section was primarily intended for adding images to a protocol but is also useful for videos or other supplemental files. For simplicity, we'll refer to image files below.
 
