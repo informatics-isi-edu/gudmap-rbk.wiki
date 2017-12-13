@@ -11,9 +11,11 @@ Other related tables include:
 
 # Creating New Records
 
-## 0: Join the kidney-writers group
+## 0: Join the `kidney-writers` group
 
-If you're not already a member of the kidney-writers group, follow [these instructions](https://github.com/informatics-isi-edu/rbk-public/wiki/How-to-join-the-kidney-writers-group) to gain access.
+If you haven't already done so, go to this link to join the group: [https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
+
+You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
 ## 1: Enter the data browser
 
