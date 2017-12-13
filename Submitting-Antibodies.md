@@ -1,3 +1,16 @@
+<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
+
+This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
+
+Below are also links to other training and help materials available.
+
+If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
+
+* Submitting Antibodies/Antibody Validation documentation (below)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12062017-data_submission_workshop-antibodies.pptx?raw=true)
+* [Webinar Replay (41:12)](https://youtu.be/ZaCe9m4UlJ0)
+* Tutorial Videos (Coming Soon)
+
 # Schema Overview
 ![Antibody schema diagram](https://github.com/informatics-isi-edu/rbk-public/blob/master/wiki-images/antibody_schema.jpg)
 
