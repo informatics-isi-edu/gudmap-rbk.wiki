@@ -2,11 +2,14 @@
 
 This page provides instructions for adding protocols to the GUDMAP/RBK Data Explorer, based on the _Nature Protocols_ format.
 
-***
+Below are training and help materials available for submitting protocols.
 
-**Videos coming soon.**
+If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-***
+* Submitting Protocols documentation (below - [download the PDF here (TBD)]())
+* [Webinar Slides](#)
+* [Webinar Replay (41:12)](https://youtu.be/n-Z8O-ldoyk)
+* Tutorial Videos (Coming Soon)
 
 ## Overview
 
