@@ -7,7 +7,7 @@ Below are training and help materials available for submitting protocols.
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Protocols documentation (below - [download the PDF here (TBD)]())
-* [Webinar Slides](#)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12062017-data_submission_workshop-protocols-final.pptx?raw=true)
 * [Webinar Replay (41:12)](https://youtu.be/n-Z8O-ldoyk)
 * Tutorial Videos (Coming Soon)
 
