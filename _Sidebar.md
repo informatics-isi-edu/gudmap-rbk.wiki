@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/informatics-isi-edu/rbk-public/wiki)
+[Back to Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki)
 
 # Submitting Data
 * [Submitting Sequencing Data](Submitting-Sequencing-Data)

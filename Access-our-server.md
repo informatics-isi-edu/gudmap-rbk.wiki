@@ -1,4 +1,4 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
+<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
 
 * [Generate SSH Keys](https://github.com/informatics-isi-edu/rbk-www/wiki/Generate-SSH-Keys#generate-ssh-keys)
 * [Access our server](https://github.com/informatics-isi-edu/rbk-www/wiki/Generate-SSH-Keys#access-the-server)

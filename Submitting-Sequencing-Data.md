@@ -23,7 +23,7 @@
 ### 2. Assay submission
 #### Submit files to the HUB using `rsync`, `scp`
 * Get an account with the hub. 
-  - Generate ssh keys. The instruction on how to generate ssh keys can be found [here](https://github.com/informatics-isi-edu/rbk-public/wiki/Access-our-server#generate-ssh-keys).
+  - Generate ssh keys. The instruction on how to generate ssh keys can be found [here](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Access-our-server#generate-ssh-keys).
   - Send an account creation request along with preferred userid and the public key (generated from the previous step) to help@rebuildingakidney.org.
 * Upload files to `data-staging.isrd.isi.edu`. Please follow the file naming convention below.
   * To sync up a directory, use the `rsync` command. 
