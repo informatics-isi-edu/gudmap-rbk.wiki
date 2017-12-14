@@ -7,7 +7,7 @@ Below are also links to other training and help materials available.
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Antibodies/Antibody Validation documentation (below)
-* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12062017-data_submission_workshop-antibodies.pptx?raw=true)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
 * [Webinar Replay (37:08)](https://youtu.be/3bQMSogtVY4)
 * Tutorial Videos (Coming Soon)
 
