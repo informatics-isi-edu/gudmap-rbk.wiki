@@ -1,11 +1,23 @@
 <sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
 
-## Submitting Histology Data (GUDMAP)
+This page provides instructions for adding histological (H&E) images to the GUDMAP/RBK Data Explorer.
+
+Below are also links to other training and help materials available.
+
+If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
+
+* Submitting Histological Images documentation (below)
+* [Webinar Slides](#)
+* [Webinar Replay (18:40)](https://youtu.be/fY9wQmn4KE0)
+* Tutorial Videos (Coming Soon)
+
+
+## Submitting Histological Images (GUDMAP)
 
 ### 0. Join the `kidney-writers` group. 
-* Join the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). 
-* When you click the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. 
-* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
+If you haven't already done so, go to this link to join the group: [https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
+
+You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
 ### 1. Create metadata using data explorer
 * [Create slides](https://www.rebuildingakidney.org/chaise/recordedit/#2/Histological_Images:HE_Slide)
