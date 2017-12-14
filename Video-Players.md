@@ -1,4 +1,4 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
+<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
 
 # Available Platforms
 
