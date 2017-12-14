@@ -5,6 +5,7 @@
 * [Submitting Protocols](Submitting-Protocols)
 * [Submitting Antibodies](Submitting-Antibodies)
 * [Submitting Histology Data](Submitting-Histology-Data)
+* [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 * Submitting Cell Lines (Coming soon)
 
 # Video Players
