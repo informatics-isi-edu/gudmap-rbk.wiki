@@ -8,7 +8,7 @@ If you have any questions or feedback, please send them to your consortium's hel
 
 * Submitting Antibodies/Antibody Validation documentation (below)
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12062017-data_submission_workshop-antibodies.pptx?raw=true)
-* [Webinar Replay (41:12)](https://youtu.be/ZaCe9m4UlJ0)
+* [Webinar Replay (37:08)](https://youtu.be/3bQMSogtVY4)
 * Tutorial Videos (Coming Soon)
 
 # Schema Overview
