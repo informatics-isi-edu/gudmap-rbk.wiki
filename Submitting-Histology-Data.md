@@ -7,7 +7,7 @@ Below are also links to other training and help materials available.
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Histological Images documentation (below)
-* [Webinar Slides](#)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12122017-data_submission_workshop-he.pptx?raw=true)
 * [Webinar Replay (18:40)](https://youtu.be/fY9wQmn4KE0)
 * Tutorial Videos (Coming Soon)
 
