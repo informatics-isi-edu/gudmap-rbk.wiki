@@ -8,7 +8,7 @@ If you have any questions or feedback, please send them to your consortium's hel
 
 * Submitting Immunofluorescence Images documentation (below)
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12132017-data_submission_workshop-if.pptx?raw=true)
-* [Webinar Replay (37:08)](https://youtu.be/UrG8vnBE1YQ)
+* [Webinar Replay (30:41)](https://youtu.be/UrG8vnBE1YQ)
 * Tutorial Videos (Coming Soon)
 
 # Schema Overview
