@@ -1,4 +1,4 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/rbk-public/wiki/)</sub>
+<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
 
 This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
 
