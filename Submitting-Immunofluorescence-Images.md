@@ -7,7 +7,7 @@ Below are also links to other training and help materials available.
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Immunofluorescence Images documentation (below)
-* [Webinar Slides](#)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12132017-data_submission_workshop-if.pptx?raw=true)
 * [Webinar Replay (37:08)](https://youtu.be/UrG8vnBE1YQ)
 * Tutorial Videos (Coming Soon)
 
