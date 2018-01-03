@@ -2,8 +2,6 @@
 
 This page provides instructions for adding protocols to the GUDMAP/RBK Data Explorer, based on the _Nature Protocols_ format.
 
-Below are training and help materials available for submitting protocols.
-
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Protocols documentation (below)
@@ -11,21 +9,44 @@ If you have any questions or feedback, please send them to your consortium's hel
 * [Webinar Replay (41:12)](https://youtu.be/n-Z8O-ldoyk)
 * Tutorial Videos (Coming Soon)
 
+##### Table of Contents for Submitting Protocols documentation  
+[Overview](#overview)  
+[Notes (Read This First)](#notes)  
+[Are you in the `kidney-writers` group?](#globus)  
+[Create the base Protocol Record (Required)](#base-record)  
+[Add Subject Terms (Required)](#subject)  
+[Add Keywords (Required)](#keywords)  
+[Add Protocol Authors (Required)](#authors)  
+[Add Figures (images/videos)](#figures)  
+[Embed Figure in the Protocol](#embed)  
+[Editing Protocols](#editing)  
+[Deleting Protocols](#deleting)  
+
+<a name="overview"/>
+
 ## Overview
 
-Adding a protocol involves the following stages:
+Adding a protocol involves the following steps:
 
-1.  Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
-2. [Create the base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#2-create-the-base-protocol-record). 
-3. Add at least one of each of these records: [Subject Terms, Keywords](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) and [Authors](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3b-add-protocol-authors)
-4. (Optional) [Add Figures (related images or videos)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#4-adding-and-embedding-figures-images-videos-other-files) and embed them in the base protocol.
+*  Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
+
+* [Create the base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#2-create-the-base-protocol-record). 
+
+* Add at least one of each of these records: 
+
+    * [Subject Terms](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) 
+    * [Keywords](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) 
+    * [Authors](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3b-add-protocol-authors)
+* (Optional) [Add Figures (related images or videos)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#4-adding-and-embedding-figures-images-videos-other-files) and [embed them] in the base protocol.
 
 In addition you may need to:
 
-5. [Edit a protocol](#)
-6. [Delete a protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#6-deleting-protocols)
+* [Edit a protocol](#)
+* [Delete a protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#6-deleting-protocols)
 
-## Notes
+<a name="notes"/>
+
+## Notes (Read This First)
 
 * When we talk about the Data Browser, we refer to the RBK/GUDMAP data repository pages with the blue header saying "RBK/GUDMAP Resources" that look like this:
 
@@ -39,28 +60,34 @@ In addition you may need to:
 
 * When adding related records, you may need to refresh the page after submitting to see your results.
 
-## 1. Join the `kidney-writers` group. 
+<a name="globus"/>
+
+## Are you in the `kidney-writers` group? (Required)
 
 If you haven't already done so, go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
 
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
-## 2. Create the base Protocol Record
+<a name="base-record"/>
 
-1. Go to [the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol), and log in.
+## Create the base Protocol Record (Required)
 
-2. In the record header, click _Create_.
+* Go to [the protocols section](https://www.rebuildingakidney.org/chaise/search/#2/Protocol:Protocol), and log in.
+
+* In the record header, click _Create_.
 
 ![Screenshot pointing to the "Create" link in the record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
 
-3. Fill in the fields. Note that the following fields marked with a red asterisk are required: ([Find more information about formatting your larger text fields here](#).)
+Note that you can also go to _any_ Data Browser page and click _Create_ in the navigation bar (blue bar at top) and choose _Protocol_, then _Protocol_ again.
+
+* Fill in the fields. Note that the following fields marked with a red asterisk are required: ([Find more information about formatting your larger text fields here](#).)
 
   * _Title_: Please provide a concise but informative title that describes the protocol to unfamiliar users.
   * _Abstract_: Add a short paragraph describing the protocol further
   * _Procedure_: Enter the actual steps to perform the protocol.
   * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
   
-3a. _Curation Status_: This is also a required field, but requires more explanation.
+* _Curation Status_: This is also a required field, but requires more explanation.
 
 | Use this Curation Status: | When you are:                                                                                                                      |
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
@@ -70,37 +97,63 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 [For a complete description of the Curation Process, click here.](#)
 
-Once the Hub has performed internal review, they will change the status to "Release" and **the record will finally be viewable by the public**.
+Note: once the Hub has performed internal review for quality control, they will change the status to "Release" and **the record will finally be viewable by the public**.
 
-4. When finished, scroll back to the top of the page and click _Submit Data_.
+* When finished, scroll back to the top of the page and click _Submit Data_.
 
-## 3. Add Related Records: Subject Terms, Keywords and Authors
+<a name="subject"/>
 
-### 3a.: Subject Terms and Keywords
-The process for adding Subject Terms and Keywords are basically the same - we'll refer to "Protocol Subject" below. 
+## Add Subject Terms (Required)
 
-* We **highly recommend adding two to three of each** to make your protocol easier to search.
-* If you need **to add a keyword, send email to Todd Valerius** at todd@valeriuslab.org
+Although only one Subject Term is required for a protocol, we **highly recommend adding two or three** to make your protocol easier to search.
 
-1. From the base protocol record, scroll down until you see the section "Protocol Subject"
+* From the base protocol record you just created, scroll down until you see the section "Protocol Subject"
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
 
-2. Click the "Add" link in the upper right corner of the "Protocol Subject" section. 
+* Click the "Add" link in the upper right corner of the "Protocol Subject" section. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add.png)
 
-3. In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
+* In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select.png)
 
-4. Click the checkboxes of your desired subject terms.
+* Click the checkboxes of your desired subject terms.
 
-5. When finished, click _Submit_ in the upper right corner to save your data.
+* When finished, click _Submit_ in the upper right corner to save your data.
 
-**Remember to do this for both the Protocol Subject and Protocol Keywords sections.**
+* Repeat for each subject term you wish to add.
 
-### 3b. Add Protocol Author(s)
+<a name="keywords"/>
+
+## Add Keywords (Required)
+
+The process for adding Keywords is basically the same as for Subject Terms. 
+
+Although only one Keyword is required for a protocol, we **highly recommend adding two or three** to make your protocol easier to search.
+
+* If you need **to add a keyword, send email to Todd Valerius** at [todd@valeriuslab.org](mailto:todd@valeriuslab.org). Please make sure you've searched the existing list before requesting a new term.
+
+* From the base protocol record, scroll down until you see the section "Protocol Keyword"
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+
+* Click the "Add" link in the upper right corner of the "Protocol Keyword" section. 
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add.png)
+
+* In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
+
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select.png)
+
+* Click the checkboxes of your desired keywords.
+
+* When finished, click _Submit_ in the upper right corner to save your data.
+
+<a name="authors"/>
+
+### Add Protocol Authors (Required)
 
 * From your new protocol record, scroll down until you see the section "Protocol Authors".
 
@@ -124,7 +177,7 @@ The 'Create Protocol Author Record' tab appears.
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-choose-person.png)
 
-3a.  If you cannot find the author, click the "+" button to create a new author record. 
+* If you cannot find the author, click the "+" button to create a new author record. 
 
 ![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-add-person.png)
 
@@ -138,58 +191,85 @@ A "Create Person Record' tab appears.
 - Click **Submit Data** to add the person as a protocol author. Close this tab.
 - Go back to the base Protocols tab and you will see the new author(s) appear in the Protocol Author's section.
 
+<a name="figures"/>
 
-## 4. Adding and embedding Figures (images, videos, other files)
+## Add Figures (images/videos)
 
 Note: The 'Figures' section was primarily intended for adding images to a protocol but is also useful for videos or other supplemental files. For simplicity, we'll refer to image files below.
 
 The process of adding image files to a protocol is two-fold: you add the file to the Figures section and then embed it where desired in the base protocol.
 
-### 4.a Add a Figure record
+* Navigate to the protocol where you want to add the figure, make sure you are logged in and click _Show Related Records_ if necessary.
 
-1. Navigate to the protocol where you want to add the figure, make sure you are logged in and click "Show Related Records" if necessary.
-2. Scroll down to the *Figures* section and click **Add**. A new tab appears with a form
-image
-
-5. Fill in the fields and then upload your figure in the *URI* field by clicking **Submit File**, navigating to your file and clicking **Open**. Save the record by clicking "Submit Data"
-image
-
-6. The figure now appears in the _Figures_ section. 
+* Scroll down to the _Figures_ section and click **Add**. A new tab appears with a form.
 
 image
 
-### 4.b Embed figure in the protocol
+* Fill in the fields and then upload your figure in the _URI_ field by clicking **Submit File**, navigating to your file and clicking **Open**. 
 
-1. In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
-image
-2. Scroll back up to the top of the protocol and click **Edit**.
-image
-3. In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
-
-`![alt text](URI-of-image-you-copied-in-step#7)`
+* Save the record by clicking _Submit Data_.
 
 image
 
-## 6. Deleting protocols
+* The figure now appears in the _Figures_ section. 
+
+image
+
+<a name="embed"/>
+
+### Embed Figure in the Protocol
+
+Note you can only embed an image file. For video files, you may only add a link to the URI for the figure (for information on how to add a link, see [Formatting with Markdown](Formatting-with-Markdown)).
+
+* In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
+
+image
+
+* Scroll back up to the top of the protocol and click **Edit**.
+
+image
+
+* In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
+
+`![alt text](URI-of-image-you-uploaded)`
+
+image
+
+* Your figure now appears in the text field.
+
+image
+
+<a name="editing"/>
+
+## Editing Protocols
+
+To edit a protocol, simply navigate to the protocol, make sure you are logged in, and then click "Edit" in the record header.
+
+image of edit link in record header.
+
+<a name="deleting"/>
+
+## Deleting Protocols
 
 Before you can delete a protocol, you must first delete any linked records. This means 'un-linking' the keywords, subject terms and authors.
 
-0) Navigate to the protocol you wish to delete and log in.
-1) Scroll down below the base protocol until you see the 'Protocol Subject', 'Protocol Keywords', 'Protocol Authors' and 'Figures' sections.
+* First, make sure you navigate to the protocol you wish to delete and are logged in.
+
+* Scroll down below the base protocol until you see the 'Protocol Subject', 'Protocol Keywords', 'Protocol Authors' and 'Figures' sections.
 
 ![Records sections](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
 
-2) For the 'Protocol Subject' and 'Protocol Keywords'sections, click "Edit" in the upper right corner of the section. Then click the "x" icon in the Actions columns to delete (un-link) each and every record in that section.
+* For the 'Protocol Subject' and 'Protocol Keywords' sections, click _Edit_ in the upper right corner of the section. Then click the "x" icon in the Actions columns to delete (un-link) each and every record in that section.
 
 ![Choose Edit](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-edit.png)
 
 ![Un-link Subject](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-subject.png)
 
-3) For the 'Protocol Authors' and 'Figures' section, click the 'garbage can' icon to delete each and every record in that section.
+* For the 'Protocol Authors' and 'Figures' sections, click the 'garbage can' icon to delete each and every record in that section.
 
 ![Delete authors](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-authors.png)
 
-4) Once all of the related records are deleted, scroll back up to the top of the protocol and click the "Delete" link.
+* Once all of the related records are deleted, scroll back up to the top of the protocol and click the "Delete" link.
 
 ![Delete base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-delete-option.png)
 
