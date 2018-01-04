@@ -1,5 +1,4 @@
-This is intended as a quick reference to help format text in text fields.
-
+This is intended as a quick reference to help format text in text fields. 
 
 ##### Table of Contents  
 [Headers](#headers)  
@@ -407,5 +406,6 @@ Or, in pure Markdown, but losing the image sizing and border:
 Referencing a bug by #bugID in your git commit links it to the slip. For example #1. 
 
 ---
+(Using documentation from the adam-p markdown here repo - Copyright © 2018 Adam Pritchard)
 
 License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)

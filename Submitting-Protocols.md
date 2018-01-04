@@ -14,7 +14,7 @@ If you have any questions or feedback, please send them to your consortium's hel
 [Notes (Read This First)](#notes)  
 [Are you in the `kidney-writers` group?](#globus)  
 [Create the base Protocol Record (Required)](#base-record)  
-[Add Subject Terms (Required)](#subject)  
+[Add Subject Terms (Required)](#subjects)  
 [Add Keywords (Required)](#keywords)  
 [Add Protocol Authors (Required)](#authors)  
 [Add Figures (images/videos)](#figures)  
@@ -30,19 +30,19 @@ Adding a protocol involves the following steps:
 
 *  Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
 
-* [Create the base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#2-create-the-base-protocol-record). 
+* [Create the base protocol](#base-record). 
 
 * Add at least one of each of these records: 
 
-    * [Subject Terms](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) 
-    * [Keywords](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3a-subject-terms-and-keywords) 
-    * [Authors](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#3b-add-protocol-authors)
-* (Optional) [Add Figures (related images or videos)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#4-adding-and-embedding-figures-images-videos-other-files) and [embed them] in the base protocol.
+    * [Subject Terms](#subjects) 
+    * [Keywords](#keywords) 
+    * [Authors](#authors)
+* (Optional) [Add Figures (related images or videos)](#figures) and [embed them](#embed) in the base protocol.
 
 In addition you may need to:
 
-* [Edit a protocol](#)
-* [Delete a protocol](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#6-deleting-protocols)
+* [Edit a protocol](#editing)
+* [Delete a protocol](#deleting)
 
 <a name="notes"/>
 
@@ -80,14 +80,13 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 Note that you can also go to _any_ Data Browser page and click _Create_ in the navigation bar (blue bar at top) and choose _Protocol_, then _Protocol_ again.
 
-* Fill in the fields. Note that the following fields marked with a red asterisk are required: ([Find more information about formatting your larger text fields here](#).)
+* Fill in the fields. Note that the following fields marked with a red asterisk are required: (You can format text using Markdown. [Find more information about formatting your larger text fields here](Formatting-with-Markdown).)
 
   * _Title_: Please provide a concise but informative title that describes the protocol to unfamiliar users.
   * _Abstract_: Add a short paragraph describing the protocol further
   * _Procedure_: Enter the actual steps to perform the protocol.
   * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
-  
-* _Curation Status_: This is also a required field, but requires more explanation.
+  * _Curation Status_: Use the following table to determine the status you should use:
 
 | Use this Curation Status: | When you are:                                                                                                                      |
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
@@ -101,7 +100,7 @@ Note: once the Hub has performed internal review for quality control, they will 
 
 * When finished, scroll back to the top of the page and click _Submit Data_.
 
-<a name="subject"/>
+<a name="subjects"/>
 
 ## Add Subject Terms (Required)
 
@@ -141,11 +140,11 @@ Although only one Keyword is required for a protocol, we **highly recommend addi
 
 * Click the "Add" link in the upper right corner of the "Protocol Keyword" section. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add.png)
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add-keywords.png)
 
 * In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select.png)
+![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select-keywords.png)
 
 * Click the checkboxes of your desired keywords.
 
@@ -197,23 +196,19 @@ A "Create Person Record' tab appears.
 
 Note: The 'Figures' section was primarily intended for adding images to a protocol but is also useful for videos or other supplemental files. For simplicity, we'll refer to image files below.
 
-The process of adding image files to a protocol is two-fold: you add the file to the Figures section and then embed it where desired in the base protocol.
+The process of adding image files to a protocol is two-fold: you add the file to the _Figures_ section and then embed it where desired in the base protocol.
 
-* Navigate to the protocol where you want to add the figure, make sure you are logged in and click _Show Related Records_ if necessary.
+* Navigate to the protocol where you want to add the figure, make sure you are logged in and click _Show Related Records_ if necessary and scroll down to the _Figures_ section.
 
 * Scroll down to the _Figures_ section and click **Add**. A new tab appears with a form.
 
-image
+![Screenshot of clicking to add a figure](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-add-figures.png)
 
 * Fill in the fields and then upload your figure in the _URI_ field by clicking **Submit File**, navigating to your file and clicking **Open**. 
 
-* Save the record by clicking _Submit Data_.
+![Screenshot of clicking to upload a figure file](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-upload-figures.png)
 
-image
-
-* The figure now appears in the _Figures_ section. 
-
-image
+* Save the record by clicking _Submit Data_. Your figure now appears in the _Figures_ section. 
 
 <a name="embed"/>
 
@@ -223,21 +218,21 @@ Note you can only embed an image file. For video files, you may only add a link 
 
 * In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
 
-image
+![Screenshot displaying where to copy the URI](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-copy-uri.png)
 
 * Scroll back up to the top of the protocol and click **Edit**.
 
-image
+![Screenshot of Edit link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
 
 * In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
 
 `![alt text](URI-of-image-you-uploaded)`
 
-image
+![Example of Markdown markup for embedding a figure](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-embed-figures.png)
 
 * Your figure now appears in the text field.
 
-image
+![Results of markup](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-figure-appears.png)
 
 <a name="editing"/>
 
@@ -245,7 +240,7 @@ image
 
 To edit a protocol, simply navigate to the protocol, make sure you are logged in, and then click "Edit" in the record header.
 
-image of edit link in record header.
+![Screenshot of Edit link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
 
 <a name="deleting"/>
 
