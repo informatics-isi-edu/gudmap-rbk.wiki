@@ -10,7 +10,9 @@ If you have any questions or feedback, please send them to your consortium's hel
 * Tutorial Videos (Coming Soon)
 
 <a name="toc"/>
-##### Table of Contents for Submitting Antibody Tests documentation  
+
+##### Table of Contents for Submitting Antibody Tests documentation 
+ 
 [Overview](#overview)  
 [Schema](#schema)  
 [Are you in the `kidney-writers` group?](#globus)  
@@ -22,6 +24,7 @@ If you have any questions or feedback, please send them to your consortium's hel
 [Add additional tests by copying](#copy)
 
 <a name="overview"/>
+
 ## Overview
 
 Adding antibody validation data involves the following steps:
@@ -35,7 +38,9 @@ Adding antibody validation data involves the following steps:
 * You may also 'bulk add' several test records if they are similar (ie, only the media type and outcome are different).
 
 <a name="schema"/>
+
 ## Antibodies Schema
+
 ![Antibody schema diagram](https://github.com/informatics-isi-edu/rbk-public/blob/master/wiki-images/antibody_schema.jpg)
 
 The Antibody schema contains two main tables:
@@ -48,6 +53,7 @@ Other related tables include:
 * Various vocabulary tables.
 
 <a name="globus"/>
+
 ## Are you in the `kidney-writers` group? (Required)
 
 If you haven't already done so, go to this link to join the group: [https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
@@ -57,6 +63,7 @@ Once you are approved, you will have editing access to the Data Browser.
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
 <a name="search-antibody"/>
+
 ## Search for the antibody you're working on
 
 * Go to [https://www.rebuildingakidney.org](https://www.rebuildingakidney.org) and select `Antibody Validation` from the `Resources` menu.
@@ -68,6 +75,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 image
 
 <a name="create-antibody"/>
+
 ## If you cannot find the antibody, create a new antibody record
 
 * Click the `+ Create` button. Alternatively, from the navigation bar, click the `Create` link, select `Antibody`, then `Antibodies`.
@@ -80,6 +88,7 @@ image
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP Consortium.
   
 <a name="create-antibody-test"/>
+
 ## Create your new antibody test record
 
 * Click the `+ Create` button. Alternatively, from the navigation bar, click the `Create` link, select `Antibody`, then `Antibody Test`.
@@ -104,6 +113,7 @@ image
 image of Edit
 
 <a name="distribution"/>
+
 ## Add distribution terms to your antibody test record
 
 * Scroll to the bottom of the antibody test record until you see a section labelled `Distribution`. This is our term for cell types / anatomical regions relevant to this antibody test.
@@ -120,6 +130,7 @@ image new form
 * Repeat for as many distributions as desired.
 
 <a name="test-results"/>
+
 ## Add test summary sheets and images (Required)
 
 Near the bottom of the newly-created antibody test record, you'll see empty sections labelled `Test Summary Sheets` for PDF summaries of the test, and `Test Images` for slide images relevant to the test.
@@ -167,6 +178,7 @@ image
 image
 
 <a name="copy"/>
+
 ## Add additional tests by copying
 
 If you've done several tests that are mostly the same (e.g., two tests that differ only by media type and outcome), you can save time by copying an existing test and modifying it.
