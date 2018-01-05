@@ -10,9 +10,9 @@ The following status codes apply when you are editing and submitting your data:
 
 | Use this Curation Status: | When you are:                                                                                                                      |
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| _In Preparation_            | still working on your data submission (this is the default). Not viewable by the public.                            |
-| _PI Review_                 | ready for your PI (or designated reviewer) to review and approve your work. Not viewable by the public.             |
-| _Submitted_                 | ready for the Hub/Biocurator to review it. Not viewable by the public. |
+| _In Preparation_            | Still working on your data submission (this is the default). Not viewable by the public.                            |
+| _PI Review_                 | Ready for your PI (or designated reviewer) to review and approve your work. Not viewable by the public.             |
+| _Submitted_                 | Ready for the Hub/Biocurator to review it. Not viewable by the public. |
 
 The following status codes apply once the Hub starts reviewing your data until it is finally visible to the public:
 
