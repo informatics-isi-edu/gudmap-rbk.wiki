@@ -21,4 +21,4 @@ The following status codes apply once the Hub starts reviewing your data until i
 | _Hub Attention_            | Initial review by the Hub - for protocols, this usually means a triage to see if anything major is missing or confusing.   |
 | _Biocurator Review_  | For more complex data, the Biocurator reviews to make sure the data is correct and that there are enough fields filled out so that is more easily discoverable in the Data Browser.             |
 | _Amendment_                 | Something has been flagged by the Hub or Biocurator and they are working with the project to amend the data |
-| _Released_                 | Everything checks out and the data is now visible by the public. |
+| _Released_                 | Everything checks out and **the data is now visible by the public**. |
