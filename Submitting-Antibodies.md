@@ -85,7 +85,10 @@ image
   * _Catalog Number_
   * _Host Species_
   * _Protein Target_: Note that this list comes from the NCBI Gene List and should include all proteins. Also, you will soon be able to search on synonyms. 
-  * _Curation Status_: Choose either _In Preparation_ (still drafting), _PI Review_ (ready for internal approval), or _Submitted_ (ready for Hub review). Your data will not be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+  * _Curation Status_: Choose either
+    * _In Preparation_ (still drafting), 
+    * _PI Review_ (ready for internal approval), or 
+    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP Consortium.
   
 <a name="create-antibody-test"/>

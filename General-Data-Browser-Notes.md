@@ -22,7 +22,7 @@ There are also links on the homepages of both websites that link into the Data B
 
 ### Filtering sidebar
 
-## Selection menus
+### Selection menus
 
 Most of our data entry forms will include menus from which you'll choose from pre-defined values.
 
@@ -31,7 +31,7 @@ Most of our data entry forms will include menus from which you'll choose from pr
 * Click anywhere else in a row to see more information about that option.
 * If none of the existing options is what you want, you may add a new one by clicking the `+` sign in the upper right-hand corner of the popup window.
 
-## Bulk add
+### Bulk add
 
 In certain forms, you have the option of clicking the `+` sign to copy the form horizontally across the screen. Each time you click `+`, another form is added.
 
