@@ -102,7 +102,10 @@ image
 * Select the values for each relevant field. The required fields are:
   * _Antibody Product ID_
   * _Protein Target_: Note that this list comes from the NCBI Gene List and should include all proteins. Also, you will soon be able to search on synonyms. 
-  * _Curation Status_: Choose either _In Preparation_ (still drafting), _PI Review_ (ready for internal approval), or _Submitted_ (ready for Hub review). Your data will not be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+  * _Curation Status_: Choose either
+    * _In Preparation_ (still drafting), 
+    * _PI Review_ (ready for internal approval), or 
+    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
   * _Principal Investigator_: Choose the name of your project's contact PI.
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
   
@@ -164,7 +167,10 @@ image
     
     * Fill in the fields on the form. Required fields are:
       * _Principal Investigator_: Choose the name of the contact PI for your project. If their name isn't available, please contact the Hub.
-      * _Curation Status_: Choose either _In Preparation_ (still drafting), _PI Review_ (ready for internal approval), or _Submitted_ (ready for Hub review). Your data will not be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+      * _Curation Status_: Choose either
+        * _In Preparation_ (still drafting), 
+        * _PI Review_ (ready for internal approval), or 
+        * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
       * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
       * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
       

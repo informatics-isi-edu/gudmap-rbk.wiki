@@ -62,9 +62,10 @@ Note that you can also go to _any_ Data Browser page and click _Create_ in the n
   * _Abstract_: Add a short paragraph describing the protocol further
   * _Procedure_: Enter the actual steps to perform the protocol.
   * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
-  * _Curation Status_: Choose either _In Preparation_ (still drafting), _PI Review_ (ready for internal approval), or _Submitted_ (ready for Hub review). Your data will not be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
-
-Note: once the Hub has performed internal review for quality control, they will change the status to "Release" and **the record will finally be viewable by the public**.
+  * _Curation Status_: Choose either
+    * _In Preparation_ (still drafting), 
+    * _PI Review_ (ready for internal approval), or 
+    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
 
 * When finished, scroll back to the top of the page and click _Submit Data_.
 
