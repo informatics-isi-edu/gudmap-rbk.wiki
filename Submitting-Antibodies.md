@@ -12,16 +12,15 @@ If you have any questions or feedback, please send them to your consortium's hel
 <a name="toc"/>
 
 ##### Table of Contents for Submitting Antibody Tests documentation 
- 
 [Overview](#overview)  
 [Schema](#schema)  
 [Are you in the `kidney-writers` group?](#globus)  
-[Search for the antibody you're working on](#search-antibody)
-[If you cannot find the antibody, create a new antibody record](#create-antibody)
+[Search for the antibody you're working on](#search-antibody)   
+[If you cannot find the antibody, create a new antibody record](#create-antibody)    
 [Create your new antibody test record (Required)](#create-antibody-test)  
-[Add distribution terms](#distribution)
-[Add test summary sheets and images (Required)](#test-results)
-[Add additional tests by copying](#copy)
+[Add distribution terms](#distribution)   
+[Add test summary sheets and images (Required)](#test-results)   
+[Add additional tests by copying](#copy)   
 
 <a name="overview"/>
 
@@ -31,7 +30,8 @@ Adding antibody validation data involves the following steps:
 
 * Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
 * Search that antibody data already exists for your test.
-* If it doesn't, then create an antibody test record.
+* If it doesn't, then create an antibody record.
+* Create an antibody test record.
 * Add distribution terms to your antibody test record.
 * Add any images or other media.
 * Add a test summary sheet.
@@ -71,6 +71,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 * In the navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
 
 * This will take you to the antibody search page, which you can use to find out if the antibody you're working on is already listed in our database. Start typing the name of the antibody in the search field or use the filtering sidebar on the left to narrow down the results.
+* If your antibody is there, you can go ahead and [create the antibody test record](#create-antibody-test).
 
 image
 
