@@ -4,13 +4,15 @@ This page provides instructions for adding protocols to the GUDMAP/RBK Data Expl
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* Submitting Protocols documentation (below)
+* [Documentation (below)](#toc)
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12062017-data_submission_workshop-protocols-final.pptx?raw=true)
-* [Webinar Replay (41:12)](https://youtu.be/n-Z8O-ldoyk)
+* [Webinar Replay 12/6/17 (41:12)](https://youtu.be/n-Z8O-ldoyk)
 * Tutorial Videos (Coming Soon)
 
+<a name="toc"/>
 ##### Table of Contents for Submitting Protocols documentation  
-[Overview](#overview)  
+
+[Schema](#schema)  
 [Notes (Read This First)](#notes)  
 [Are you in the `kidney-writers` group?](#globus)  
 [Create the base Protocol Record (Required)](#base-record)  
@@ -22,49 +24,23 @@ If you have any questions or feedback, please send them to your consortium's hel
 [Editing Protocols](#editing)  
 [Deleting Protocols](#deleting)  
 
-<a name="overview"/>
+<a name="schema"/>
 
-## Overview
+# Schema Overview
 
-Adding a protocol involves the following steps:
-
-*  Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
-
-* [Create the base protocol](#base-record). 
-
-* Add at least one of each of these records: 
-
-    * [Subject Terms](#subjects) 
-    * [Keywords](#keywords) 
-    * [Authors](#authors)
-* (Optional) [Add Figures (related images or videos)](#figures) and [embed them](#embed) in the base protocol.
-
-In addition you may need to:
-
-* [Edit a protocol](#editing)
-* [Delete a protocol](#deleting)
+TBD
 
 <a name="notes"/>
 
-## Notes (Read This First)
 
-* When we talk about the Data Browser, we refer to the RBK/GUDMAP data repository pages with the blue header saying "RBK/GUDMAP Resources" that look like this:
-
-![Screenshot of typical Data Browser header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/data-browser-header.png)
-
-* **GUDMAP and RBK share the same Data Browser** which allows for the best inter-linking between the both consortiums' data. 
-
-* You can access the Data Browser by going to **either** [beta.gudmap.org](https://beta.gudmap.org) or [www.rebuildingakidney.org](https://www.rebuildingakidney.org) and clicking the data links under _Resources_.
-
-* If you are logged in but don't see the records that you expect, click _Show All Related Records_.
-
-* When adding related records, you may need to refresh the page after submitting to see your results.
 
 <a name="globus"/>
 
 ## Are you in the `kidney-writers` group? (Required)
 
 If you haven't already done so, go to this link to join the group: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
+
+Once you are approved, you will be able to login to the Data Browser with editing access. 
 
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
@@ -86,15 +62,7 @@ Note that you can also go to _any_ Data Browser page and click _Create_ in the n
   * _Abstract_: Add a short paragraph describing the protocol further
   * _Procedure_: Enter the actual steps to perform the protocol.
   * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
-  * _Curation Status_: Use the following table to determine the status you should use:
-
-| Use this Curation Status: | When you are:                                                                                                                      |
-|---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| _In Preparation_            | still working on your data submission (this is the default). Not viewable by the public.                            |
-| _PI Review_                 | ready for your PI (or designated reviewer) to review and approve your work. Not viewable by the public.             |
-| _Submitted_                 | ready for the Hub/Biocurator to review it. Not viewable by the public. |
-
-[For a complete description of the Curation Process, click here.](#)
+  * _Curation Status_: Choose either _In Preparation_ (still drafting), _PI Review_ (ready for internal approval), or _Submitted_ (ready for Hub review). Your data will not be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
 
 Note: once the Hub has performed internal review for quality control, they will change the status to "Release" and **the record will finally be viewable by the public**.
 
