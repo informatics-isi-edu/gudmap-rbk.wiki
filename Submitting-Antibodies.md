@@ -39,7 +39,7 @@ Adding antibody validation data involves the following steps:
 
 <a name="schema"/>
 
-## Antibodies Schema
+## Schema
 
 ![Antibody schema diagram](https://github.com/informatics-isi-edu/rbk-public/blob/master/wiki-images/antibody_schema.jpg)
 
@@ -66,9 +66,9 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 ## Search for the antibody you're working on
 
-* Go to [https://www.rebuildingakidney.org](https://www.rebuildingakidney.org) and select `Antibody Validation` from the `Resources` menu.
+* Go to [https://www.rebuildingakidney.org](https://www.rebuildingakidney.org) and in the top navigation, click `Resources` and then select `Antibody Validation`.
 
-* In the navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
+* In the top navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
 
 * This will take you to the antibody search page, which you can use to find out if the antibody you're working on is already listed in our database. Start typing the name of the antibody in the search field or use the filtering sidebar on the left to narrow down the results.
 
