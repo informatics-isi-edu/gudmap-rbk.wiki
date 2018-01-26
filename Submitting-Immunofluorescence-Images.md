@@ -100,11 +100,11 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 ![Create Slide Video Record form window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-add-link-video.png)
 
-* Fill out the **Create Slide Video Record** form.
+* Fill out the **Create Slide Video Record** form. 
 
 ![Create Slide Video Record form window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-create-slide-video-record.png)
 
-* Upload your video file by clicking on the _Select File_ button in the _Download Link_ field.
+* Upload your video file by clicking on the _Select File_ button in the _Download Link_ field. **Note: At this time, please submit mp4 file format. This allows users to view the movie in the browser window.** For best results, use 16:9 aspect ratio and high resolution (ideally 1080p).
 
 ![Download link](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-create-slide-video-record-download.png)
 
