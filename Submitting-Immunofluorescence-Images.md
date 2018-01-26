@@ -36,7 +36,7 @@ To add immunofluorescence slides to the Data Browser, you'll first add a base "S
 
 The following represents how different tables in the Data Browser are related in order to form the Immunofluorescence data record.
 
-![Screenshot of IF slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-schema.png)
+![Screenshot of IF slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-schema.jpg)
 
 <a name="globus"/>
 
@@ -77,14 +77,14 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 Once you have the basic Slide record, scroll down further to view other types of data you may associate (link) with the slide: Genes, Expression Regions and Antibodies. For each section, the procedure is basically the same: 
 
-* View the Slide record you want to add info to (click _Search_ > _Gene Expression Data_ > _Immunofluorescence Slides and Video_, search for your record and click the eye icon to View).
+* View the Slide record you want to add info to (click _Search_ > _Gene Expression Data_ > _Immunofluorescence Slides and Video_, search for your record and click the eye icon in the _Actions_ column to View).
 
-  ![Clicking the eye icon to view](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/click-eye-icon.png)
+  ![Clicking the eye icon to view](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-viewing.png)
   
 * Make sure you are logged in.
 * Scroll down to the section you want to add information for and click _Add_ on the right side of the page.
 
-![Clicking the Add link of the gene section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-click-to-add.png)
+![Clicking the Add link of the gene section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-add-link.png)
 
 * Search for existing data and select it (you may select multiple values).
 
@@ -98,7 +98,7 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 * Scroll down to the **Slide Videos** section and click the _Add_ link on the right side of the page.
 
-Videos section Add link.
+![Create Slide Video Record form window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-add-link-video.png)
 
 * Fill out the **Create Slide Video Record** form.
 
@@ -147,7 +147,7 @@ Videos section Add link.
 
 To delete an IF Slide record:
 
-* Scroll down the record to the sections for Genes, BLAH BLAH
+* Scroll down the record to the sections for Genes, Expression Regions, Antibodies and Videos.
 * In each of these sections, unlink the entries by clicking the 'x' icon in the _Actions_ columns.
 
 ![Unlink Gene](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-unlink-gene.png)
