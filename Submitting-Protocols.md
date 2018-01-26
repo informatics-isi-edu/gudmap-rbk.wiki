@@ -10,6 +10,7 @@ If you have any questions or feedback, please send them to your consortium's hel
 * Tutorial Videos (Coming Soon)
 
 <a name="toc"/>
+
 ##### Table of Contents for Submitting Protocols documentation  
 
 [Schema](#schema)  
