@@ -54,6 +54,8 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
   Note that you can also access this from the GUDMAP site - [https://beta.gudmap.org/chaise/recordedit/#2/Immunofluorescence:Slide](https://beta.gudmap.org/chaise/recordedit/#2/Immunofluorescence:Slide) - either URL points to the same database.
   
+  The Create form appears.
+  
   ![Screenshot of IF slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-slide-record-form.png)
   
   * Select the values for each relevant field. The **required** fields are listed, but the more fields you fill out the easier the data is to find:

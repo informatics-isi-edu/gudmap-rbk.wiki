@@ -17,21 +17,23 @@ If you have any questions or feedback, please send them to your consortium's hel
 [Overview](#overview)  
 [Schema](#schema)  
 [Are you in the `kidney-writers` group?](#globus)  
-[Create the Histology Slide Record](#create-slide)
-[Adding Annotations](#annotations)
-[Delete Slides](#delete)
+[Create the Histology Slide Record](#create-slide)  
+[Adding Annotations](#annotations)  
+[Delete Slides](#delete)  
 
 <a name="overview"/>
 
 ## Overview
 
-To submit histological slides, you simply create a new Histological record, fill out the form and upload your CZI file. The system will process the image and after an hour, the image appears in a viewer that allows a user to view the image in the browser, distinguish channels, use scale bar, zoom in and out and create annotations.
+To submit histological slides, you create a new Histological Slides record, fill out the form and upload your CZI file. 
+
+Once the slide is submitted to the Hub (via the _Curation Status_ field), the system will process the image. The image is then displayed in the browser via a special viewer that displays channels, a scale bar,  and allows you to zoom in and out and create annotations.
 
 <a name="schema"/>
 
 ## Schema
 
-![Screenshot of Histological Slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-schema.png)
+![Histological Slide schema diagram](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-schema.png)
 
 <a name="globus"/>
 
@@ -46,10 +48,14 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 ## Create Histological Slide record
 
 * Go to [https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)](https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)) and click "Create". 
-  
-    images
+
+    ![Screenshot of Create link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
     
     You may also go to the top navigation bar, click `Create` then `Histological Images`.
+    
+    The Create form appears.
+    
+    ![Screenshot of Histological Slide record create form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-create-form.png)
 
 * Select the values for each relevant field. The **required** fields are listed, but the more fields you fill out the easier the data is to find:
   * _Name_: Please use a short descriptive name to help users understand what the image represents.
@@ -76,6 +82,7 @@ Once you have finished any internal review designated by your lab and you set th
 
 The system runs a script every hour that looks in the queue and processes the CZI files there, which will take an additional 30 minutes per file. So it may take up to 1-2 hours for your CZI file to be processed and available in the viewer. The raw file is immediately available.
 
+<!--
 <a name="annotations"/>
 
 ## Adding Annotations
@@ -97,6 +104,7 @@ A new small form appears: "New Rectangle Annotation".
 images 
 
 * Add a description, choose the appropriate anatomical term from the dropdown list and click Submit.
+-->
 
 <a name="delete"/>
 
@@ -104,9 +112,9 @@ images
 
 To delete the Histological slide record, you must first delete the system-generated image.
 
-Go to the record you want to delete and make sure you are logged in.
+* Go to the record you want to delete and make sure you are logged in.
 
-* Scroll down to the "Images" section and click "Table Display" a link to the right side of the section.
+* Scroll down to the "Images" section and click "Table Display" (a link to the right side of the section).
 
 images 
 
@@ -116,5 +124,5 @@ images
 
 * Once all the images in this table are deleted, scroll back up to the top of the record and click "Delete" in the record header.
 
-images 
+chaise-delete-option.png
 
