@@ -11,71 +11,110 @@ If you have any questions or feedback, please send them to your consortium's hel
 * [Webinar Replay (18:40)](https://youtu.be/fY9wQmn4KE0)
 * Tutorial Videos (Coming Soon)
 
+<a name="toc"/>
 
-## Submitting Histological Images (GUDMAP)
+##### Table of Contents 
+[Overview](#overview)  
+[Schema](#schema)  
+[Are you in the `kidney-writers` group?](#globus)  
+[Create the Histology Slide Record](#create-slide)
+[Adding Annotations](#annotations)
+[Delete Slides](#delete)
 
-### 0. Join the `kidney-writers` group. 
+<a name="overview"/>
+
+## Overview
+
+To submit histological slides, you simply create a new Histological record, fill out the form and upload your CZI file. The system will process the image and after an hour, the image appears in a viewer that allows a user to view the image in the browser, distinguish channels, use scale bar, zoom in and out and create annotations.
+
+<a name="schema"/>
+
+## Schema
+
+![Screenshot of Histological Slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-schema.png)
+
+<a name="globus"/>
+
+## Are you in the `kidney-writers` group?
+
 If you haven't already done so, go to this link to join the group: [https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
 
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 
-### 1. Create metadata using data explorer
-* [Create slides](https://www.rebuildingakidney.org/chaise/recordedit/#2/Histological_Images:HE_Slide)
-* In the `Name` field enter the name of the file (w/o its extension) you will upload by means of the `iobox`. 
-* Optional, provide values for the other fields. 
-* Click the `Submit Data` button.
+<a name="create slide"/>
 
-### 2. Assay submission
-#### Submit files to the HUB using `rsync`, `scp`
-* Get an account with the hub. 
-  - Generate ssh keys. The instruction on how to generate ssh keys can be found [here](https://github.com/informatics-isi-edu/rbk-public/wiki/Access-our-server#generate-ssh-keys).
-  - Send an account creation request along with preferred userid and the public key (generated from the previous step) to help@rebuildingakidney.org.
-* Upload files to `data-staging.isrd.isi.edu`. Please follow the file naming convention below.
-  * To sync up a directory, use the `rsync` command. 
-```
-# Copy the directory <local_dir> to ~/<destination_dir>
-# rsync -rvz <local_dir> <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
-rsync -rvz /home/rbkcc/NPC_stability  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq
+## Create Histological Slide record
 
-# Copy all files under <local_dir> and place them under ~/<destination_dir>
-# rsync -rvz <local_dir>/* <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
-rsync -rvz /home/rbkcc/NPC_stability/*  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability
+* Go to [https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)](https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)) and click "Create". 
+  
+    images
+    
+    You may also go to the top navigation bar, click `Create` then `Histological Images`.
 
-# Copy files that fit a pattern such as *.bam from <local_dir> to ~/<destination_dir>
-# rsync -tvz <local_dir>/*.bam <userid>@data-staging.isrd.isi.edu:~/<destination_dir>
-rsync -rvz /home/rbkcc/NPC_stability/*.bam  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability
+* Select the values for each relevant field. The **required** fields are listed, but the more fields you fill out the easier the data is to find:
+  * _Name_: Please use a short descriptive name to help users understand what the image represents.
+  * _Download Link_: Upload the raw CZI file.
+  * _Tissue_
+  * _Age Stage_
+  * _Specimen Fixation_
+  * _Embedding Medium_
+  * _Staining Protocol_
+  * _Curation Status_: Choose either:
+    * _In Preparation_: Use this status while still drafting the data.
+    * _PI Review_: Use this status when your data is ready for internal review. 
+    * _Submitted_: Use this status when your data is ready for Hub review. 
+    * **Note:** Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+  * _Principal Investigator_
+  * _Data Provider_
+  * _Consortium_
 
-```
+* Scroll back up to the top of the page and click the _Submit_ button to save the record.
 
-  * To upload a particular file.  
-```
-# rsync -vz <local_path>/<original file> <userid>@data-staging.isrd.isi.edu:~/<userid>/<destination dir>/
-rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/rbkcc/rnaseq/NPC_stability/mNPC_RNA#1.R1.fastq.gz
+## Processing the CZI file
 
-```
-#### File naming convention
-```
-gudmap/<file_name>.<file_extension>
+Once you have finished any internal review designated by your lab and you set the _Curation Status_ to _Submitted_, the CZI file will be added to the system queue for processing. 
 
-```
+The system runs a script every hour that looks in the queue and processes the CZI files there, which will take an additional 30 minutes per file. So it may take up to 1-2 hours for your CZI file to be processed and available in the viewer. The raw file is immediately available.
 
-where
-  - `<file_name>` should match the value you provided through the Data Explorer in the `Name` field.
-  - `<file_extension>` is one of the following file extensions that we current support:
+<a name="annotations"/>
 
-| File Extension |
-|---|
-| `czi` |
-| `svs` |
+## Adding Annotations
 
-Note: if the `<file_name>` is found in the data explorer, the files will be uploaded and associated with the specified slides. 
-#### Directory Structure
-```
-$userid
-  \- gudmap
-    \- <file_name>.<file_extension>
-    \- ...
+To add annotations to the processed CZI file:
 
+* Go to the slide record and make sure you are logged in. 
 
+* Scroll down to the "Images" section and click the "Annotations" button above the image you want to annotate.
 
+images 
+
+* Click the "Create Annotation" button and click and drag the part of the image you want to annotate.
+
+images
+
+A new small form appears: "New Rectangle Annotation".
+
+images 
+
+* Add a description, choose the appropriate anatomical term from the dropdown list and click Submit.
+
+<a name="delete"/>
+
+## Deleting Histological Slide
+
+To delete the Histological slide record, you must first delete the system-generated image.
+
+Go to the record you want to delete and make sure you are logged in.
+
+* Scroll down to the "Images" section and click "Table Display" a link to the right side of the section.
+
+images 
+
+* For each image, click the trashcan (delete) icon in the "Actions" column. A confirmation window will open - click "Confirm".
+
+images 
+
+* Once all the images in this table are deleted, scroll back up to the top of the record and click "Delete" in the record header.
+
+images 
 
