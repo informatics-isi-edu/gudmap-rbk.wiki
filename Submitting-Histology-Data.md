@@ -1,4 +1,4 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
+# Submitting Histology Data
 
 This page provides instructions for adding histological (H&E) images to the GUDMAP/RBK Data Explorer.
 
@@ -6,7 +6,7 @@ Below are also links to other training and help materials available.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* Submitting Histological Images documentation (below)
+* Submitting Histological Images documentation ([below](#toc))
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12122017-data_submission_workshop-he.pptx?raw=true)
 * [Webinar Replay (18:40)](https://youtu.be/fY9wQmn4KE0)
 * Tutorial Videos (Coming Soon)
@@ -33,7 +33,7 @@ Once the slide is submitted to the Hub (via the _Curation Status_ field), the sy
 
 ## Schema
 
-![Histological Slide schema diagram](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-schema.png)
+![Histological Slide schema diagram](wiki_images/submitting-data/hist-schema.png)
 
 <a name="globus"/>
 
@@ -49,13 +49,13 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 * Go to [https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)](https://beta.gudmap.org/chaise/recordset/#2/Histological_Images:HE_Slide@sort(RID)) and click "Create". 
 
-    ![Screenshot of Create link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
+    ![Screenshot of Create link in record header](wiki_images/submitting-data/chaise-create-option.png)
     
     You may also go to the top navigation bar, click `Create` then `Histological Images`.
     
     The Create form appears.
     
-    ![Screenshot of Histological Slide record create form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/hist-create-form.png)
+    ![Screenshot of Histological Slide record create form](wiki_images/submitting-data/hist-create-form.png)
 
 * Select the values for each relevant field. The **required** fields are listed, but the more fields you fill out the easier the data is to find:
   * _Name_: Please use a short descriptive name to help users understand what the image represents.

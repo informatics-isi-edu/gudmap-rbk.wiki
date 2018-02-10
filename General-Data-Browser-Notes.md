@@ -4,7 +4,7 @@ If you are new to using the GUDMAP/RBK Data Browser, it will be useful to review
 
 When we talk about the Data Browser, we refer to the RBK/GUDMAP data repository pages with the blue header saying "RBK/GUDMAP Resources" that look like this:
 
-![Screenshot of typical Data Browser header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/data-browser-header.png)
+![Screenshot of typical Data Browser header](wiki_images/submitting-data/data-browser-header.png)
 
 This is where actual data submitted by the GUDMAP/RBK projects are shared.
 

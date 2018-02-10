@@ -36,7 +36,7 @@ To add immunofluorescence slides to the Data Browser, you'll first add a base "S
 
 The following represents how different tables in the Data Browser are related in order to form the Immunofluorescence data record.
 
-![Screenshot of IF slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-schema.jpg)
+![Screenshot of IF slide record form](wiki_images/submitting-data/if-schema.jpg)
 
 <a name="globus"/>
 
@@ -56,7 +56,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
   
   The Create form appears.
   
-  ![Screenshot of IF slide record form](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-slide-record-form.png)
+  ![Screenshot of IF slide record form](wiki_images/submitting-data/if-slide-record-form.png)
   
   * Select the values for each relevant field. The **required** fields are listed, but the more fields you fill out the easier the data is to find:
     * _Name_: Please use a short descriptive name to help users understand what the image represents.
@@ -81,18 +81,18 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 * View the Slide record you want to add info to (click _Search_ > _Gene Expression Data_ > _Immunofluorescence Slides and Video_, search for your record and click the eye icon in the _Actions_ column to View).
 
-  ![Clicking the eye icon to view](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-viewing.png)
+  ![Clicking the eye icon to view](wiki_images/submitting-data/if-viewing.png)
   
 * Make sure you are logged in.
 * Scroll down to the section you want to add information for and click _Add_ on the right side of the page.
 
-![Clicking the Add link of the gene section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-add-link.png)
+![Clicking the Add link of the gene section](wiki_images/submitting-data/if-add-link.png)
 
 * Search for existing data and select it (you may select multiple values).
 
 * Click the _Submit Data_ button.
 
-![Choose Genes window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-search-select.png)
+![Choose Genes window](wiki_images/submitting-data/if-search-select.png)
 
 <a name="video"/>
 
@@ -100,15 +100,15 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 * Scroll down to the **Slide Videos** section and click the _Add_ link on the right side of the page.
 
-![Create Slide Video Record form window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-add-link-video.png)
+![Create Slide Video Record form window](wiki_images/submitting-data/if-add-link-video.png)
 
 * Fill out the **Create Slide Video Record** form. 
 
-![Create Slide Video Record form window](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-create-slide-video-record.png)
+![Create Slide Video Record form window](wiki_images/submitting-data/if-create-slide-video-record.png)
 
 * Upload your video file by clicking on the _Select File_ button in the _Download Link_ field. **Note: At this time, please submit mp4 file format. This allows users to view the movie in the browser window.** For best results, use 16:9 aspect ratio and high resolution (ideally 1080p).
 
-![Download link](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-create-slide-video-record-download.png)
+![Download link](wiki_images/submitting-data/if-create-slide-video-record-download.png)
 
 
 * Click the _Submit Data_ button.
@@ -152,8 +152,8 @@ To delete an IF Slide record:
 * Scroll down the record to the sections for Genes, Expression Regions, Antibodies and Videos.
 * In each of these sections, unlink the entries by clicking the 'x' icon in the _Actions_ columns.
 
-![Unlink Gene](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/if-unlink-gene.png)
+![Unlink Gene](wiki_images/submitting-data/if-unlink-gene.png)
 
 * Once all of the related records have been unlinked (deleted), then scroll up to the top of the record and click _Delete_.
 
-![Delete button](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-delete-option.png)
+![Delete button](wiki_images/submitting-data/chaise-delete-option.png)

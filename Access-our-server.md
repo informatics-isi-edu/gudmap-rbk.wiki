@@ -96,7 +96,7 @@ The key's randomart image is:
     * Click the “Save public key” button and save the file to your Documents folder and give it a `.pub` extension,e.g., `john_smith`.pub)
     * Click the “Save private key” button and save the file to the same directory you saved the public key and give it the same name but with extension .ppk (e.g., john_smith.ppk). 
 
-![ssh_keygen_windows1](https://github.com/informatics-isi-edu/rbk-www/blob/master/wiki-docs/ssh_keygen_windows1.png)
+![ssh_keygen_windows1](wiki_images/ssh_keygen_windows1.png)
 
 
 # Copy files/directories from your client machine to remote server

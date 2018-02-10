@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki)
 
-![Combined logo for RBK and GUDMAP](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/gudmap-rbk-github-icon.png)
+![Combined logo for RBK and GUDMAP](wiki_images/gudmap-rbk-github-icon.png)
 
 # Submitting Data
 * [Submitting Sequencing Data](Submitting-Sequencing-Data)

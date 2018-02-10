@@ -53,7 +53,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 * In the record header, click _Create_.
 
-![Screenshot pointing to the "Create" link in the record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-option.png)
+![Screenshot pointing to the "Create" link in the record header](wiki_images/submitting-data/chaise-create-option.png)
 
 Note that you can also go to _any_ Data Browser page and click _Create_ in the navigation bar (blue bar at top) and choose _Protocol_, then _Protocol_ again.
 
@@ -78,15 +78,15 @@ Although only one Subject Term is required for a protocol, we **highly recommend
 
 * From the base protocol record you just created, scroll down until you see the section "Protocol Subject"
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections.png)
 
 * Click the "Add" link in the upper right corner of the "Protocol Subject" section. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-choose-add.png)
 
 * In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-search-and-select.png)
 
 * Click the checkboxes of your desired subject terms.
 
@@ -106,15 +106,15 @@ Although only one Keyword is required for a protocol, we **highly recommend addi
 
 * From the base protocol record, scroll down until you see the section "Protocol Keyword"
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections.png)
 
 * Click the "Add" link in the upper right corner of the "Protocol Keyword" section. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-add-keywords.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-choose-add-keywords.png)
 
 * In the modal window, scroll through the list or start typing a term in the search box to narrow the results. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-search-and-select-keywords.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-search-and-select-keywords.png)
 
 * Click the checkboxes of your desired keywords.
 
@@ -126,33 +126,33 @@ Although only one Keyword is required for a protocol, we **highly recommend addi
 
 * From your new protocol record, scroll down until you see the section "Protocol Authors".
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-authors.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-authors.png)
 
 * Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-author-add.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-author-add.png)
 
 The 'Create Protocol Author Record' tab appears.
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-create-author-record.png)
 
 * Fill out the fields. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record-req-fields.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-create-author-record-req-fields.png)
 
 * In the _Correspondence Author_ field, select 'false' or 'true' to indicate whether this author is the contact person for this protocol.
 
 * In the _Author_ field, click "Select a value". In the modal window, Search for the person you want to add and select them.
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-choose-person.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-choose-person.png)
 
 * If you cannot find the author, click the "+" button to create a new author record. 
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-add-person.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-add-person.png)
 
 A "Create Person Record' tab appears.
 
-![Screenshot of related records section](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-create-author-record.png)
+![Screenshot of related records section](wiki_images/submitting-data/chaise-create-author-record.png)
 
 - Add the author's full name and email address at the minimum.
 - Click **Submit Data**. Close this tab.
@@ -172,11 +172,11 @@ The process of adding image files to a protocol is two-fold: you add the file to
 
 * Scroll down to the _Figures_ section and click **Add**. A new tab appears with a form.
 
-![Screenshot of clicking to add a figure](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-add-figures.png)
+![Screenshot of clicking to add a figure](wiki_images/submitting-data/chaise-record-add-figures.png)
 
 * Fill in the fields and then upload your figure in the _URI_ field by clicking **Submit File**, navigating to your file and clicking **Open**. 
 
-![Screenshot of clicking to upload a figure file](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-upload-figures.png)
+![Screenshot of clicking to upload a figure file](wiki_images/submitting-data/chaise-record-upload-figures.png)
 
 * Save the record by clicking _Submit Data_. Your figure now appears in the _Figures_ section. 
 
@@ -188,21 +188,21 @@ Note you can only embed an image file. For video files, you may only add a link 
 
 * In the _Figures_ section, copy the _URI_ field (the link to the image on our system).
 
-![Screenshot displaying where to copy the URI](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-copy-uri.png)
+![Screenshot displaying where to copy the URI](wiki_images/submitting-data/chaise-copy-uri.png)
 
 * Scroll back up to the top of the protocol and click **Edit**.
 
-![Screenshot of Edit link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
+![Screenshot of Edit link in record header](wiki_images/submitting-data/chaise-edit-option.png)
 
 * In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
 
 `![alt text](URI-of-image-you-uploaded)`
 
-![Example of Markdown markup for embedding a figure](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-embed-figures.png)
+![Example of Markdown markup for embedding a figure](wiki_images/submitting-data/chaise-record-embed-figures.png)
 
 * Your figure now appears in the text field.
 
-![Results of markup](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-figure-appears.png)
+![Results of markup](wiki_images/submitting-data/chaise-record-figure-appears.png)
 
 <a name="editing"/>
 
@@ -210,7 +210,7 @@ Note you can only embed an image file. For video files, you may only add a link 
 
 To edit a protocol, simply navigate to the protocol, make sure you are logged in, and then click "Edit" in the record header.
 
-![Screenshot of Edit link in record header](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-edit-option.png)
+![Screenshot of Edit link in record header](wiki_images/submitting-data/chaise-edit-option.png)
 
 <a name="deleting"/>
 
@@ -222,19 +222,19 @@ Before you can delete a protocol, you must first delete any linked records. This
 
 * Scroll down below the base protocol until you see the 'Protocol Subject', 'Protocol Keywords', 'Protocol Authors' and 'Figures' sections.
 
-![Records sections](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections.png)
+![Records sections](wiki_images/submitting-data/chaise-record-sections.png)
 
 * For the 'Protocol Subject' and 'Protocol Keywords' sections, click _Edit_ in the upper right corner of the section. Then click the "x" icon in the Actions columns to delete (un-link) each and every record in that section.
 
-![Choose Edit](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-choose-edit.png)
+![Choose Edit](wiki_images/submitting-data/chaise-record-sections-choose-edit.png)
 
-![Un-link Subject](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-subject.png)
+![Un-link Subject](wiki_images/submitting-data/chaise-record-sections-unlink-subject.png)
 
 * For the 'Protocol Authors' and 'Figures' sections, click the 'garbage can' icon to delete each and every record in that section.
 
-![Delete authors](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-record-sections-unlink-authors.png)
+![Delete authors](wiki_images/submitting-data/chaise-record-sections-unlink-authors.png)
 
 * Once all of the related records are deleted, scroll back up to the top of the protocol and click the "Delete" link.
 
-![Delete base protocol](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/chaise-delete-option.png)
+![Delete base protocol](wiki_images/submitting-data/chaise-delete-option.png)
 

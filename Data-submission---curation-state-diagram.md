@@ -1,1 +1,1 @@
-![diagram of data curation](https://github.com/informatics-isi-edu/rbk-public/blob/master/wiki-images/gudmap_submission_state.png)
+![diagram of data curation](wiki_images/gudmap_submission_state.png)
