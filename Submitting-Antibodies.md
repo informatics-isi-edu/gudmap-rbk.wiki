@@ -1,26 +1,15 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
+<!-- uncomment when generating PDF in Atom
+# Submitting Antibody Data
+-->
 
 This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* [Submitting Antibodies/Antibody Validation documentation (below)](#toc)
+* Submitting Antibodies/Antibody Validation documentation (below)
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
 * [Webinar Replay 12/11/2017 (37:08)](https://youtu.be/3bQMSogtVY4)
 * Tutorial Videos (Coming Soon)
-
-<a name="toc"/>
-
-##### Table of Contents for Submitting Antibody Tests documentation 
-[Overview](#overview)  
-[Schema](#schema)  
-[Are you in the `kidney-writers` group?](#globus)  
-[Search for the antibody you're working on](#search-antibody)   
-[If you cannot find the antibody, create a new antibody record](#create-antibody)    
-[Create your new antibody test record (Required)](#create-antibody-test)  
-[Add distribution terms](#distribution)   
-[Add test summary sheets and images (Required)](#test-results)   
-[Add additional tests by copying](#copy)   
 
 <a name="overview"/>
 
@@ -39,6 +28,8 @@ Adding antibody validation data involves the following steps:
 
 <a name="schema"/>
 
+<div class="page-break"></div>
+
 ## Schema
 
 ![Antibody schema diagram](wiki_images/submitting-data/antibody_schema.jpg)
@@ -54,19 +45,17 @@ Other related tables include:
 
 <a name="globus"/>
 
+<div class="page-break"></div>
+
 ## Are you in the `kidney-writers` group? (Required)
 
 If you haven't already done so, go to this link to join the group: [https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
 
-Once you are approved, you will have editing access to the Data Browser.
-
-You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
+You can find more details about this process at [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources).
 
 <a name="search-antibody"/>
 
 ## Search for the antibody you're working on
-
-* Go to [https://www.rebuildingakidney.org](https://www.rebuildingakidney.org) and in the top navigation, click `Resources` and then select `Antibody Validation`.
 
 * In the top navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
 
@@ -75,8 +64,11 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 ![Screenshot of antibodies search page](wiki_images/submitting-data/antibody-search-page.png)
 
 
-* If your antibody is there, you can go ahead and [create the antibody test record](#create-antibody-test). If not, move on to the next step below.
+* If your antibody is there, you can go ahead and create the antibody test record (See next section). If not, move on to the next step below.
 
+
+
+<div class="page-break"></div>
 <a name="create-antibody"/>
 
 ## If you cannot find the antibody, create a new antibody record
@@ -99,7 +91,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
   * _Curation Status_: Choose either
     * _In Preparation_ (still drafting), 
     * _PI Review_ (ready for internal approval), or 
-    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP Consortium.
   
 * When finished, click `Submit Data` to save your new antibody record. You can now close this tab.
@@ -118,7 +110,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
   * _Curation Status_: Choose either
     * _In Preparation_ (still drafting), 
     * _PI Review_ (ready for internal approval), or 
-    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+    * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
   * _Principal Investigator_: Choose the name of your project's contact PI.
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
   
@@ -128,11 +120,12 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
   
 * When finished, click `Submit Data` to save your new antibody test record(s).
 
-![Screenshot of the finished antibody test record](wiki_images/submitting-data/antibody-test-example-base.png)
-
 * If you are not finished with your submission, you may still save your work by clicking the `Submit Data` button. Then you may go back to the record, log in and click `Edit` to resume filling it out. 
 
 ![Screenshot of the Edit button](wiki_images/submitting-data/general-record-header-edit.png)
+
+
+<div class="page-break"></div>
 
 <a name="distribution"/>
 
@@ -140,16 +133,14 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 * Scroll to the bottom of the antibody test record until you see a section labelled `Distribution`. This is our term for cell types / anatomical regions relevant to this antibody test.
 
-![Screenshot pointing out the Distribution section](wiki_images/submitting-data/antibody-test-example-distribution.png)
-
 * Click `Add` in the `Distributions` section. 
 
 ![Screenshot pointing out the Add link in the Distribution section](wiki_images/submitting-data/antibody-test-example-distribution-add.png)
 
   This will bring up a `Create Antibody Test Distribution Record` window.
-
-![Screenshot of Create Distribution form](wiki_images/submitting-data/antibody-test-example-distribution-choose.png)
-
+  
+  <div class="page-break"></div>
+  
 * Start typing the anatomical term in the search term to narrow your results.
 
 ![Screenshot of searching for distribution terms](wiki_images/submitting-data/antibody-test-example-distribution-search.png)
@@ -159,6 +150,8 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 * Click `Submit Data` to add the distribution.
 * Repeat for as many distributions as desired.
 
+<div class="page-break"></div>
+
 <a name="test-results"/>
 
 ## Add test summary sheets and images (Required)
@@ -167,11 +160,15 @@ Near the bottom of the newly-created antibody test record, you'll see empty sect
 
 ![Screenshot of Test Summary Sheets and Test Images sections](wiki_images/submitting-data/antibody-test-example-media-files-sections.png)
 
+<div class="page-break"></div>
+
 To add a test-related files:
 
 * Click `Add` in the `Test Images` or `Test Summary Sheets` section. 
 
 ![Screenshot of Add links](wiki_images/submitting-data/antibody-test-example-files-add.png)
+
+<div class="page-break"></div>
 
   This will bring up the `Choose Antibody Media Files` window.
   
@@ -179,11 +176,15 @@ To add a test-related files:
 
 * If the desired file has already been uploaded, select it.
 
+<div class="page-break"></div>
+
 * If not, upload your file:
 
     * Click the `+` at the top right-hand side of the `Choose Antibody Media Files` window. 
     
     ![Screenshot of the add button in the Choose Antibody Media Files window](wiki_images/submitting-data/antibody-choose-media-files-add.png)
+    
+    <div class="page-break"></div>
     
     This will open a `Create Antibody Media Files Record` page in a separate browser tab.
     
@@ -208,6 +209,9 @@ To add a test-related files:
 * Go back to the browser tab of your Antibody Test Record and select your newly-uploaded image from the `Choose Antibody Media Files` window.
 
 * Click `Submit Data` to link your image or PDF to the antibody test. Note you may need to refresh the page to see the results.
+
+
+<div class="page-break"></div>
 
 <a name="copy"/>
 
