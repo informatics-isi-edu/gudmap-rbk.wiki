@@ -2,6 +2,8 @@
 # Submitting Antibody Data
 -->
 
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Antibodies.pdf)**
+
 This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)

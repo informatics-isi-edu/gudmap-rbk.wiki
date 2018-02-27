@@ -1,6 +1,9 @@
 <!-- uncomment when generating PDF in Atom
 # Submitting Histology Data
 -->
+
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Histology-Data.pdf)**
+
 This page provides instructions for adding histological (H&E) images to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
