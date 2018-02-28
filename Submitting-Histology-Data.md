@@ -1,9 +1,9 @@
-<!-- uncomment when generating PDF in Atom
+<!-- uncomment when generating PDF in Atom -->
 # Submitting Histology Data
--->
 
+<!-- comment out when generating PDF in Atom  
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Histology-Data.pdf)**
-
+-->
 This page provides instructions for adding histological (H&E) images to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
@@ -76,7 +76,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
     * _In Preparation_: Use this status while still drafting the data.
     * _PI Review_: Use this status when your data is ready for internal review. 
     * _Submitted_: Use this status when your data is ready for Hub review. 
-    * **Note:** Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+    * **Note:** Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
   * _Principal Investigator_
   * _Data Provider_
   * _Consortium_

@@ -1,9 +1,9 @@
-<!-- uncomment when generating PDF in Atom
+<!-- uncomment when generating PDF in Atom -->
 # Submitting Antibody Data
--->
-<!-- comment out when generating PDF in Atom -->
-**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Antibodies.pdf)**
 
+<!-- comment out when generating PDF in Atom 
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Antibodies.pdf)**
+-->
 This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
@@ -201,7 +201,7 @@ To add a test-related files:
       * _Curation Status_: Choose either
         * _In Preparation_ (still drafting), 
         * _PI Review_ (ready for internal approval), or 
-        * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+        * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
       * _Data Provider_: This is your lab's institution. If you need to add an institution, please contact the Hub.
       * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
       * _Description_: This is not required - however, this field is useful for test images if you want to describe what different colors represent, etc.

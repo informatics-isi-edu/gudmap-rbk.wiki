@@ -10,7 +10,7 @@ This page provides instructions for adding immunofluorescence image data to the 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Immunofluorescence Images documentation (below)
-* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12132017-data_submission_workshop-if.pptx?raw=true)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-12132017-data_submission_workshop-if.pptx?raw=true)
 * [Webinar Replay (30:41)](https://youtu.be/UrG8vnBE1YQ)
 * Tutorial Videos (Coming Soon)
 
@@ -69,7 +69,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
       * _In Preparation_: Use this status while still drafting the data.
       * _PI Review_: Use this status when your data is ready for internal review. 
       * _Submitted_: Use this status when your data is ready for Hub review. 
-      * **Note:** Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](Curation-Workflow)
+      * **Note:** Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
     * _Principal Investigator_: Choose the name of your project's contact PI.
     * _Data Provider_: Choose the lab/institution associated with this data.
     * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
@@ -153,12 +153,10 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 * Determine the data type (In this case, it would be 
   _Immunofluorescence Images and Videos_)
-* Go to the Data Browser and search by data type. In this case, you would click _Search_ > _Gene Expression_ > _Immunofluorescence Images and Videos_
+* Go to the Data Browser, make sure you are logged in, and search by data type. In this case, you would click _Search_ > _Gene Expression_ > _Immunofluorescence Images and Videos_
     ![Searching IF images and videos](wiki_images/submitting-data/if-search-nav.png)
-* Make sure you are logged in.
 * In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
-* In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. 
-  Now you should see the data you need to review.
+* In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
 
 <div class="page-break"></div>
 
