@@ -1,6 +1,6 @@
 This is the home of public documentation for the GUDMAP/RBK Consortiums. If you find anything that needs correcting or have suggestions for more documentation, please send email to:
 
-- For GUDMAP: [gudmap-editors@gudmap.org](mailto:gudmap-editors@gudmap.org)
+- For GUDMAP: [help@gudmap.org](mailto:help@gudmap.org)
 - For RBK: [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 
