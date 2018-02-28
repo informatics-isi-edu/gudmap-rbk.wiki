@@ -1,7 +1,7 @@
 <!-- uncomment when generating PDF in Atom
 # Submitting Antibody Data
 -->
-
+<!-- comment out when generating PDF in Atom -->
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Antibodies.pdf)**
 
 This page provides instructions for adding antibody validation data to the GUDMAP/RBK Data Explorer.
