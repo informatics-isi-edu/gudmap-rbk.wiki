@@ -35,7 +35,8 @@ This page will compile summaries of requirements/feedback from each group in Jul
   - If user plans to submit RNASeq data, introduce them to the RNASeq sample page containing metadata. 
 
 # Data Submission Plans
-Southard-smith
+
+**Southard-Smith**
 * Images of fetal and postnatal LUT that express various transgene reporters and have been stained by immunohistochemistry
 * single cell RNA-Seq using dropSeq. Seurat for analysis.
 
