@@ -1,5 +1,6 @@
 This page will compile summaries of requirements/feedback from each group in July 2017.
 * [Questions](#questions)
+* [Data Submission Plans Summary](#data-submission-plans)
 * [Southard-Smith](#southard-smith)
 * [Vezina](#vezina)
 * [Tissue Hub](#tissue-hub)
@@ -32,6 +33,47 @@ This page will compile summaries of requirements/feedback from each group in Jul
     - What's missing on the individual gene detailed page. 
     - Heatmap 
   - If user plans to submit RNASeq data, introduce them to the RNASeq sample page containing metadata. 
+
+# Data Submission Plans
+Southard-smith
+* Images of fetal and postnatal LUT that express various transgene reporters and have been stained by immunohistochemistry
+* single cell RNA-Seq using dropSeq. Seurat for analysis.
+
+**Vezina**
+* Currently finishing up paper in next 2 weeks and will send around for review.
+* High resolution immunohistochemical stains for mouse (not wildtype, cre-mediated allele) - some large (1cm in width) made with Leica confocal
+* How would you like those displayed? Maximum intensity projection, click on and off different layers (4 diff channels associated). Would like simple annotation layer. Just example cells. Chad would do the annotation.
+* To do that, need to submit raw files, OMI TIFs, maximum intensity projections, representational layers and then add the annotations.
+* Intend to submit human images, but still waiting on the right specimens, so may not happen in next 6 months.
+
+**Keast**
+* Still finishing GUDMAP2. Edinburgh has RNA-Seq. Waiting to send any further data to new Hub. 
+* Will be images of neurons and ganglia with description and numerical data. 
+* Excited that new Hub would be able to visualize the numerical data (histogram/plots)
+
+**Li**
+* already have images and video to submit now.
+* Videos: morphological transformations over developmental changes. Region of anatomy over time.
+* Images: 3-D
+* May be good for Education site
+* May have transcriptome data (rna-seq)
+* Some of the data may need to be embargoed.
+
+**McMahon**
+* 75 TIF stacks - confocal images, AMIRA segmented subjects. 
+* Large number mirror - 350 NIFTI 
+* 30 AVI movie files - linked to TIF/AMIRA objects 
+* 5 Excel files
+
+**Mendelsohn**
+* Immunohistochemical - 3 or 4 channels 
+* 50 images in-situ 
+* 10-20 single-cell RNA-Seq and RNA-Seq mouse
+
+**Cohn**
+* RNA-Seq
+* histological data - sending slides to USC scanner and from there to the Hub (just like Andy's data)
+* microCT data
 
 # Sessions
 ## Southard-Smith
