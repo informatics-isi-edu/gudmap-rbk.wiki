@@ -1,4 +1,4 @@
-<sub>[<- Back to Documentation Home](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/)</sub>
+**NOTE: These instructions will be updated in April**
 
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
