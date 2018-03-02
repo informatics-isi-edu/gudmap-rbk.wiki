@@ -8,7 +8,7 @@ This page provides instructions for adding protocols to the GUDMAP/RBK Data Expl
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* [Documentation (below)](#toc)
+We also have the following training materials available:
 * [Webinar Slides](slides/GUDMAP-RBK-12062017-data_submission_workshop-protocols-final.pptx)
 * [Webinar Replay 12/6/17 (41:12)](https://youtu.be/n-Z8O-ldoyk)
 * Tutorial Videos (Coming Soon)
@@ -46,11 +46,11 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="base-record"/>
 
-## Create the base Protocol Record (Required)
+## 1. Create the base Protocol Record
 
 * Make sure you are logged in.
 
-* In the top navigation bar, click _Create > Protocols > Protocols_.
+* In the top navigation bar, click _Create > Protocol > Protocols_.
 
     ![Screenshot of navigating to create protocols](wiki_images/submitting-data/create-protocols-nav.png)
 
@@ -79,7 +79,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="subjects"/>
 
-## Add Subject Terms (Required)
+## 2. Add Subject Terms
 
 Although only one Subject Term is required for a protocol, we **highly recommend adding two or three** to make your protocol easier to search.
 
@@ -111,7 +111,7 @@ Although only one Subject Term is required for a protocol, we **highly recommend
 
 <a name="keywords"/>
 
-## Add Keywords (Required)
+## 3. Add Keywords
 
 The process for adding Keywords is basically the same as for Subject Terms. 
 
@@ -151,7 +151,7 @@ OR
 
 <a name="authors"/>
 
-### Add Protocol Authors (Required)
+### 4. Add Protocol Authors
 
 * From your new protocol record, scroll down until you see the section "Protocol Authors".
 
@@ -195,7 +195,7 @@ A "Create Person Record' tab appears.
 
 <a name="figures"/>
 
-## Add Figures (images/videos)
+## 5. Add Figures
 
 Note: The 'Figures' section was primarily intended for adding images to a protocol but is also useful for videos or other supplemental files. For simplicity, we'll refer to image files below.
 
@@ -221,7 +221,7 @@ The process of adding image files to a protocol is two-fold: you add the file to
 
 <a name="embed"/>
 
-### Embed Figure in the Protocol
+### 6. Embed Figure in the Protocol
 
 Note you can only embed an image file. For video files, you may only add a link to the URI for the figure (for information on how to add a link, see [Formatting with Markdown](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Formatting-with-Markdown)).
 
@@ -233,11 +233,17 @@ Note you can only embed an image file. For video files, you may only add a link 
 
 ![Screenshot of Edit link in record header](wiki_images/submitting-data/chaise-edit-option.png)
 
+<div class="page-break"></div>
+
 * In the desired field, use the following Markdown format (similar to a markdown link but with an exclamation point at the beginning):
 
 `![alt text](URI-of-image-you-uploaded)`
 
 ![Example of Markdown markup for embedding a figure](wiki_images/submitting-data/chaise-record-embed-figures.png)
+
+You can also click the Images icon in the formatting toolbar and paste the URL in the popup window.
+
+![Example of Images icon for embedding a figure](wiki_images/submitting-data/chaise-images-icon.png)
 
 * Your figure now appears in the text field.
 
@@ -247,25 +253,27 @@ Note you can only embed an image file. For video files, you may only add a link 
 
 <a name="reviewing"/>
 
-## Reviewing and Submitting Protocols 
+## 7. Reviewing and Submitting Protocols 
 
 **Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
 
-* From the navigation bar, click _Search > Protocols > Protocols_.
+* Make sure you are logged in.
 
-    ![Screenshot of using navbar to search histological slides](wiki_images/submitting-data/search-protocol-nav.png)
+* From the navigation bar, click _Search > Protocol > Protocols_.
     
 * In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
 
 * In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
 
+* When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
+
 <div class="page-break"></div>
 
 <a name="deleting"/>
 
-## Deleting Protocols
+## 8. Deleting Protocols
 
-Before you can delete a protocol, you must first delete any linked records. This means 'un-linking' the keywords, subject terms and authors.
+Before you can delete a protocol, you must first unlink (delete) any records associated with it. This means 'un-linking' the keywords, subject terms and authors.
 
 * First, make sure you navigate to the protocol you wish to delete and are logged in.
 

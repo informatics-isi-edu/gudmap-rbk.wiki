@@ -9,7 +9,7 @@ This page provides instructions for adding immunofluorescence image data to the 
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* Submitting Immunofluorescence Images documentation (below)
+We also have the following training materials available:
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-12132017-data_submission_workshop-if.pptx?raw=true)
 * [Webinar Replay (30:41)](https://youtu.be/UrG8vnBE1YQ)
 * Tutorial Videos (Coming Soon)
@@ -47,9 +47,9 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="create-slide"/>
 
-## Create the IF slide record (Required)
+## 1. Create the IF slide record
 
-* In the top navigation bar, click `Create` then `Immunofluorescence Images`.
+* In the top navigation bar, click _Create > Immunofluorescence Images_.
 
     ![Screenshot of Histological Slide record create form](wiki_images/submitting-data/if-navigation.png)
 
@@ -78,32 +78,12 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
     ![Screenshot of IF slide record form](wiki_images/submitting-data/chaise-submit.png)
 
-<div class="page-break"></div>
-
-## Finding Immunofluorescence Images and Videos
-
-Once you've submitted the base record, you can immediately start linking it with other records (see next section). But if you've already added your base record and need to come back later to edit further or link to additional records, here's the basic method.
-
-* From the navigation bar, click _Search > Gene Expression Data > Immunofluorescence Images and Videos_.
-
-    ![Searching IF images and videos](wiki_images/submitting-data/if-search-nav.png)
-    
-* Use the filtering sidebar to narrow down the results by an attribute such as Principal Investigator.
-
-    ![Screenshot of filtering for PIs](wiki_images/submitting-data/hist-filter-records-pi.png)
-
-    OR
-
-    Type an identifying attribute or keyword into the search field above the search results.
-
-    ![Screenshot of using search field to search for histological slides](wiki_images/submitting-data/hist-filter-records-search.png)
-
 
 <div class="page-break"></div>
     
 <a name="antibodies-genes"/>
 
-## Adding genes, expression regions and antibodies (Optional)
+## 3. Adding genes, expression regions and antibodies
 
 Once you have the basic Slide record, scroll down further to view other types of data you may associate (link) with the slide: _Genes, Expression Regions and Antibodies_. For each of these sections, the procedure is basically the same: 
 
@@ -126,7 +106,7 @@ Once you have the basic Slide record, scroll down further to view other types of
 
 <a name="video"/>
 
-## Adding video (Optional)
+## 4. Adding video
 
 * Scroll down to the **Slide Videos** section and click the _Add_ link on the right side of the page.
 
@@ -147,22 +127,27 @@ Once you have the basic Slide record, scroll down further to view other types of
 <div class="page-break"></div>
 <a name="reviewing-submitting"/>
 
-## Reviewing and submitting data (Required)
+## 5. Reviewing and Submitting Immunofluorescence Data
 
 **Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
 
-* Determine the data type (In this case, it would be 
-  _Immunofluorescence Images and Videos_)
-* Go to the Data Browser, make sure you are logged in, and search by data type. In this case, you would click _Search_ > _Gene Expression_ > _Immunofluorescence Images and Videos_
-    ![Searching IF images and videos](wiki_images/submitting-data/if-search-nav.png)
+* Make sure you are logged in.
+
+* From the navigation bar, click _Search > Gene Expression Data > Immunofluorescence Images and Video_.
+
 * In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
+
 * In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
+
+* When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
 
 <div class="page-break"></div>
 
 <a name="delete"/>
 
-## Deleting data
+## 6. Deleting Immunofluorescence Data
+
+Before you can delete the base record, you need to unlink (delete) any records associated with it.
 
 To delete an IF Slide record:
 

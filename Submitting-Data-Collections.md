@@ -8,7 +8,7 @@ This page provides instructions for citing data by submitting Data Collections t
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* Submitting Collections documentation (below)
+We also have the following training materials available:
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-02082018-data_submission_workshop-collections.pptx)
 * [Webinar Replay 02/08/2018 (17:06)](https://youtu.be/OCHq4GwzEFc)
 * Tutorial Videos (Coming Soon)
@@ -37,7 +37,7 @@ Adding data Collections involves the following steps:
     * Readers can unambiguously obtain data referred in the paper → **repeatable experiments!** 
 * Collaboration
     * Create a specific set of data to be used for further discussion or collaboration.
-
+<!--
 ## Permanent ID (DOI)
 
 * Digital Object Identifier (DOI)
@@ -49,7 +49,10 @@ Adding data Collections involves the following steps:
 * When is a DOI issued? When 
     * _Require DOI?_ field equals "true"; and 
     * _Curation Status_ field equals "Released"
-    
+    -->
+
+<div class="page-break"></div>
+
 ## 1. Create the base Collections record
 
 * From the navigation bar, click _Create > Collections_. 
@@ -72,6 +75,8 @@ Adding data Collections involves the following steps:
   * _Data Provider_: Choose your institution.
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP consortium.
 * Click _Submit Data_ (scroll to the top of the page) to save the record. You can come back at any time and click "Edit" in the record header to modify this record.
+
+<div class="page-break"></div>
 
 ## 2. Link your data records
 
@@ -97,4 +102,36 @@ For the full length image of the screen, [click here](wiki_images/submitting-dat
 
 * Once you're ready for internal review, change _Curation Status_ to _PI Review_.
 
+
+<div class="page-break"></div>
+
+## 3. Reviewing and Submitting Data Collections
+
+**Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
+
+* Make sure you are logged in.
+
+* From the navigation bar, click _Search > Collections_.
+    
+* In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
+
+* In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
+
 * When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
+
+
+<div class="page-break"></div>
+
+## 4. Deleting Data Collections
+
+Before you can delete the base Collection record, you need to unlink (delete) any data records associated with it.
+
+To delete a data collection record:
+
+* Scroll down the record to the sections for the different data types.
+
+* In each of these sections, unlink the entries by clicking the 'x' icon in the _Actions_ columns.
+
+* Once all of the related records have been unlinked (deleted), then scroll up to the top of the record and click _Delete_.
+
+![Delete button](wiki_images/submitting-data/chaise-delete-option.png)

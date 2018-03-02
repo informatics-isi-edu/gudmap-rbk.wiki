@@ -8,7 +8,7 @@ This page provides instructions for adding antibody validation data to the GUDMA
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-* Submitting Antibodies/Antibody Validation documentation (below)
+We also have the following training materials available:
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
 * [Webinar Replay 12/11/2017 (37:08)](https://youtu.be/3bQMSogtVY4)
 * Tutorial Videos (Coming Soon)
@@ -57,7 +57,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="search-antibody"/>
 
-## Search for the antibody you're working on
+## 1. Search for the antibody you're working on
 
 * In the top navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
 
@@ -73,7 +73,9 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 <div class="page-break"></div>
 <a name="create-antibody"/>
 
-## If you cannot find the antibody, create a new antibody record
+## 2. If you cannot find the antibody, create a new antibody record
+
+If you did find the antibody, move on to the next step.
 
 * From the navigation bar, click _Create > Antibody > Antibodies_.
   
@@ -93,10 +95,12 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP Consortium.
   
 * When finished, click `Submit Data` to save your new antibody record. You can now close this tab.
-  
+
+<div class="page-break"></div>
+
 <a name="create-antibody-test"/>
 
-## Create your new antibody test record (Required)
+## 3. Create your new antibody test record
 
 * From the navigation bar, click _Create > Antibody > Antibody Test_. 
 
@@ -129,7 +133,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="distribution"/>
 
-## Add distribution terms to your antibody test record
+## 4. Add distribution terms to your antibody test record
 
 * Scroll to the bottom of the antibody test record until you see a section labelled `Distribution`. This is our term for cell types / anatomical regions relevant to this antibody test.
 
@@ -154,7 +158,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 <a name="test-results"/>
 
-## Add test summary sheets and images (Required)
+## 5. Add test summary sheets and images
 
 Near the bottom of the newly-created antibody test record, you'll see empty sections labelled `Test Summary Sheets` for PDF summaries of the test, and `Test Images` for slide images relevant to the test.
 
@@ -214,8 +218,8 @@ To add a test-related files:
 <div class="page-break"></div>
 
 <a name="copy"/>
-
-## Add additional tests by copying
+<!--
+## 6. Add additional tests by copying
 
 If you've done several tests that are mostly the same (e.g., two tests that differ only by media type and outcome), you can save time by copying an existing test and modifying it.
 
@@ -226,3 +230,33 @@ If you've done several tests that are mostly the same (e.g., two tests that diff
 ![Screenshot of the Copy button](wiki_images/submitting-data/antibody-test-example-base-copy.png)
 
 * Make the desired changes to the new record and click the `Submit Data` button.
+-->
+
+## 6. Reviewing and Submitting Antibody Data
+
+**Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
+
+* Make sure you are logged in.
+
+* From the navigation bar, click _Search > Antibody Data > Antibody Tests_.
+    
+* In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
+
+* In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
+
+* When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
+
+## 7. Deleting Antibody Data
+
+Before you can delete Antibody Test record, you must delete (unlink) any distributions, test summary sheets  or test images associated with it. 
+
+To delete an antibody test record:
+
+* In the 'Distributions' field, click the Edit link to the right and for each distribution, click the 'x' icon in the _Actions_ column.
+
+* Scroll down the record to the sections for 'Test Summary Sheets' and 'Test Images'.
+* In each of these sections, unlink the entries by clicking the 'x' icon in the _Actions_ columns.
+
+* Once all of the related records have been deleted (unlinked), then scroll up to the top of the record and click _Delete_.
+
+![Delete button](wiki_images/submitting-data/chaise-delete-option.png)
