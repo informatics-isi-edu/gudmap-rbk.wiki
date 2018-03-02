@@ -79,21 +79,21 @@ Once the base Collection record is created, now you can link the related data. T
 
 **If you don't see a section for data you want to include, email [help@gudmap.org](help@gudmap.org) or [help@rebuildingakidney.org](help@rebuildingakidney.org).**
 
-![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-base-record.png)
+![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collections-record-blank.png)
 
-For the full length image of the screen, [click here](#).
+For the full length image of the screen, [click here](wiki_images/submitting-data/collection-record-blank-full.png).
 
 * In each relevant section, click "Add" to the right of the section header.
 
-![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-base-record-add-if.png)
+![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-record-blank-add-if.png)
 
 * Browse or search for the records you want to add and then click the checkbox to select them.
 
-images
+![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-record-blank-select-if.png)
 
 * Click _Submit_ to link them to the Collection record.
 
-image
+![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-record-linked-record.png)
 
 * Once you're ready for internal review, change _Curation Status_ to _PI Review_.
 
