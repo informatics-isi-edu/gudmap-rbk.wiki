@@ -9,7 +9,7 @@ This page provides instructions for adding antibody validation data to the GUDMA
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 * Submitting Antibodies/Antibody Validation documentation (below)
-* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
+* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
 * [Webinar Replay 12/11/2017 (37:08)](https://youtu.be/3bQMSogtVY4)
 * Tutorial Videos (Coming Soon)
 
@@ -75,11 +75,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 ## If you cannot find the antibody, create a new antibody record
 
-* Click the `+ Create` button. 
-
-![Screenshot of the Create button](wiki_images/submitting-data/general-record-header-create.png)
-
-  Alternatively, from the navigation bar, click the `Create` link, select `Antibody`, then `Antibodies`.
+* From the navigation bar, click _Create > Antibody > Antibodies_.
   
   The `Create Antibodies Record` form opens in a new browser tab.
   
@@ -102,9 +98,11 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 ## Create your new antibody test record (Required)
 
-* From the navigation bar, click the `Create` link, select `Antibody`, then `Antibody Test`. The `Create Antibody Test Record` form appears in a new browser tab.
+* From the navigation bar, click _Create > Antibody > Antibody Test_. 
 
-![Screenshot of the Create Antibody Test Record form](wiki_images/submitting-data/create-antibody-test.png)
+    The `Create Antibody Test Record` form appears in a new browser tab.
+
+    ![Screenshot of the Create Antibody Test Record form](wiki_images/submitting-data/create-antibody-test.png)
 
 * Select the values for each relevant field. The required fields are:
   * _Antibody Product ID_
