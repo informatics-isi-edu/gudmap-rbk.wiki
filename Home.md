@@ -12,6 +12,7 @@ To use our self-curation tools to add or edit data, see:
 - [Submitting Antibody Data](Submitting-Antibodies)
 - [Submitting Histology Data](Submitting-Histology-Data)
 - [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
+- [Submitting Data Collections](Submitting-Data-Collections)
 - Submitting Cell Lines (Coming soon)
 - Submitting Sequencing Data (Coming in April)
 - Submitting Sequencing Data (Coming in April)
