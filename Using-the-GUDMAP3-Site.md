@@ -8,3 +8,6 @@ The following are videos made to illustrate how to use the new browsing, search 
 
 [![Finding legacy sequencing data](https://img.youtube.com/vi/RLf9lNhE3xY/0.jpg)](https://www.youtube.com/watch?v=RLf9lNhE3xY)
 
+### Finding and viewing imaging data (H&E, Immunofluorescence)
+
+[![Finding legacy sequencing data](https://img.youtube.com/vi/trG-TikzCPc/0.jpg)](https://www.youtube.com/watch?v=trG-TikzCPc)
