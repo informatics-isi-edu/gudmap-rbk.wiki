@@ -2,6 +2,9 @@
 
 ![Combined logo for RBK and GUDMAP](wiki_images/gudmap-rbk-github-icon.png)
 
+# Using GUDMAP3
+* [Using the new GUDMAP3 website](Using-the-GUDMAP3-Site)
+
 # Submitting Data
 * [Submitting Sequencing Data](Submitting-Sequencing-Data)
 * [Submitting Protocols](Submitting-Protocols)
