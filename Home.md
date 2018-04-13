@@ -3,7 +3,7 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 - For GUDMAP: [help@gudmap.org](mailto:help@gudmap.org)
 - For RBK: [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-## Using the GUDMAP3 site
+## Using the GUDMAP/RBK site
 
 Here are links to the videos we're making about [using the new website](Using-the-GUDMAP3-Site).
 
