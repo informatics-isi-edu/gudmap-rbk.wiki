@@ -5,7 +5,7 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 
 ## Using the GUDMAP/RBK Data Browser
 
-Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP3-Site). Note, that the description is focusing on the GUDMAP site right now due its recent launch, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
+Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). Note, that the description is focusing on the GUDMAP site right now due its recent launch, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
 
 ## Submitting Data
 
