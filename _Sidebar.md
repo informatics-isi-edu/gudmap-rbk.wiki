@@ -4,7 +4,7 @@
 
 # Using GUDMAP/RBK
 * [Using the GUDMAP/RBK Data Browser](Using-the-GUDMAP-RBK-Data-Browser)
-* [Multiple symbols (e.. gene names) search](Multiple-symbols-(e.g.-gene-names)-search)
+* [Multiple symbols (eg. gene) search](Multiple-symbols-(e.g.-gene-names)-search)
 
 # Submitting Data
 * [Submitting Sequencing Data](Submitting-Sequencing-Data)
