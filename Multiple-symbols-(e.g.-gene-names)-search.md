@@ -7,7 +7,7 @@ in the main search box will returns all the records that have either the sub-str
 
 Note:
 - There should be no spaces between `|` and individual search strings. 
-- The search result is not case sensitive. 
+- The search string is not case sensitive. 
 - Hover over the seach symbol to get the tooltip of the search syntax. 
 
 ### Multiple string search on specific facet 
