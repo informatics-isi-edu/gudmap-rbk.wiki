@@ -8,6 +8,7 @@ in the main search box will returns all the records that have either the sub-str
 Note:
 - There should be no spaces between `|` and individual search strings. 
 - The search result is not case sensitive. 
+- Hover over the seach symbol to get the tooltip of the search syntax. 
 
 ### Multiple string search on specific facet 
 If you want the search to be limited to only a certain property (e.g. NCBI Symbol), you will need to apply the search string to the specific search panel. After the search is specified, select the corresponding checkboxes to be included in the search. Please note that clicking on `Show detail` will open up a window with more choices. You can change the page size. Clicking `All` will select all choices appeared on the page. Clicking `None` will unselect all checkboxes.    
