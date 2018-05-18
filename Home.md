@@ -7,7 +7,9 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 
 Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). Note, that the description is focusing on the GUDMAP site right now due its recent launch, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
 
-## Submitting Data
+## Submitting Data (for members of GUDMAP and RBK)
+
+For members of GUDMAP and RBK to submit data, use our self-curation tools to add or edit data. If the type of data you need to submit is not listed below, please contact [help@gudmap.org](help@gudmap.org) or [help@rebuildingakidney.org](help@rebuildingakidney.org). If you are publishing a paper using GUDMAP or RBK data, it's a good idea to contact us as well to make sure you have an appropriate [Data Collection](Submitting-Data-Collections) for optimal citation.
 
 To use our self-curation tools to add or edit data, see:
 
@@ -17,8 +19,8 @@ To use our self-curation tools to add or edit data, see:
 - [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 - [Submitting Data Collections](Submitting-Data-Collections)
 - Submitting Cell Lines (Coming soon)
-- Submitting Sequencing Data (Coming in April)
-- Submitting Sequencing Data (Coming in April)
+- Submitting Sequencing Data (Coming Soon)
+- Submitting Specimen (Coming Soon)
 
 Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.
 
