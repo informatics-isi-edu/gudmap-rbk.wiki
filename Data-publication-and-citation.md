@@ -5,7 +5,7 @@ Here is the guideline on how to aggregate your datasets to have it properly cite
 2. Add all the existing data to the collection.
 3. Release your data collection by changing the Curation Status to "Release". You will also need to make sure that the Curation Status associated with the relevant data in your collection are marked as "Release". Please note that only "Release" records will be available to the public. 
  
-### Cite your collection 
+### Cite your data collection 
 Convention: `<PI Name>` GUDMAP Consortium. `<DOI ID>` (`<year>`)
   - `<PI Name>` is the name of the principal investigator e.g., McMahon, A. 
   - `<DOI ID>` is the DOI ID generated for your collection 
