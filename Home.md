@@ -28,6 +28,9 @@ Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources)
 - [Thumbnail creation gudeline](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 - [Supported Video Platforms](Video-Players) 
 
+## Data Publication and Citation 
+- [How to create a collection and citation for publications](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Data-publication-and-citation)
+
 ## Access to Internal Resources
 
 If you need access to GUDMAP/RBK resources such as the ability to submit/curate data or access the Internal site, go to [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
