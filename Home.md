@@ -24,9 +24,9 @@ To use our self-curation tools to add or edit data, see:
 
 Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.
 
-## Video Players
-
-[Available Platforms](Video-Players) 
+## Image and Video 
+- [Thumbnail creation gudeline](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
+- [Available Video Platforms](Video-Players) 
 
 ## Access to Internal Resources
 
