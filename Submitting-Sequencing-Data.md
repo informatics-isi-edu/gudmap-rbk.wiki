@@ -9,15 +9,13 @@
 
 
 ### 1. Create metadata using data explorer
-* [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study)
-* On the detail page of the study, click `Add` on top of the `Experiment` table to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
-* On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table to add the detail related to the data processing process. 
-* On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates. 
-* When you are finished, click the 'Submit Data' button at the top of the Study record to save your data. 
-* Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
+* [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the form. Click submit to create a study.
+* Create experiments. On the detail page of the study, click `Add` on top of the `Experiment` table to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
+* Create experiment settings. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table to add the detail related to the data processing process. 
+* Create replicates. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates. 
 * Important notes:
-    * At this time, all data saved is exposed to the public. We will soon be implementing a curation workflow that will put your submission through review before it is approved for public viewing.
-    * If you are not finished with your submission, you may still save your work by clicking the 'Submit Data' button. Then you may go back to the record, log in and click 'Edit' to resume filling it out. Just realize that until the new curation workflow is implemented, the incomplete record will be exposed to the public.
+    * Please make sure that all the relevant records are properly created. `Record Status` associated with your record will inform you whether all mandatory records are "Complete".
+    * By default, the curation status associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
 
 
 ### 2. Assay submission
