@@ -58,11 +58,10 @@ rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/
 ```
 # Mass Sequencing
 deriva/Seq/<Experiment Internal ID>/<Replicate RID>_<Custom Text>.<File Extension> 
-or
+# or
 deriva/Seq/<Experiment Internal ID>/<Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.<File Extension> 
 
 # Single Cell RNASeq
-
 deriva/scRNASeq/<Experiment Internal ID>/<Single Cell Metrics RID>_<Custom Text>.<File Extension> 
 
 
