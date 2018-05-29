@@ -10,9 +10,9 @@
 
 ### 1. Create metadata using data explorer
 * [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study)
-* On the detail page of the study, click `Add` on top of the `Sample` table to add new samples. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
-* On the detail page of the sample, click `Add` on top of the `Sample Settings` table to add the detail related to the data processing process. 
-* On the detail page of the sample, click `Add` on top of the `Replicate` table to add new replicates. 
+* On the detail page of the study, click `Add` on top of the `Experiment` table to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
+* On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table to add the detail related to the data processing process. 
+* On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates. 
 * When you are finished, click the 'Submit Data' button at the top of the Study record to save your data. 
 * Once saved, you may go back to the record, log in and click 'Edit' to make changes to the record. Click 'Submit Data' to save them.
 * Important notes:
@@ -51,14 +51,18 @@ rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/
 
 #### File naming convention
 ```
-rnaseq/[<study_internal_id> | <study_accession_id>]/<sample_internal_id>#<replicate_number>_<custom>.<file_extension>
+deriva/seq/<experiment_internal_id>/<replicate_rid>_<custom>.<file_extension> 
+or
+deriva/seq/<experiment_internal_id>/<biological_replicate_number>_<technical_replicate_number>_<custom>.<file_extension> or
 
 ```
 
 where
   - `<study_internal_id>` **or** `<study_accession_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq` **or** `RBKUSC20160727STU1`. You can place the file in either of those directories.
   - `<sample_internal_id>` is what is specified in the sample metadata e.g. `mNPC_RNA`
-  - `<replicate_number>` is the replicate number associated with the file e.g. `1`
+  - `<replicate_rid>` is the replicate RID e.g. `Q-Y500`
+  - `<biological_replicate_number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<technical_replicate_number>` is the technical replicate number associated with the replicate e.g. `1`
   - `<custom>` is other metadata associated with the file e.g. `sorted`
   - `<file_extension>` is one of the following file extensions that we current supported
 
@@ -71,25 +75,26 @@ where
 | Visualization track | `bw` |
 | Expression value | `txt` |
 
-Note: if the `<study_internal_id>` or <study_accession_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data explorer, the files will be uploaded and associated with the specified study, sample, and replicate. 
+Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data repository, the files will be uploaded and associated with the specified study, experiment, and replicate. 
 
 
 #### Directory Structure
 ```
 $userid
   \- rnaseq
-    \- <study_internal_id> or <study_accession_id>
-      \- <sample_internal_id>#<replicate_number>_<custom>.R1.fastq.gz
-      \- <sample_internal_id>#<replicate_number>_<custom>.R2.fastq.gz
-      \- <sample_internal_id>#<replicate_number>_<custom>.bed
-      \- <sample_internal_id>#<replicate_number>_<custom>.bw
-      \- <sample_internal_id>#<replicate_number>_<custom>.txt
-    \- NPC_stability or RBKUSC20160930STU1
-      \- mNPC_RNA#1.R1.fastq.gz
-      \- mNPC_RNA#1.R2.fastq.gz
-      \- mNPC_RNA#1_sorted.bed
-      \- mNPC_RNA#1_normalized_profile.bw
-      \- mNPC_RNA#1.kpm.txt
+    \- <experiment_internal_id> 
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R1.fastq.gz
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R2.fastq.gz
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bam
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bed
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bw
+      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.txt
+    \- mNPC_RNA 
+      \- 1_1.R1.fastq.gz
+      \- 1_1.R2.fastq.gz
+      \- 1_1_sorted.bed
+      \- 1_1_normalized_profile.bw
+      \- 1_1.kpm.txt
       \- ...
     \- NPC_MARIS_RNASeq or RBKUSC20160727STU1
       \- ...
