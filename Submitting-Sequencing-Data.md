@@ -55,15 +55,15 @@ rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/
 
 #### Directory and File naming convention
 
+**Mass sequencing**
 ```
-# Mass Sequencing
-  deriva/Seq/<Experiment Internal ID>/<Replicate RID>_<Custom Text>.<File Extension> 
-# or
-  deriva/Seq/<Experiment Internal ID>/<Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.<File Extension> 
-
-# Single Cell RNASeq
-  deriva/scRNASeq/<Experiment Internal ID>/<Single Cell Metrics RID>_<Custom Text>.<File Extension> 
-
+deriva/Seq/<Experiment Internal ID>/<Replicate RID>_<Custom Text>.<File Extension> 
+    or
+deriva/Seq/<Experiment Internal ID>/<Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.<File Extension> 
+```
+**Single Cell RNASeq**
+```
+deriva/scRNASeq/<Experiment Internal ID>/<Single Cell Metrics RID>_<Custom Text>.<File Extension> 
 ```
 
 where
@@ -72,6 +72,7 @@ where
   - `<Replicate RID>` is the replicate RID e.g. `Q-Y500`
   - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
   - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Single Cell Metrics RID>` is the Single Cell Metrics RID e.g. `Q-Y502`
   - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
   - `<File Extension>` is one of the following file extensions that we current supported
 
