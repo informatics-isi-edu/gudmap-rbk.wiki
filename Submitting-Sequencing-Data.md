@@ -97,26 +97,26 @@ Note: if the `<Study Internal ID>`, `<Experiment Internal ID>` and `<Replicate R
 $userid
   \- deriva
     \- Seq
-      \- <experiment_internal_id> 
-        \- <Replicate RID>_<custom>.R1.fastq.gz
-        \- <Replicate RID>_<custom>.R2.fastq.gz
-        \- <Replicate RID>_<custom>.bam
-        \- <Replicate_RID>_<custom>.bed
-        \- <Replicate_RID>_<custom>.bw
-        \- <Replicate RID>_<custom>.txt
+      \- <Experiment Internal ID> 
+        \- <Replicate RID>_<Custom Text>.R1.fastq.gz
+        \- <Replicate RID>_<Custom Text>.R2.fastq.gz
+        \- <Replicate RID>_<Custom Text>.bam
+        \- <Replicate_RID>_<Custom Text>.bed
+        \- <Replicate_RID>_<Custom Text>.bw
+        \- <Replicate RID>_<Custom Text>.txt
           or 
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R1.fastq.gz
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R2.fastq.gz
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bam
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bed
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bw
-        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.txt
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
     \- scRNASeq
-      \- <experiment_internal_id>
-        \- <single_cell_metrics_RID>_<custom>.R1.fastq.gz
-        \- <single_cell_metrics_RID>_<custom>.R2.fastq.gz
-        \- <single_cell_metrics_RID>_<custom>.bam
-        \- <single_cell_metrics_RID>_<custom>.html
+      \- <Experiment Internal ID>
+        \- <Single Cell Metrics RID>_<Custom Text>.R1.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.R2.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.bam
+        \- <Single Cell Metrics RID>_<Custom Text>.html
         \- ...
     \- antibodies
     \- gene_expression
