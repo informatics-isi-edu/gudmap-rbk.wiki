@@ -19,7 +19,13 @@
 
 
 ### 2. Assay submission
-#### Submit files to the HUB using `rsync`, `scp`
+#### Submit files to the HUB using uploader client 
+* Install the client tool (instruction to be provided)
+* Create a directory as indicated below
+* Drop files to the right folder
+* Login to the data repository and make sure that everything is uploaded correctly. 
+
+#### Submit files to the HUB using `rsync`, `scp` (deprecated)
 * Get an account with the hub. 
   - Generate ssh keys. The instruction on how to generate ssh keys can be found [here](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Access-our-server#generate-ssh-keys).
   - Send an account creation request along with preferred userid and the public key (generated from the previous step) to help@rebuildingakidney.org.
@@ -47,22 +53,27 @@ rsync -vz /home/rbkcc/mNPC_RNA#1.R1.fastq.gz  rbkcc@data-staging.isrd.isi.edu:~/
 
 ```
 
-#### File naming convention
+#### Directory and File naming convention
+
 ```
-deriva/seq/<experiment_internal_id>/<replicate_rid>_<custom>.<file_extension> 
+deriva/Seq/<Experiment Internal ID>/<Replicate RID>_<Custom Text>.<File Extension> 
 or
-deriva/seq/<experiment_internal_id>/<biological_replicate_number>_<technical_replicate_number>_<custom>.<file_extension> or
+deriva/Seq/<Experiment Internal ID>/<Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.<File Extension> 
+or
+
+deriva/scRNASeq/<Experiment Internal ID>/<Single Cell Metrics RID>_<Custom Text>.<File Extension> 
+
 
 ```
 
 where
-  - `<study_internal_id>` **or** `<study_accession_id>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq` **or** `RBKUSC20160727STU1`. You can place the file in either of those directories.
-  - `<sample_internal_id>` is what is specified in the sample metadata e.g. `mNPC_RNA`
-  - `<replicate_rid>` is the replicate RID e.g. `Q-Y500`
-  - `<biological_replicate_number>` is the biological replicate number associated with the replicate e.g. `1`
-  - `<technical_replicate_number>` is the technical replicate number associated with the replicate e.g. `1`
-  - `<custom>` is other metadata associated with the file e.g. `sorted`
-  - `<file_extension>` is one of the following file extensions that we current supported
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `NPC_MARIS_RNASeq`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `mNPC_RNA`
+  - `<Replicate RID>` is the replicate RID e.g. `Q-Y500`
+  - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
+  - `<File Extension>` is one of the following file extensions that we current supported
 
 |File Type | File Extension |
 |---|---|
@@ -73,43 +84,67 @@ where
 | Visualization track | `bw` |
 | Expression value | `txt` |
 
-Note: if the `<study_internal_id>`, `<sample_internal_id>` and `<replicate_number>` are found in the data repository, the files will be uploaded and associated with the specified study, experiment, and replicate. 
-
+Note: if the `<Study Internal ID>`, `<Experiment Internal ID>` and `<Replicate RID>` pr `<Biological Replicate Number>` and `<Technical Replicate Number>` are found in the data repository, the files will be uploaded and associated with the specified study, experiment, and replicate. 
 
 #### Directory Structure
 ```
 $userid
-  \- rnaseq
-    \- <experiment_internal_id> 
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R1.fastq.gz
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R2.fastq.gz
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bam
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bed
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bw
-      \- <biological_replicate_number>_<technical_replicate_number>_<custom>.txt
-    \- mNPC_RNA 
-      \- 1_1.R1.fastq.gz
-      \- 1_1.R2.fastq.gz
-      \- 1_1_sorted.bed
-      \- 1_1_normalized_profile.bw
-      \- 1_1.kpm.txt
-      \- ...
-    \- NPC_MARIS_RNASeq or RBKUSC20160727STU1
-      \- ...
-  \- sc_rnaseq
-    \- <study_internal_id> or <study_accession_id>
-      \- <sample_internal_id>[#<custom>].R1.fastq.gz
-      \- <sample_internal_id>[#<custom>].R2.fastq.gz
-      \- <sample_internal_id>[#<custom>].bed
-      \- <sample_internal_id>[#<custom>].bw
-      \- <sample_internal_id>[#<custom>].txt
-  \- antibodies
-  \- gene_expression
+  \- deriva
+    \- seq
+      \- <experiment_internal_id> 
+        \- <Replicate RID>_<custom>.R1.fastq.gz
+        \- <Replicate RID>_<custom>.R2.fastq.gz
+        \- <Replicate RID>_<custom>.bam
+        \- <Replicate_RID>_<custom>.bed
+        \- <Replicate_RID>_<custom>.bw
+        \- <Replicate RID>_<custom>.txt
+          or 
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R1.fastq.gz
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.R2.fastq.gz
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bam
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bed
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.bw
+        \- <biological_replicate_number>_<technical_replicate_number>_<custom>.txt
+    \- sc_rnaseq
+      \- <experiment_internal_id>
+        \- <single_cell_metrics_RID>_<custom>.R1.fastq.gz
+        \- <single_cell_metrics_RID>_<custom>.R2.fastq.gz
+        \- <single_cell_metrics_RID>_<custom>.bam
+        \- <single_cell_metrics_RID>_<custom>.html
+        \- ...
+    \- antibodies
+    \- gene_expression
 ```
 
-### 3. Data Submission Dashboard
-|Lab | Asset type | To-date-total | To-date-pending | This-month-total | This-month-pending |
-|---|---|---|---|---|---|
-| Andrew McManhon | RNASeq-Study  | 3  | 0 | 1 | 0 |
-| Andrew McManhon | RNASeq-Sample | 35 | 2 | 2 | 2 |
-| Andrew McManhon | RNASeq-Files | 291 | 276 | 0 | 276 |
+Examples
+```
+$userid
+  \- deriva
+    \- seq
+      \- mNPC_RNA 
+        \- 1_1.R1.fastq.gz
+        \- 1_1.R2.fastq.gz
+        \- 1_1_sorted.bed
+        \- 1_1_normalized_profile.bw
+        \- 1_1.kpm.txt
+        \- ...
+      \- mNPC_ATAC
+        \- 1_1.R1.fastq.gz
+        \- 1_1.R2.fastq.gz
+        \- 1_1_sorted.bed
+        \- 1_1_normalized_profile.bw
+        \- 1_1.kpm.txt
+        \- ...
+    \- sc_rnaseq
+      \- m1_e11_cortex
+        \- Q-Y4HT_S1_R1_001.R1.fastq.gz
+        \- Q-Y4HT_S1_R1_001.R2.fastq.gz
+        \- Q-Y4HT_S1_R1_001.bam
+        \- Q-Y4HT_S1_R2_001.R1.fastq.gz
+        \- Q-Y4HT_S1_R2_001.R2.fastq.gz
+        \- Q-Y4HT_S1_R2_001.bam
+        \- ...
+```
+
+## 3. Data Submission Dashboard
+The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
