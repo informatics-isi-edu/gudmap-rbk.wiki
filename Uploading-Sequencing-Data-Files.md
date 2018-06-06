@@ -6,7 +6,7 @@ Before uploading a sequencing data file:
 * Single-cell data file are associated with Single Cell Metrics records.
 * Other sequencing data files are associated with Replicate records.
 * Files that pertain to multiple replicates or experiments (e.g., aggregate analysis results) are associated with Study records.
-4. The Study, Single Cell Metrics, or Replicate record that you want to attach your file to must already exist in the database. Detailed instructions for creating those records can be found (here)[https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data]), but the parts that are pertinent to data file uploads are:
+4. The Study, Single Cell Metrics, or Replicate record that you want to attach your file to must already exist in the database. Detailed instructions for creating those records can be found [here](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data)), but the parts that are pertinent to data file uploads are:
 * In general, you'll create a Study first, then an Experiment (which will be associated with the Study), then a Replicate or Single Cell Metric (which will be associated with that Experiment).
 * A Study may have multiple Experiments associated with it. An Experiment may have multiple Replicate and/or Single Cell Metrics records associated with it. Each Study, Replicate, and Single Cell Metric may have multiple files associated with it.
 * When creating a Study, you'll be asked to assign it an Internal ID. This should be a unique identifier that's meaningful to you; we'll refer to it as the _study_internal_id_ later in this document.
