@@ -16,9 +16,30 @@ Before you can upload your file, the Study, Single Cell Metrics, or Replicate re
 
 ## Preparing your files on disk
 The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data elements to attach them to. The layout of folders for non-single-cell sequencing files is:
-* A folder called `deriva` (this is the name of our software suite)
-* * A subfolder of `deriva` called `Seq`
-* * * For each Study, a subfolder whose name is the study's _study\_internal\_id_
-* * * * For each Experiment within a Study, a subfolder whose name is the experiment's _experiment\_internal\_id_
+
+&nbsp;&nbsp;&nbsp;&nbsp; \- A folder called `deriva` (this is the name of our software suite)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- A subfolder of `deriva` called `Seq` (this indicates that everything within is sequencing data)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each study, a subfolder of `Seq` whose name is the study's _study\_internal\_id_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each experiment within a study, a subfolder whose name is the experiment's _experiment\_internal\_id_  
+
+For example, if you have a study called MyStudy with experiments Experiment1 and Experiment2, you'd create two folders `deriva/Seq/MyStudy/Experiment1` and `deriva/Seq/MyStudy/Experiment2` (on Windows, that would be `deriva\Seq\MyStudy\Experiment1` and `deriva\Seq\MyStudy\Experiment2`).
+
+Within those folders, each file should be created with a name of the form:
+  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText.suffix_ (for example, 3_1_sorted.bam)
+
+The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "3_1" means biological replicate 3, technical replicate 1). The _suffix_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
+
+`deriva/Seq/MyStudy/Experiment1/3_1_sorted.bam`
+
+would be uploaded to the system and attached to biological replicate 3, technical replicate 1 of the experiment _Experiment1_ in the study _MyStudy_. In addition, it would be interpreted as a BAM file, and the caption associated with that file in the database would include the word "sorted".
+
+Note: you can also specify a replicate using the replicate's RID; for example:
+
+`deriva/Seq/MyStudy/Experiment1/X-1234_sorted.bam`
+
+would be uploaded to the system and attached to the replicate with RID X-1234 in the experiment _Experiment1_ in the study _MyStudy_.
+
+
+
 
 
