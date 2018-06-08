@@ -29,9 +29,9 @@ The layout of folders for non-single-cell sequencing files is:
 For example, if you have a study called MyStudy with experiments Experiment1 and Experiment2, you'd create two folders `deriva/Seq/MyStudy/Experiment1` and `deriva/Seq/MyStudy/Experiment2` (on Windows, that would be `deriva\Seq\MyStudy\Experiment1` and `deriva\Seq\MyStudy\Experiment2`).
 
 Within those folders, each file should be created with a name of the form:
-  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText.suffix_ (for example, 3_1_sorted.bam)
+  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText._extension_ (for example, 3_1_sorted.bam)
 
-The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "3_1" means biological replicate 3, technical replicate 1). The _suffix_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
+The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "3_1" means biological replicate 3, technical replicate 1). The _extension_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
 
 `deriva/Seq/MyStudy/Experiment1/3_1_sorted.bam`
 
@@ -55,9 +55,9 @@ The layout for single-cell RNASeq files is identical to the layout for non-singl
 For example, if you have a study called MyStudy with experiments Experiment1 and Experiment2, you'd create two folders `deriva/scRNASeq/MyStudy/Experiment1` and `deriva/scRNASeq/MyStudy/Experiment2` (on Windows, that would be `deriva\Seq\MyStudy\Experiment1` and `deriva\Seq\MyStudy\Experiment2`).
 
 Within those folders, each file should be created with a name of the form:
-  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText.suffix_ (for example, 1_2_sorted.bam)
+  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText._extension_ (for example, 1_2_sorted.bam)
 
-The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "1_2" means biological replicate 1, technical replicate 2). The _suffix_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
+The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "1_2" means biological replicate 1, technical replicate 2). The _extension_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
 
 `deriva/scRNASeq/MyStudy/Experiment1/1_2_sorted.bam`
 
@@ -68,3 +68,17 @@ Note: you can also specify a Single Cell Metrics record using the its RID; for e
 `deriva/scRNASeq/MyStudy/Experiment1/X-1234_sorted.bam`
 
 would be uploaded to the system and attached to the Single Cell Metrics record with RID X-1234 in the experiment _Experiment1_ in the study _MyStudy_.
+
+### Supported file extensions
+
+| Extension | File Type | Description (will appear in file caption) |
+|---|---|---|
+| R1.fastq.gz | FastQ | F reads |
+| R2.fastq.gz | FastQ | R reads |
+| bam | bam | alignment |
+| bed | bed | positive regions |
+| bw | bigWig | visualization track |
+| gene.rpkm.txt | txt | expression value |
+| gene.tpm.txt | txt | expression value |
+
+
