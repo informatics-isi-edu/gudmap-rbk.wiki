@@ -154,8 +154,9 @@ On the server, run the command:
 `deriva-upload-cli` --catalog 2 --token _token_ --catalog 2 _host_ _/path/to/_/deriva
 
 where _token_ is the token cut-and-pasted from your DERIVA-Auth session, _host_ is `www.gudmap.org` or `www.rebuildingakidney.org`, and _/path/to/_/deriva is the path to the `deriva` directory you created above. For example:
-
+```
 deriva-upload-cli --catalog 2 --token xXXxxxxXXxxxxXxXXXxXxxxX www.gudmap.org $HOME/deriva
+```
 
 #### Logging out
 
