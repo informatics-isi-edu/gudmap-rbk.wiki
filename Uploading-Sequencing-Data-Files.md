@@ -93,7 +93,7 @@ There are two versions of the client tool: a graphical interface that can be run
 
 First download and install the latest version of DERIVA-Upload [here](https://github.com/informatics-isi-edu/deriva-qt/releases) (for Mac or Windows desktops) or [here](https://github.com/informatics-isi-edu/deriva-qt) (for Linux desktops).
 
-The first time you launch deriva-upload, the tool will ask you if you want to add a server configuration. Click "yes" to bring up the "Options" screen (you can also do this at any time by clicking the "Options" button at the top of the page) (XXX - server-config.blank.png).
+The first time you launch deriva-upload (through the applications menu on Windows or MacOS, or with the `deriva-upload` command on Linux), the tool will ask you if you want to add a server configuration. Click "yes" to bring up the "Options" screen (you can also do this at any time by clicking the "Options" button at the top of the page) (XXX - server-config.blank.png).
 
 Click "Add" to bring up the "Server Configuration" form and enter these values:
 Host: www.gudmap.org (or www.rebuildingakidney.org)
@@ -111,14 +111,44 @@ Click the "Upload" button to start the upload process. The status of each file w
 
 In this example, most of the files have a status of "Complete" because they uploaded successfully. Two of them have "RuntimeError" status because there's no Experiment in the database whose internal ID matches the _internal\_id_ portion of their directory tree.
 
+### From a remote server
+
+Using the command-line interface on a remote server is a bit more complicated. First, you'll need to get an authentication token by running the DERIVA-Auth tool on your desktop. Then you'll run the command-line tool on the remote server.
+
+#### Initial setup
+
+On your desktop system, install the latest version of DERIVA-Auth [here](https://github.com/informatics-isi-edu/deriva-qt/releases) (for Mac or Windows desktops) or [here](https://github.com/informatics-isi-edu/deriva-qt) (for Linux desktops).
+
+On the remote server, install the latest version of deriva-py:
+```
+pip3 install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
+```
+
+#### Getting an authentication token
+
+The uploader requires an authentication token to communicate with the server. Running the DERIVA-Auth tool on your desktop (through the applications menu on Windows or Mac, or with `deriva-auth` on Linux) will bring up an authentication window similar to the one used in the data browser. The first time you log in, you'll see a mostly-empty window: (XXX - deriva-auth-empty.png)
+
+In the "Server:" area, type in the name of the server (www.gudmap.org or www.rebuildingakidney.org) and click on "Add". You should now see something that looks similar to the data browser login screen (XXX - deriva-auth-globus.png).
+
+After logging in, you'll see an "Authentication Successful" message. Click the "Show Token" button; this will bring up another dialog box to verify that you really want to view the token (XXX - show-details.png). Click on "Show Details" to display the token.
+
+#### Uploading the files
+
+On the server, run the command:
+
+`deriva-upload-cli` --catalog 2 --token _token_ --catalog 2 _host_ _/path/to/_/deriva
+
+where _token_ is the token cut-and-pasted from your DERIVA-Auth session, _host_ is `www.gudmap.org` or `www.rebuildingakidney.org`, and _/path/to/_/deriva is the path to the `deriva` directory you created above. For example:
+
+deriva-upload-cli --catalog 2 --token xXXxxxxXXxxxxXxXXXxXxxxX www.gudmap.org $HOME/deriva
+
+Note: authentication tokens expire after 30 minutes.
 
 
 
 
 
-In the main Deriva-Upload screen, click the "Browse" button and select the `deriva` folder you created above.
-Then click "OK" at the options menu to get back to the main screen.
 
-(XXX - server-config.gudmap.png)
+
 
 
