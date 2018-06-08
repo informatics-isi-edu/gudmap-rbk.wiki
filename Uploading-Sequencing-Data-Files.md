@@ -83,4 +83,42 @@ would be uploaded to the system and attached to the Single Cell Metrics record w
 | gene.rpkm.txt | txt | expression value |
 | gene.tpm.txt | txt | expression value |
 
+## Downloading and running the client tool
+
+There are two versions of the client tool: a graphical interface that can be run to upload files from your desktop system, and a command-line interface that can be used to upload files from a remote server. Both use the same directory structure described above, but the process for downloading and running the tools are different.
+
+### From a desktop system
+
+#### Initial setup
+
+First download and install the latest version of DERIVA-Upload [here](https://github.com/informatics-isi-edu/deriva-qt/releases) (for Mac or Windows desktops) or [here](https://github.com/informatics-isi-edu/deriva-qt) (for Linux desktops).
+
+The first time you launch deriva-upload, the tool will ask you if you want to add a server configuration. Click "yes" to bring up the "Options" screen (you can also do this at any time by clicking the "Options" button at the top of the page) (XXX - server-config.blank.png).
+
+Click "Add" to bring up the "Server Configuration" form and enter these values:
+Host: www.gudmap.org (or www.rebuildingakidney.org)
+Description: GUDMAP (or RBK)
+Catalog ID: 2
+check the "Set as Default" and "Confirm configuration updates" buttons, and click "OK"
+
+#### Uploading files
+
+In the main Deriva-Upload window, click the "Login" button at the top to log in. This will pop up a login dialog window. Once you've logged in, you may see a window notifying you that an updated configuration is available and asking if you'd like to apply it; you should click "Yes" to update your configuration and dismiss the window. (XXX - update-config.png)
+
+Next, in the main Deriva-Upload window, click the "Browse" button and select the `deriva` directory you created above. You'll see all the files you created, listed as "Pending". (XXX - pending.png)
+
+Click the "Upload" button to start the upload process. The status of each file will change as it's uploaded.
+
+In this example, most of the files have a status of "Complete" because they uploaded successfully. Two of them have "RuntimeError" status because there's no Experiment in the database whose internal ID matches the _internal\_id_ portion of their directory tree.
+
+
+
+
+
+
+In the main Deriva-Upload screen, click the "Browse" button and select the `deriva` folder you created above.
+Then click "OK" at the options menu to get back to the main screen.
+
+(XXX - server-config.gudmap.png)
+
 
