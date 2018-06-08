@@ -7,6 +7,8 @@ Before uploading a sequencing data file:
 * Other sequencing data files are associated with Replicate records.
 * Files that pertain to multiple replicates or experiments (e.g., aggregate analysis results) are associated with Study records.
 
+Once you've done that, you can create the database records, lay out your files on disk, and then run the uploader.
+
 ## Creating database records (or gathering data from existing ones)
 Before you can upload your file, the Study, Single Cell Metrics, or Replicate record that you want to attach it to must already exist in the database. Detailed instructions for creating those records can be found [here](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data)), but the parts that are pertinent to data file uploads are:
 * In general, you'll create a Study first, then an Experiment (which will be associated with the Study), then a Replicate or Single Cell Metric (which will be associated with that Experiment). The only real requirement is that the records exist; you can attach files to records that someone else has created.
