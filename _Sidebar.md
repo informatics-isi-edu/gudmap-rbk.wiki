@@ -14,7 +14,6 @@
 * [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 * [Submitting Data Collections](Submitting-Data-Collections)
 * Submitting Cell Lines (Coming soon)
-* Submitting Specimen Data (Coming in April)
 
 # Video Players
 * [Available Platforms](Video-Players)
