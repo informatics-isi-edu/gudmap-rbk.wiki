@@ -17,7 +17,6 @@ Here is the [sequencing data model](https://docs.google.com/presentation/d/1Ee4s
 * Create experiment settings. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table to add the detail related to the data processing process. 
 * For mRNA-Seq, CHIP-Seq, ATAC-Seq sequencing data, create replicates. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates.
 * For single cell RNASeq data, create Single Cell Metrics. On the detail page of the experiment, click `Add` on top of the `Single Cell Metrics` table to add new entry.
-* Uploading sequencing and analysis files using the [Uploading Sequencing Data Files](Uploading-Sequencing-Data-Files) instructions.
 * Notes:
     * Please make sure that all the relevant records are properly created. `Record Status` associated with your record will inform you whether all mandatory records are "Complete".
     * By default, the curation status associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
@@ -190,7 +189,10 @@ where
   - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `m1_e11_cortex`, `m2_p0_cortex`
   - `<file 1>`, `<file 2>` are files that you want to uploaded so they can be linked to the study. 
 
-Example: If there are analysis files that are results of combining data from different experiments together, those files can be added 
+**Example**: 
+
+If there are analysis files that are results of combining data from different experiments together, those files can be added 
+
 ```
 $userid
   \- deriva
