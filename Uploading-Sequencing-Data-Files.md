@@ -16,62 +16,7 @@ Before you can upload your file, the Study, Single Cell Metrics, or Replicate re
 * When creating a Study, you'll be asked to assign it an Internal ID. This should be a unique identifier that's meaningful to you. You'll need to know this identifier before you upload; we'll refer to it as the _study\_internal\_id_.
 * When creating an Experiment, you'll be asked to assign it an Internal ID. This should be a unique identifier that's meaningful to you. You'll need to know this identifier before you upload; we'll refer to it as the _experiment\_internal\_id_.
 
-## Preparing your files on disk
-The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data elements to attach them to. 
-
-### Preparing non-single-cell sequencing files
-
-The layout of folders for non-single-cell sequencing files is:
-
-&nbsp;&nbsp;&nbsp;&nbsp; \- A folder called `deriva` (this is the name of our software suite)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- A subfolder of `deriva` called `Seq` (this indicates that everything within is non-single-cell sequencing data)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each study, a subfolder of `Seq` whose name is the study's _study\_internal\_id_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each experiment within a study, a subfolder whose name is the experiment's _experiment\_internal\_id_  
-
-For example, if you have a study called MyStudy with experiments Experiment1 and Experiment2, you'd create two folders `deriva/Seq/MyStudy/Experiment1` and `deriva/Seq/MyStudy/Experiment2` (on Windows, that would be `deriva\Seq\MyStudy\Experiment1` and `deriva\Seq\MyStudy\Experiment2`).
-
-Within those folders, each file should be created with a name of the form:
-  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText._extension_ (for example, 3_1_sorted.bam)
-
-The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "3_1" means biological replicate 3, technical replicate 1). The _extension_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
-
-`deriva/Seq/MyStudy/Experiment1/3_1_sorted.bam`
-
-would be uploaded to the system and attached to biological replicate 3, technical replicate 1 of the experiment _Experiment1_ in the study _MyStudy_. In addition, it would be interpreted as a BAM file, and the caption associated with that file in the database would include the word "sorted".
-
-Note: you can also specify a replicate using the replicate's RID; for example:
-
-`deriva/Seq/MyStudy/Experiment1/X-1234_sorted.bam`
-
-would be uploaded to the system and attached to the replicate with RID X-1234 in the experiment _Experiment1_ in the study _MyStudy_.
-
-### Preparing single-cell RNASeq files
-
-The layout for single-cell RNASeq files is identical to the layout for non-single-cell files, with two differences: the name of the folder is "scRNASeq" instead of "Seq", and the biological/technical replicate numbers refer to Single Cell Metrics objects, not Replicate objects. So the directory structure is:
-
-&nbsp;&nbsp;&nbsp;&nbsp; \- A folder called `deriva` (this is the name of our software suite)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- A subfolder of `deriva` called `scRNASeq` (this indicates that everything within is single-cell-RNAseq data)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each study, a subfolder of `Seq` whose name is the study's _study\_internal\_id_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; \- For each experiment within a study, a subfolder whose name is the experiment's _experiment\_internal\_id_  
-
-For example, if you have a study called MyStudy with experiments Experiment1 and Experiment2, you'd create two folders `deriva/scRNASeq/MyStudy/Experiment1` and `deriva/scRNASeq/MyStudy/Experiment2` (on Windows, that would be `deriva\Seq\MyStudy\Experiment1` and `deriva\Seq\MyStudy\Experiment2`).
-
-Within those folders, each file should be created with a name of the form:
-  _BiologicalReplicateNumber\_TechnicalReplicateNumber\_CustomText._extension_ (for example, 1_2_sorted.bam)
-
-The Biological and Technical replicate numbers tell the system which replicate the file should be associated with (for example, "1_2" means biological replicate 1, technical replicate 2). The _extension_ tells the system what type of file is being uploaded. The _CustomText_ area is a space for you to specify additional information about the file being uploaded. Putting it all together, a file with the name:
-
-`deriva/scRNASeq/MyStudy/Experiment1/1_2_sorted.bam`
-
-would be uploaded to the system and attached to the Single Cell Metrics record for biological replicate 1, technical replicate 2 of the experiment _Experiment1_ in the study _MyStudy_. In addition, it would be interpreted as a BAM file, and the caption associated with that file in the database would include the word "sorted".
-
-Note: you can also specify a Single Cell Metrics record using the its RID; for example:
-
-`deriva/scRNASeq/MyStudy/Experiment1/X-1234_sorted.bam`
-
-would be uploaded to the system and attached to the Single Cell Metrics record with RID X-1234 in the experiment _Experiment1_ in the study _MyStudy_.
-
-### Supported file extensions
+## Supported file extensions
 
 | Extension | File Type | Description (will appear in file caption) |
 |---|---|---|
@@ -80,8 +25,129 @@ would be uploaded to the system and attached to the Single Cell Metrics record w
 | bam | bam | alignment |
 | bed | bed | positive regions |
 | bw | bigWig | visualization track |
-| gene.rpkm.txt | txt | expression value |
-| gene.tpm.txt | txt | expression value |
+| rpkm.txt | txt | expression value |
+| tpm.txt | txt | expression value |
+
+## Preparing your files on disk
+The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data records to attach them to. We support the following preparation procedures:  
+* [Mass sequencing (e.g. mRNA-Seq, ATAC-Seq, CHIP-Seq)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/_edit#preparing-mass-sequencing-eg-non-single-cell-files)
+* [Single-cell RNA](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/_edit#preparing-single-cell-rnaseq-files)
+
+### Preparing mass sequencing (e.g. non single-cell) files
+
+The layout of folders for mass sequencing files is:
+```
+$userid
+  \- deriva
+    \- Seq
+      \- <Experiment Internal ID> 
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+          or 
+        \- <Replicate RID>_<Custom Text>.R1.fastq.gz
+        \- <Replicate RID>_<Custom Text>.R2.fastq.gz
+        \- <Replicate RID>_<Custom Text>.bam
+        \- <Replicate_RID>_<Custom Text>.bed
+        \- <Replicate_RID>_<Custom Text>.bw
+        \- <Replicate RID>_<Custom Text>.txt
+```
+where
+  - `deriva` is the name of our software 
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `NPC_stability`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `mNPC_RNA`
+  - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Replicate RID>` is the replicate RID e.g. `Q-Y500`
+  - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
+  - `<File Extension>` is one of the file extensions that we current supported. _File Extension_ tells the system what type of file is being uploaded.
+
+**Examples:**
+
+If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW). 
+
+```
+$userid
+  \- deriva
+    \- Seq
+      \- NPC_stability  
+        \- mNPC_RNA 
+          \- 1_1.R1.fastq.gz
+          \- 1_1.R2.fastq.gz
+          \- 1_1_sorted.bed
+          \- 1_1_normalized_profile.bw
+          \- 1_1.kpm.txt
+          \- ...
+        \- mNPC_ATAC
+          \- Q-Y5CC.R1.fastq.gz
+          \- Q-Y5CC.R2.fastq.gz
+          \- Q-Y5CC_sorted.bed
+          \- Q-Y5CC_normalized_profile.bw
+          \- Q-Y5CC.kpm.txt
+          \- ...
+```
+
+### Preparing single-cell RNASeq files
+
+The layout of folders for mass sequencing files is:
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- <Experiment Internal ID> 
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+          or 
+        \- <Single Cell Metrics RID>_<Custom Text>.R1.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.R2.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.bam
+        \- <Single Cell Metrics RID>_<Custom Text>.bed
+        \- <Single Cell Metrics RID>_<Custom Text>.bw
+        \- <Single Cell Metrics RID>_<Custom Text>.txt
+```
+where
+  - `deriva` is the name of our software 
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `mouse_SC_RNASeq`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `m1_e11_cortex`, `m2_p0_cortex`
+  - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Single Cell Metrics RID>` is the Single Cell Metrics RID e.g. `Q-Y4C4`, `Q-Y4HM`
+  - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
+  - `<File Extension>` is one of the file extensions that we current supported. _File Extension_ tells the system what type of file is being uploaded.
+
+**Examples:**
+If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT). 
+
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- mouse_SC_RNASeq  
+        \- m1_e11_cortex 
+          \- 1_1.R1.fastq.gz
+          \- 1_1.R2.fastq.gz
+          \- 1_1_sorted.bed
+          \- 1_1_normalized_profile.bw
+          \- 1_1.kpm.txt
+          \- ...
+        \- m2_p0_cortex
+          \- Q-Y4HM.R1.fastq.gz
+          \- Q-Y4HM.R2.fastq.gz
+          \- Q-Y4HM_sorted.bed
+          \- Q-Y4HM_normalized_profile.bw
+          \- Q-Y4HM.kpm.txt
+          \- ...
+```
+
 
 ## Downloading and running the client tool
 
