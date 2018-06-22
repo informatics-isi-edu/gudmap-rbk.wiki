@@ -19,7 +19,6 @@
 * [Available Platforms](Video-Players)
 
 # Access
-* [Access our servers](Access-our-server)
 * [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources)
 * [Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools)
 
