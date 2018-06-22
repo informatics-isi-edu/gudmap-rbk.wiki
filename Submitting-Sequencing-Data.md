@@ -2,15 +2,15 @@
 
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
-### 0. Join the `kidney-writers` group. 
+### 1. Join the `kidney-writers` group. 
 * Join the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). 
 * When you click the [kidney-writer group](https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. 
 * For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
 
-### 1. Sequencing data model 
+### 2. Sequencing data model 
 Here is the [sequencing data model](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g30b0a47b91_0_0)
 
-### 2. Create metadata associated with sequencing assays using data explorer
+### 3. Create metadata associated with sequencing assays using data explorer
 
 * [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the form. Click submit to create a study.
 * Create experiments. On the detail page of the study, click `Add` on top of the `Experiment` table to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
@@ -22,8 +22,186 @@ Here is the [sequencing data model](https://docs.google.com/presentation/d/1Ee4s
     * Please make sure that all the relevant records are properly created. `Record Status` associated with your record will inform you whether all mandatory records are "Complete".
     * By default, the curation status associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
 
+## 4. Uploading sequencing and analysis files
 
-## 3. Data Submission Dashboard
+According to the consortium, the fastq files and bam files are mandatory. However, data submitters are encouraged to upload corresponding analysis files if they are available.   
+
+There are 2 different ways to upload files to our data repository: 
+1. Through the browser GUI. On the `Replicate` (or `Single Cell Metrics`) detail page, there will be a link on top of the `File` (or `scRNA_File`) table. Click `Add` to upload files. 
+2. Through Deriva client tools. This approach is recommended in the case that there are many very large files (e.g. bigger than 5 GB) to upload. You will need to install the client tool on your system and prepare your directory structure.   
+
+### 4.1. Supported file extensions
+
+Please follow the following file extension convention below: 
+
+| Extension | File Type | Description (will appear in file caption) | mandatory |
+|---|---|---|---|
+| R1.fastq.gz | FastQ | F reads | mandatory |
+| R2.fastq.gz | FastQ | R reads | mandatory |
+| bam | bam | alignment | mandatory |
+| bed | bed | positive regions | optional |
+| bw | bigWig | visualization track | optional |
+| rpkm.txt | txt | expression value | optional |
+| tpm.txt | txt | expression value | optional |
+
+### 4.2. Install Deriva client tools on your system 
+
+Follow the [Deriva client tools software installation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools). The tools expect the file and directory naming conventions described in the next step.  
+
+### 4.3. Preparing your files on disk
+
+The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data records to attach them to. We support the following conventions:  
+* 4.3.1. [Mass sequencing (e.g. mRNA-Seq, ATAC-Seq, CHIP-Seq)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#431-preparing-mass-sequencing-eg-non-single-cell-files)
+* 4.3.2. [Single-cell RNA](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/#432-preparing-single-cell-rnaseq-files)
+* 4.3.3. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#433-preparing-study-level-analysis-files)
+
+#### 4.3.1. Preparing mass sequencing (e.g. non single-cell) files
+
+The layout of folders for mass sequencing files is:
+```
+$userid
+  \- deriva
+    \- Seq
+      \- <Experiment Internal ID> 
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+          or 
+        \- <Replicate RID>_<Custom Text>.R1.fastq.gz
+        \- <Replicate RID>_<Custom Text>.R2.fastq.gz
+        \- <Replicate RID>_<Custom Text>.bam
+        \- <Replicate_RID>_<Custom Text>.bed
+        \- <Replicate_RID>_<Custom Text>.bw
+        \- <Replicate RID>_<Custom Text>.txt
+```
+where
+  - `deriva` is the name of our software 
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `NPC_stability`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `mNPC_RNA`
+  - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Replicate RID>` is the replicate RID e.g. `Q-Y500`
+  - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
+  - `<File Extension>` is one of the file extensions that we current supported. _File Extension_ tells the system what type of file is being uploaded.
+
+**Examples:**
+
+If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW). 
+
+```
+$userid
+  \- deriva
+    \- Seq
+      \- NPC_stability  
+        \- mNPC_RNA 
+          \- 1_1.R1.fastq.gz
+          \- 1_1.R2.fastq.gz
+          \- 1_1_sorted.bed
+          \- 1_1_normalized_profile.bw
+          \- 1_1.kpm.txt
+          \- ...
+        \- mNPC_ATAC
+          \- Q-Y5CC.R1.fastq.gz
+          \- Q-Y5CC.R2.fastq.gz
+          \- Q-Y5CC_sorted.bed
+          \- Q-Y5CC_normalized_profile.bw
+          \- Q-Y5CC.kpm.txt
+          \- ...
+```
+
+#### 4.3.2. Preparing single-cell RNASeq files
+
+The layout of folders for mass sequencing files is:
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- <Experiment Internal ID> 
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+          or 
+        \- <Single Cell Metrics RID>_<Custom Text>.R1.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.R2.fastq.gz
+        \- <Single Cell Metrics RID>_<Custom Text>.bam
+        \- <Single Cell Metrics RID>_<Custom Text>.bed
+        \- <Single Cell Metrics RID>_<Custom Text>.bw
+        \- <Single Cell Metrics RID>_<Custom Text>.txt
+```
+where
+  - `deriva` is the name of our software 
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `mouse_SC_RNASeq`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `m1_e11_cortex`, `m2_p0_cortex`
+  - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
+  - `<Technical Replicate Number>` is the technical replicate number associated with the replicate e.g. `1`
+  - `<Single Cell Metrics RID>` is the Single Cell Metrics RID e.g. `Q-Y4C4`, `Q-Y4HM`
+  - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
+  - `<File Extension>` is one of the file extensions that we current supported. _File Extension_ tells the system what type of file is being uploaded.
+
+**Examples:**
+If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT). 
+
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- mouse_SC_RNASeq  
+        \- m1_e11_cortex 
+          \- 1_1.R1.fastq.gz
+          \- 1_1.R2.fastq.gz
+          \- 1_1_sorted.bed
+          \- 1_1_normalized_profile.bw
+          \- 1_1.kpm.txt
+          \- ...
+        \- m2_p0_cortex
+          \- Q-Y4HM.R1.fastq.gz
+          \- Q-Y4HM.R2.fastq.gz
+          \- Q-Y4HM_sorted.bed
+          \- Q-Y4HM_normalized_profile.bw
+          \- Q-Y4HM.kpm.txt
+          \- ...
+```
+
+#### 4.3.3. Preparing study-level analysis files
+
+If there are analysis files that are results of combining data from different experiments together, those files can be added to the `Study Analsysis File` table. Follow the following directory layout to upload those files through the Deriva client tools.  
+
+The layout of folders for analysis files to be linked at the Study level is:
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- <Experiment Internal ID> 
+        \- <file 1>
+        \- <file 2>
+```
+where
+  - `deriva` is the name of our software 
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `<Study Internal ID>` is what is specified in the study metadata e.g. `mouse_SC_RNASeq`
+  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `m1_e11_cortex`, `m2_p0_cortex`
+  - `<file 1>`, `<file 2>` are files that you want to uploaded so they can be linked to the study. 
+
+Example: If there are analysis files that are results of combining data from different experiments together, those files can be added 
+```
+$userid
+  \- deriva
+    \- scRNASeq
+      \- mouse_SC_RNASeq  
+        \- analysis.xls
+        \- cluster.html
+```
+
+
+## 5. Data Submission Dashboard
 The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
 
 ![Monthly Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/Dashboard.png)
