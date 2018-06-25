@@ -7,7 +7,7 @@ Create citable data collection promotes **FAIR**ness (i.e. **F**inable, **A**cce
 4. We plan to automate the DOI issuance process, however, this feature is not in the repository yet. In the meantime, inform us about your collection, and we will manually issue a DOI for your collection. 
 
 ### 2. Create a citation for your collection 
-Follow the dataset citation convention described here. In many cases, it should look like 
+Follow the [dataset citation convention](https://gudmap.org/about/usage.html) described here. In many cases, it should look like 
 
 ```
 [1] Andrew M. The GUDMAP Consortium. https://doi.org/... (2017)
