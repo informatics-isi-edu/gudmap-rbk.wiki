@@ -1,5 +1,3 @@
-**NOTE: These instructions will be updated in April**
-
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
 ### 1. Join the `kidney-writers` group. 
