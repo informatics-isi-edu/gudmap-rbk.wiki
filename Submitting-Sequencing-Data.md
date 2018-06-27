@@ -43,18 +43,14 @@ Please follow the following file extension convention below:
 | rpkm.txt | txt | expression value | optional |
 | tpm.txt | txt | expression value | optional |
 
-### 4.2. Install Deriva client tools on your system 
-
-Follow the [Deriva client tools software installation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools). The tools expect the file and directory naming conventions described in the next step.  
-
-### 4.3. Preparing your files on disk
+### 4.2. Preparing your files on disk
 
 The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data records to attach them to. We support the following conventions:  
-* 4.3.1. [Mass sequencing (e.g. mRNA-Seq, ATAC-Seq, CHIP-Seq)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#431-preparing-mass-sequencing-eg-non-single-cell-files)
-* 4.3.2. [Single-cell RNA](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/#432-preparing-single-cell-rnaseq-files)
-* 4.3.3. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#433-preparing-study-level-analysis-files)
+* 4.2.1. [Mass sequencing (e.g. mRNA-Seq, ATAC-Seq, CHIP-Seq)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#431-preparing-mass-sequencing-eg-non-single-cell-files)
+* 4.2.2. [Single-cell RNA](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/#432-preparing-single-cell-rnaseq-files)
+* 4.2.3. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#433-preparing-study-level-analysis-files)
 
-#### 4.3.1. Preparing mass sequencing (e.g. non single-cell) files
+#### 4.2.1. Preparing mass sequencing (e.g. non single-cell) files
 
 The layout of folders for mass sequencing files is:
 ```
@@ -112,7 +108,7 @@ $userid
           \- ...
 ```
 
-#### 4.3.2. Preparing single-cell RNASeq files
+#### 4.2.2. Preparing single-cell RNASeq files
 
 The layout of folders for mass sequencing files is:
 ```
@@ -169,7 +165,7 @@ $userid
           \- ...
 ```
 
-#### 4.3.3. Preparing study-level analysis files
+#### 4.2.3. Preparing study-level analysis files
 
 If there are analysis files that are results of combining data from different experiments together, those files can be added to the `Study Analsysis File` table. Follow the following directory layout to upload those files through the Deriva client tools.  
 
@@ -202,6 +198,9 @@ $userid
         \- cluster.html
 ```
 
+### 4.3. Install and Run Deriva Client Tools
+
+Follow the directions for [Uploading files via Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools). The tools expect the file and directory naming conventions described above.  
 
 ## 5. Data Submission Dashboard
 The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
