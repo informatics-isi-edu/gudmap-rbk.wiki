@@ -172,15 +172,23 @@ The layout of folders for analysis files to be linked at the Study level is:
 $userid
   \- deriva
     \- scRNASeq
-      \- <Experiment Internal ID> 
+      \- <Study Internal ID> 
+        \- <file 1>
+        \- <file 2>
+```
+or
+```
+$userid
+  \- deriva
+    \- Seq
+      \- <Study Internal ID> 
         \- <file 1>
         \- <file 2>
 ```
 where
   - `deriva` is the name of our software 
-  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `scRNASeq` (or `Seq`) is a subfolder of `deriva`. This indicates that everything within is sequencing data (`scRNASeq` for single-cell RNASeq, `Seq` for all other sequencing data)
   - `<Study Internal ID>` is what is specified in the study metadata e.g. `mouse_SC_RNASeq`
-  - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `m1_e11_cortex`, `m2_p0_cortex`
   - `<file 1>`, `<file 2>` are files that you want to uploaded so they can be linked to the study. 
 
 **Example**: 
