@@ -18,7 +18,8 @@ To use our self-curation tools to add or edit data, see:
 - [Submitting Histology Data](Submitting-Histology-Data)
 - [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 - [Submitting Data Collections](Submitting-Data-Collections)
-- [Submitting Sequencing Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data)
+- [Submitting Sequencing Data](Submitting-Sequencing-Data)
+- [Uploading Files via the DERIVA Client Tools](Uploading-files-via-Deriva-client-tools)
 - Submitting Cell Lines (Coming soon)
 - Submitting Specimen (Coming Soon)
 
