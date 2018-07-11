@@ -20,7 +20,7 @@
 
 # Access
 * [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources)
-* [Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools)
+* [Uploading files via Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools)
 
 # Data Model
 * [Data submission curation state diagram](Data-submission---curation-state-diagram)
