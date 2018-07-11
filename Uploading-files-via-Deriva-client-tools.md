@@ -1,6 +1,6 @@
 There are two versions of the client tool: 
 * [a graphical interface that can be run to upload files from your desktop system](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/_new#from-a-desktop-system), and 
-* [a command-line interface that can be used to upload files from a remote server](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/_new#from-a-remote-server)
+* [a command-line interface that can be used to upload files from a remote server](Uploading-files-via-Deriva-client-tools#from-a-remote-server)
 
 Although the process for downloading and running the above tools are different, they both use the same directory structure designed for different data types. 
 
