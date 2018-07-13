@@ -247,5 +247,5 @@ _Answer_**: You can run the following command on the shell prompt to rename file
 _Answer_: You can run the following command on the shell prompt to rename files in bulk. 
 ```
 # to change *.R1.fastq.gz to *.R1_001.fastq.gz
-> for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1.fastq.gz/.R1_001.fastq.gz/'); done
+> for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1.fastq.gz$/.R1_001.fastq.gz/'); done
 ``` 
