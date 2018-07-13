@@ -52,7 +52,7 @@ Please follow the following file extension convention below:
 | Extension | File Type | Description (will appear in file caption) | mandatory |
 |---|---|---|---|
 | R1.fastq.gz | FastQ | F reads | mandatory |
-| R2.fastq.gz | FastQ | R reads | mandatory for pair-end |
+| R2.fastq.gz | FastQ | R reads | mandatory for Paired-End |
 | bam | bam | alignment | mandatory |
 | bed | bed | positive regions | optional |
 | bw | bigWig | visualization track | optional |
