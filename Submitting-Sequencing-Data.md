@@ -232,7 +232,7 @@ The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/
 ![Monthly Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/Dashboard.png)
 
 ## Frequently Asked Questions
-**Question**: 10X generates fastq files in the form of `*.R1_001.fastq.gz` (e.g. my_single_cell.R1_001.fastq.gz). How do I rename filenames in bulk to `*.R1.fastq.gz`?
+**Question**: 10X generates fastq files in the form of `*.R1_001.fastq.gz` (e.g. my_single_cell.R1_001.fastq.gz). How do I rename file names in bulk from `*.R1_001.fastq.gz` to `*.R1.fastq.gz`?
 
 _Answer_**: You can run the following command on the shell prompt to rename files in bulk. 
 ```
@@ -241,8 +241,7 @@ _Answer_**: You can run the following command on the shell prompt to rename file
 ``` 
 
 
-
-**Question**: CellRange software expects the sequencing files to be in the `*.R1_001.fastq.gz`. How do I change the name of the files from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
+**Question**: CellRange software expects the sequencing files to be in the form of `*.R1_001.fastq.gz`. How do I change the file names from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
 
 _Answer_: You can run the following command on the shell prompt to rename files in bulk. 
 ```
