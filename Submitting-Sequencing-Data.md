@@ -9,6 +9,7 @@ Table of content:
 
 Related Material:
 * [Tutorial Slides containing screenshots](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432)
+* [Video of Webinar from 7/11/2018 (1 hour, 5 min)](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be)
 
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
