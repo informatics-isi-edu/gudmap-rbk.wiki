@@ -1,3 +1,15 @@
+Table of content:
+* [Submitting sequencing data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
+  1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#1-join-the-kidney-writers-group)
+  2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#2-sequencing-data-model)
+  3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#3-create-metadata-associated-with-sequencing-assays-using-data-explorer)
+  4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#4-uploading-sequencing-and-analysis-files)
+* [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#data-submission-dashboard)
+* [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#frequently-asked-questions)
+
+Related Material:
+* [Tutorial Slides containing screenshots](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432)
+
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
 ### 1. Join the `kidney-writers` group. 
@@ -10,16 +22,22 @@ Here is the [sequencing data model](https://docs.google.com/presentation/d/1Ee4s
 
 ### 3. Create metadata associated with sequencing assays using data explorer
 
-* [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the form. Click submit to create a study.
+* [Create studies](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the `Study` form. Click submit to create a study.
 * Create experiments. On the detail page of the study, click `Add` on top of the `Experiment` table to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page.
 * Create experiment settings. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table to add the detail related to the data processing process. 
+* Create Antibodies. On the detail page of the experiment, click `Add` on top of the `Antibody` table to add the detail related to the antibodies used for cell isolation in the experiment. 
 * For mRNA-Seq, CHIP-Seq, ATAC-Seq sequencing data, create replicates. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates.
+  * While creating a new replicate, click the place holder for the `Specimen RID`; this will pop-up a window displaying a list of existing specimens. Select from an existing specimen or create a new one to capture the bio-sample used in the experiment. Note that the plus sign at the upper right corner of the `Specimen` pop-up window allows you to create a new specimen. 
+  * After a specimen is created, make sure that `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. 
 * For single cell RNASeq data, create Single Cell Metrics. On the detail page of the experiment, click `Add` on top of the `Single Cell Metrics` table to add new entry.
+  * While creating a new replicate, click the place holder for the `Specimen RID`; this will pop-up a window displaying a list of existing specimens. Select from an existing specimen or create a new one to capture the bio-sample used in the experiment. Note that the plus sign at the upper right corner of the `Specimen` pop-up window allows you to create a new specimen. 
+  * After a specimen is created, make sure that `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. 
+
 * Notes:
     * Please make sure that all the relevant records are properly created. `Record Status` associated with your record will inform you whether all mandatory records are "Complete".
-    * By default, the curation status associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
+    * By default, the `Curation Status` associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
 
-## 4. Uploading sequencing and analysis files
+### 4. Uploading sequencing and analysis files
 
 According to the consortium, the fastq files and bam files are mandatory. However, data submitters are encouraged to upload corresponding analysis files if they are available.   
 
@@ -27,28 +45,28 @@ There are 2 different ways to upload files to our data repository:
 1. Through the browser GUI. On the `Replicate` (or `Single Cell Metrics`) detail page, there will be a link on top of the `File` (or `scRNA_File`) table. Click `Add` to upload files. 
 2. Through Deriva client tools. This approach is recommended in the case that there are many very large files (e.g. bigger than 5 GB) to upload. You will need to install the client tool on your system and prepare your directory structure.   
 
-### 4.1. Supported file extensions
+#### 4.1. Supported file extensions
 
 Please follow the following file extension convention below: 
 
 | Extension | File Type | Description (will appear in file caption) | mandatory |
 |---|---|---|---|
 | R1.fastq.gz | FastQ | F reads | mandatory |
-| R2.fastq.gz | FastQ | R reads | mandatory |
+| R2.fastq.gz | FastQ | R reads | mandatory for pair-end |
 | bam | bam | alignment | mandatory |
 | bed | bed | positive regions | optional |
 | bw | bigWig | visualization track | optional |
 | rpkm.txt | txt | expression value | optional |
 | tpm.txt | txt | expression value | optional |
 
-### 4.2. Preparing your files on disk
+#### 4.2. Preparing your files on disk
 
 The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data records to attach them to. We support the following conventions:  
 * 4.2.1. [Mass sequencing (e.g. mRNA-Seq, ATAC-Seq, CHIP-Seq)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#431-preparing-mass-sequencing-eg-non-single-cell-files)
 * 4.2.2. [Single-cell RNA](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-Sequencing-Data-Files/#432-preparing-single-cell-rnaseq-files)
 * 4.2.3. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#433-preparing-study-level-analysis-files)
 
-#### 4.2.1. Preparing mass sequencing (e.g. non single-cell) files
+##### 4.2.1. Preparing mass sequencing (e.g. non single-cell) files
 
 The layout of folders for mass sequencing files is:
 ```
@@ -106,7 +124,7 @@ $userid
           \- ...
 ```
 
-#### 4.2.2. Preparing single-cell RNASeq files
+##### 4.2.2. Preparing single-cell RNASeq files
 
 The layout of folders for mass sequencing files is:
 ```
@@ -163,7 +181,7 @@ $userid
           \- ...
 ```
 
-#### 4.2.3. Preparing study-level analysis files
+##### 4.2.3. Preparing study-level analysis files
 
 If there are analysis files that are results of combining data from different experiments together, those files can be added to the `Study Analsysis File` table. Follow the following directory layout to upload those files through the Deriva client tools.  
 
@@ -208,7 +226,26 @@ $userid
 
 Follow the directions for [Uploading files via Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools). The tools expect the file and directory naming conventions described above.  
 
-## 5. Data Submission Dashboard
+## Data Submission Dashboard
 The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
 
 ![Monthly Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/Dashboard.png)
+
+## Frequently Asked Questions
+**Question**: 10X generates fastq files in the form of `*.R1_001.fastq.gz` (e.g. my_single_cell.R1_001.fastq.gz). How do I rename filenames in bulk to `*.R1.fastq.gz`?
+
+_Answer_**: You can run the following command on the shell prompt to rename files in bulk. 
+```
+# to change *.R1_001.fastq.gz to *.R1.fastq.gz
+> for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1_001.fastq.gz$/.R1.fastq.gz/'); done
+``` 
+
+
+
+**Question**: CellRange software expects the sequencing files to be in the `*.R1_001.fastq.gz`. How do I change the name of the files from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
+
+_Answer_: You can run the following command on the shell prompt to rename files in bulk. 
+```
+# to change *.R1.fastq.gz to *.R1_001.fastq.gz
+> for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1.fastq.gz/.R1_001.fastq.gz/'); done
+``` 
