@@ -4,6 +4,7 @@
 
 # Using GUDMAP/RBK
 * [Using the GUDMAP/RBK Data Browser](Using-the-GUDMAP-RBK-Data-Browser)
+* [Uploading Files using Deriva Client Tools](Uploading-files-via-Deriva-client-tools)
 * [Batch Query](Batch-Query)
 
 # Submitting Data
