@@ -1,11 +1,11 @@
 Table of content:
-* [Submitting sequencing data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
-  1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#1-join-the-kidney-writers-group)
-  2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#2-sequencing-data-model)
-  3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#3-create-metadata-associated-with-sequencing-assays-using-data-explorer)
-  4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#4-uploading-sequencing-and-analysis-files)
-* [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#data-submission-dashboard)
-* [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#frequently-asked-questions)
+* [Submitting sequencing data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
+  1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
+  2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#2-sequencing-data-model)
+  3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#3-create-metadata-associated-with-sequencing-assays-using-data-explorer)
+  4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#4-uploading-sequencing-and-analysis-files)
+* [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#data-submission-dashboard)
+* [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
 
 Related Material:
 * [Tutorial Slides containing screenshots](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432)
@@ -74,20 +74,21 @@ The layout of folders for mass sequencing files is:
 $userid
   \- deriva
     \- Seq
-      \- <Experiment Internal ID> 
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
-          or 
-        \- <Replicate RID>_<Custom Text>.R1.fastq.gz
-        \- <Replicate RID>_<Custom Text>.R2.fastq.gz
-        \- <Replicate RID>_<Custom Text>.bam
-        \- <Replicate_RID>_<Custom Text>.bed
-        \- <Replicate_RID>_<Custom Text>.bw
-        \- <Replicate RID>_<Custom Text>.txt
+      \- <Study Internal ID>     
+        \- <Experiment Internal ID> 
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+            or 
+          \- <Replicate RID>_<Custom Text>.R1.fastq.gz
+          \- <Replicate RID>_<Custom Text>.R2.fastq.gz
+          \- <Replicate RID>_<Custom Text>.bam
+          \- <Replicate_RID>_<Custom Text>.bed
+          \- <Replicate_RID>_<Custom Text>.bw
+          \- <Replicate RID>_<Custom Text>.txt
 ```
 where
   - `deriva` is the name of our software 
@@ -132,20 +133,21 @@ The layout of folders for mass sequencing files is:
 $userid
   \- deriva
     \- scRNASeq
-      \- <Experiment Internal ID> 
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
-        \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
-          or 
-        \- <Single Cell Metrics RID>_<Custom Text>.R1.fastq.gz
-        \- <Single Cell Metrics RID>_<Custom Text>.R2.fastq.gz
-        \- <Single Cell Metrics RID>_<Custom Text>.bam
-        \- <Single Cell Metrics RID>_<Custom Text>.bed
-        \- <Single Cell Metrics RID>_<Custom Text>.bw
-        \- <Single Cell Metrics RID>_<Custom Text>.txt
+      \- <Study Internal ID>
+        \- <Experiment Internal ID> 
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
+          \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
+            or 
+          \- <Single Cell Metrics RID>_<Custom Text>.R1.fastq.gz
+          \- <Single Cell Metrics RID>_<Custom Text>.R2.fastq.gz
+          \- <Single Cell Metrics RID>_<Custom Text>.bam
+          \- <Single Cell Metrics RID>_<Custom Text>.bed
+          \- <Single Cell Metrics RID>_<Custom Text>.bw
+          \- <Single Cell Metrics RID>_<Custom Text>.txt
 ```
 where
   - `deriva` is the name of our software 
