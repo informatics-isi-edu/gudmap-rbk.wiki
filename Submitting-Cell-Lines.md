@@ -22,3 +22,5 @@ Adding Cell Lines involves the following steps:
 * Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
 * Create the base Collection record.
 * For each type of data you would like to include, scroll down to the appropriate section and link the data records.
+
+More details coming soon.

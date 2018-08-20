@@ -1,9 +1,9 @@
-<!-- uncomment when generating PDF in Atom 
+<!-- uncomment when generating PDF in Atom -->
 # Submitting Protocols
--->
-<!-- comment out when generating PDF in Atom -->
-**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols.pdf)**
 
+<!-- comment out when generating PDF in Atom 
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols.pdf)**
+-->
 This page provides instructions for adding protocols to the GUDMAP/RBK Data Explorer, based on the _Nature Protocols_ format.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
@@ -22,18 +22,20 @@ We also have the following training materials available:
 
 <div class="page-break"></div>
 
+
 <a name="overview"/>
 
 ## Overview
 
 Adding protocols involves the following steps:
 
-* Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
-* Create a base Protocol record (required).
-* Add at least one Subject Term (Required)
-* Add at least one Keyword (Required)
-* Add at least one contact Protocol Authors (Required)
-* Add Figures, Videos (optional)
+1. Make sure you are in the correct Globus authentication group, [kidney-writers](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Protocols#1-join-the-kidney-writers-group), and that you are logged in.
+2. Create a base Protocol record (Required).
+3. Add at least one Subject Term (Required)
+4. Add at least one Keyword (Required)
+5. Add at least one contact Protocol Authors (Required)
+6. Add Figures, Videos (Optional)
+7. If a protocol needs updating, create a new one and update the _Version_ field
 
 
 <a name="globus"/>
@@ -267,11 +269,26 @@ You can also click the Images icon in the formatting toolbar and paste the URL i
 
 * When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
 
+
 <div class="page-break"></div>
+
+<a name="versioning"/>
+
+## 8. Versions of Protocols
+
+Sometimes a protocol needs to be updated due to things like cheaper reagents or better processes.
+
+Protocols include a _Version_ field to help distinguish between these. Here are some guidelines for using this field.
+
+If the investigator feels their protocol is a significant difference from the original, AND data on the GUDMAP or RBK website that links to the protocol cannot be replicated with the old version, create a brand new protocol and update the _Version_ field by one "whole" number (ie, from "1" to "2").
+
+If you only need to add a clarification or a note, or if a reagent source is substituted that does not change the outcome of the protocol (but saves money, for example), then edit the existing protocol and update the _Version_ field by a "point" number, (ie, from "1" to "1.1").
+
+Investigators are responsible for determining title changes when a protocol changes. If you are moving a whole number (the first case above), we recommend updating the title to better reflect the change.
 
 <a name="deleting"/>
 
-## 8. Deleting Protocols
+## 9. Deleting Protocols
 
 Before you can delete a protocol, you must first unlink (delete) any records associated with it. This means 'un-linking' the keywords, subject terms and authors.
 

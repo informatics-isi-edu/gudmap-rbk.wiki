@@ -1,3 +1,24 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+	- [Prerequisites](#prerequisites)
+	- [Creating database records (or gathering data from existing ones)](#creating-database-records-or-gathering-data-from-existing-ones)
+	- [Preparing your files on disk](#preparing-your-files-on-disk)
+		- [Preparing non-single-cell sequencing files](#preparing-non-single-cell-sequencing-files)
+		- [Preparing single-cell RNASeq files](#preparing-single-cell-rnaseq-files)
+		- [Supported file extensions](#supported-file-extensions)
+	- [Downloading and running the client tool](#downloading-and-running-the-client-tool)
+		- [From a desktop system](#from-a-desktop-system)
+			- [Initial setup](#initial-setup)
+			- [Uploading files](#uploading-files)
+			- [Logging out](#logging-out)
+		- [From a remote server](#from-a-remote-server)
+			- [Initial setup](#initial-setup)
+			- [Getting an authentication token](#getting-an-authentication-token)
+			- [Uploading files](#uploading-files)
+			- [Logging out](#logging-out)
+
+<!-- /TOC -->
+
 ## Prerequisites
 Before uploading a sequencing data file:
 1. You'll need to download the appropriate client tool (more detail on that later on this page).

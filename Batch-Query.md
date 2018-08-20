@@ -1,3 +1,10 @@
+<!-- uncomment when generating PDF in Atom 
+# Submitting Collections
+-->
+<!-- comment out when generating PDF in Atom 
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Batch-Query.pdf)**
+-->
+
 ### Multiple string search 
 Our search feature supports pattern matching based on PostgresQL regular expression syntax. When you want to search for a disjunction of symbols such as gene names (e.g. `ATP6` or `COX1`), you can use the character `|` to separate between different symbols e.g. `APT6|COX1`. For example, specifying 
 ```
