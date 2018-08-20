@@ -4,24 +4,35 @@
 
 # Using GUDMAP/RBK
 * [Using the GUDMAP/RBK Data Browser](Using-the-GUDMAP-RBK-Data-Browser)
+* [Uploading Files using Deriva Client Tools](Uploading-files-via-Deriva-client-tools)
 * [Batch Query](Batch-Query)
 
 # Submitting Data
-* [Submitting Sequencing Data](Submitting-Sequencing-Data)
-* [Submitting Protocols](Submitting-Protocols)
-* [Submitting Antibodies](Submitting-Antibodies)
-* [Submitting Histology Data](Submitting-Histology-Data)
-* [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
-* [Submitting Data Collections](Submitting-Data-Collections)
-* Submitting Cell Lines (Coming soon)
-* Submitting Specimen Data (Coming in April)
+* [Antibodies](Submitting-Antibodies)
+* Cell Lines (Coming soon)
+* [Data Collections](Submitting-Data-Collections)
+* [Histology Data](Submitting-Histology-Data)
+* [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
+* [Protocols](Submitting-Protocols)
+* [Sequencing Data](Submitting-Sequencing-Data)
+* Specimens (Coming soon)
 
-# Video Players
-* [Available Platforms](Video-Players)
+# Data Submission Process
+* [Curation Workflow](Curation-Workflow)
+* [Reviewing Data for Release](Reviewing-Data)
+
+# Images and Videos
+* [Thumbnail creation guideline](Thumbnail-creation-guideline)
+* [Available Video Platforms](Video-Players)
 
 # Access
-* [Access our servers](Access-our-server)
 * [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources)
+* [Uploading files via Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools)
+
+# Data Publication and Citation
+* [How to create a collection and citation for publications](Data-publication-and-citation)
+
+
 
 # Data Model
 * [Data submission curation state diagram](Data-submission---curation-state-diagram)

@@ -13,16 +13,19 @@ For members of GUDMAP and RBK to submit data, use our self-curation tools to add
 
 To use our self-curation tools to add or edit data, see:
 
-- [Submitting Protocols](Submitting-Protocols)
-- [Submitting Antibody Data](Submitting-Antibodies)
-- [Submitting Histology Data](Submitting-Histology-Data)
-- [Submitting Immunofluorescence Images](Submitting-Immunofluorescence-Images)
-- [Submitting Data Collections](Submitting-Data-Collections)
-- Submitting Cell Lines (Coming soon)
-- Submitting Sequencing Data (Coming Soon)
-- Submitting Specimen (Coming Soon)
+- [Antibodies](Submitting-Antibodies)
+- Cell Lines (Coming soon)
+- [Data Collections (esp for publications!)](Submitting-Data-Collections)
+- [Histology Data](Submitting-Histology-Data)
+- [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
+- [Protocols](Submitting-Protocols)
+- [Sequencing Data](Submitting-Sequencing-Data)
+- Specimens (Coming Soon)
 
-Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.
+For uploading your data files:
+- [Uploading Files via the DERIVA Client Tools](Uploading-files-via-Deriva-client-tools)
+
+**Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.**
 
 ## Images and Videos
 - [Thumbnail creation gudeline](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
