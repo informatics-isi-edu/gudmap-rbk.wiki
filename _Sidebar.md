@@ -9,7 +9,7 @@
 
 # Submitting Data
 * [Antibodies](Submitting-Antibodies)
-* Cell Lines (Coming soon)
+* [Cell Lines](Submitting-Cell-Lines)
 * [Data Collections](Submitting-Data-Collections)
 * [Histology Data](Submitting-Histology-Data)
 * [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
