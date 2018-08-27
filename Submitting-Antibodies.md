@@ -11,7 +11,6 @@ If you have any questions or feedback, please send them to your consortium's hel
 We also have the following training materials available:
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-12112017-data_submission_workshop-antibodies.pptx?raw=true)
 * [Webinar Replay 12/11/2017 (37:08)](https://youtu.be/3bQMSogtVY4)
-* Tutorial Videos (Coming Soon)
 
 <a name="overview"/>
 
@@ -95,6 +94,10 @@ If you did find the antibody, move on to the next step.
   * _Consortium_: Make sure you indicate whether this is from the RBK or GUDMAP Consortium.
   
 * When finished, click `Submit Data` to save your new antibody record. You can now close this tab.
+
+### What if my antibody is not from a vendor?
+
+If your antibody is not from a vendor (ie, it's a donated reagent), then you may choose a name for the _Company ID_ ("Donated reagent from X Lab") and use the RRID for the _Catalog Number_ or some other unique identifier.
 
 <div class="page-break"></div>
 
