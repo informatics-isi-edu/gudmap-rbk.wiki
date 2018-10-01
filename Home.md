@@ -14,7 +14,7 @@ For members of GUDMAP and RBK to submit data, use our self-curation tools to add
 To use our self-curation tools to add or edit data, see:
 
 - [Antibodies](Submitting-Antibodies)
-- Cell Lines (Coming soon)
+- [Cell Lines](Submitting-Cell-Lines)
 - [Data Collections (esp for publications!)](Submitting-Data-Collections)
 - [Histology Data](Submitting-Histology-Data)
 - [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
