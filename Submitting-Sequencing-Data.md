@@ -1,3 +1,10 @@
+<!-- uncomment when generating PDF in Atom 
+# Submitting Sequencing Data
+-->
+<!-- comment out when generating PDF in Atom -->
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data.pdf)**
+
+
 Table of content:
 * [Submitting sequencing data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
   1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
@@ -19,7 +26,8 @@ Related Material:
 * For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
 
 ### 2. Sequencing data model 
-![sequencing data model](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing-data-model.png)
+
+![sequencing data model](wiki_images/submitting-data/sequencing-data-model.png)
 
 ### 3. Create metadata associated with sequencing assays using data explorer
 
@@ -44,7 +52,7 @@ According to the consortium, the fastq files and bam files are mandatory. Howeve
 
 There are 2 different ways to upload files to our data repository: 
 1. Through the browser GUI. On the `Replicate` (or `Single Cell Metrics`) detail page, there will be a link on top of the `File` (or `scRNA_File`) table. Click `Add` to upload files. 
-2. Through Deriva client tools. This approach is recommended in the case that there are many very large files (e.g. bigger than 5 GB) to upload. You will need to install the client tool on your system and prepare your directory structure.   
+2. Through DERIVA client tools. This approach is recommended in the case that there are many very large files (e.g. bigger than 5 GB) to upload. You will need to install the client tool on your system and prepare your directory structure.   
 
 #### 4.1. Supported file extensions
 
@@ -232,7 +240,7 @@ Follow the directions for [Uploading files via Deriva client tools](https://gith
 ## Data Submission Dashboard
 The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
 
-![Monthly Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/Dashboard.png)
+![Monthly Submission Dashboard](wiki_images/Dashboard.png)
 
 ## Frequently Asked Questions
 **Question**: 10X generates fastq files in the form of `*.R1_001.fastq.gz` (e.g. my_single_cell.R1_001.fastq.gz). How do I rename file names in bulk from `*.R1_001.fastq.gz` to `*.R1.fastq.gz`?
