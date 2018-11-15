@@ -9,13 +9,15 @@ Create citable datasets or data collections promotes **FAIR**ness (i.e. **F**ina
 ### 2. Create a citation for your collection 
 Follow the [dataset citation convention](https://gudmap.org/about/usage.html) described here. In most cases, it should look like the following:
 
-```
-[1] Andrew M. The GUDMAP Consortium. https://doi.org/... (2017)
-```
-
+>[1] Andrew M. The GUDMAP Consortium. https://doi.org/... (2017)
 
 ### 3. Reference your data collection in your publication 
 The dataset citations can be referenced the same was as any other journals or publications in your papers. For example:
-```
-Our dataset [1] shows that ...  
-```
+
+>Our dataset [1] shows that ...  
+
+
+In the methods section, add text that looks something like this:
+ 
+>**Data Dissemination.**
+>To increase rigor, reproducibility, and transparency, raw image files and other data generated as part of this study were deposited into the GUDMAP consortium database and are fully accessible at: https://doi.org/10.25548/W-QXXC (25).
