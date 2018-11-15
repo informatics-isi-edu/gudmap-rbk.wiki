@@ -1,4 +1,4 @@
-Create citable datasets or data collections promotes **FAIR**ness (i.e. **F**inable, **A**ccessible, **I**nteroperable, and **R**eusable), which is one of the overarching goals of NIH. GUDMAP/RBK provides a mechanism to support citable data collection especially for your up-coming/recent publications. Here is the instruction. 
+Create citable datasets or data collections promotes **FAIR**ness (i.e. data that is **F**indable, **A**ccessible, **I**nteroperable, and **R**eusable), which is one of the overarching goals of NIH. GUDMAP/RBK provides a mechanism to support citable data collection especially for your up-coming/recent publications. Here is the instruction. 
 
 ### 1. Create a citable collection ###
 1. Create a collection by following the [submitting collection instruction](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Data-Collections). Please fill in as much information as you can as some of the attributes as used to issue a DOI ID. As part of the form, set "Required DOI?" to true.   
