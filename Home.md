@@ -28,11 +28,12 @@ For uploading your data files:
 **Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.**
 
 ## Images and Videos
-- [Thumbnail creation gudeline](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
+- [Thumbnail creation gudeline](Thumbnail-creation-guideline)
 - [Supported Video Platforms](Video-Players) 
 
 ## Data Publication and Citation 
-- [How to create a collection and citation for publications](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Data-publication-and-citation)
+- [How to create a collection and citation for publications](Data-publication-and-citation)
+- [Shortcut urls for citation](Shortcut-URLs-for-citation) - also good for sharing data pages
 
 ## Access to Internal Resources
 
