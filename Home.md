@@ -33,7 +33,7 @@ For uploading your data files:
 
 ## Data Publication and Citation 
 - [How to create a collection and citation for publications](Data-publication-and-citation)
-- [Shortcut urls for citation](Shortcut-URLs-for-citation) - also good for sharing data pages
+- [Shortcut urls for citation and sharing](Shortcut-URLs-for-citation-and-sharing) - good for sharing any data record.
 
 ## Access to Internal Resources
 
