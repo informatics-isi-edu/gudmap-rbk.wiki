@@ -31,8 +31,7 @@
 
 # Data Publication and Citation
 * [How to create a collection and citation for publications](Data-publication-and-citation)
-
-
+* [Shortcut URLs for citation and sharing](Shortcut-URLs-for-citation-and-sharing)
 
 # Data Model
 * [Data submission curation state diagram](Data-submission---curation-state-diagram)
