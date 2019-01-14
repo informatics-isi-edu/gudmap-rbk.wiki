@@ -56,7 +56,7 @@ There are 2 different ways to upload files to our data repository:
 
 #### 4.1. Supported file extensions
 
-Please follow the following file extension convention below: 
+Please follow the following file extension convention below. Remember the fastq and bam files are mandatory: 
 
 | Extension | File Type | Description (will appear in file caption) | mandatory |
 |---|---|---|---|
