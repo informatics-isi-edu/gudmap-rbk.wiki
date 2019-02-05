@@ -18,6 +18,10 @@ Related Material:
 * [Tutorial Slides containing screenshots](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432)
 * [Video of Webinar from 7/11/2018 (1 hour, 5 min)](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be)
 
+## Updates
+
+The data model has been updated on 02/01/2019 to unify the replicate and bio-sample metadata among the bulk and single cell RNASeq data. Users can use the same process to submit all sequencing type. The main difference is that single cell data will have "Single Cell Metrics" associated with a replicate. This is not the case for bulk RNASeq data. 
+
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
 ### 1. Join the `kidney-writers` group. 
