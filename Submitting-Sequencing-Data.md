@@ -29,8 +29,8 @@ Related Material:
 
 ![Sequencing Data Model V3](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V3.png)
 
-Deprecated data models can be found here:
-- [Sequencing Data Model V3](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
+The sequencing data model was updated to V3 on 02/01/19. Deprecated data models can be found here:
+- [Sequencing Data Model V2](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
 
 ### 3. Create metadata associated with sequencing assays using data explorer
 
