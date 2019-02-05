@@ -114,7 +114,7 @@ where
   - `<Custom Text>` is other metadata associated with the file e.g. `sorted`
   - `<File Extension>` is one of the file extensions that we current supported. _File Extension_ tells the system what type of file is being uploaded.
 
-**Examples:**
+**Example 1:**
 
 If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW). 
 
@@ -139,7 +139,7 @@ $userid
           \- ...
 ```
 
-**Examples:**
+**Example 2:**
 If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT). 
 
 ```
