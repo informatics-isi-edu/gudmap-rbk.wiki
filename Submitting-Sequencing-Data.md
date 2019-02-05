@@ -77,8 +77,8 @@ Please follow the following file extension convention below. Remember the fastq 
 #### 4.2. Preparing your files on disk
 
 The upload tools will use the names of files and directories (folders) to determine what kind of files you're uploading and which data records to attach them to. We support the following conventions:  
-* 4.2.1. [Sequencing or analysis files associated with a replicate](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#421-preparing-replicate-level-sequencing-files)
-* 4.2.2. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#433-preparing-study-level-analysis-files)
+* 4.2.1. [Sequencing or analysis files associated with a replicate](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#421-preparing-replicate-level-sequencing-files)
+* 4.2.2. [Study analysis files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#422-preparing-study-level-analysis-files)
 
 ##### 4.2.1. Preparing replicate-level sequencing files
 
