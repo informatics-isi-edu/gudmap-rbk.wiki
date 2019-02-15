@@ -31,7 +31,7 @@ The data model has been updated on 02/01/2019 to unify the replicate and bio-sam
 
 ### 2. Sequencing data model 
 
-![Sequencing Data Model V3](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V3.png)
+![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
 
 The sequencing data model was updated to V3 on 02/01/19. Deprecated data models can be found here:
 - [Sequencing Data Model V2](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
