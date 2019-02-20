@@ -24,12 +24,12 @@ Some examples:
                   - my-whole-study-t-sne-plot.png  - _this file can have any name, but should end with a suffix that indicates what type it is_
                - Violin -   _another application file tag registered in our system_
                    - `genes` -  _this indicates that the files in this subdirectory are gene-specific_
-                       - 12345.png -  _this is a Violin plot associated with the gene with NCBI ID 12345
+                       - 12345.png -  _this is a Violin plot associated with the gene with NCBI ID 12345_
                        - 23456_1.png -  _this is a Violin plot associated with the gene with NCBI ID 23456, and if there are multiple files associated with that gene, this one should be displayed first_
             - `Strand_Viz_App` -  _the name of a visualization application registered to our service_
                - T-SNE  -  _an application file tag registered in our system_
                    - Cluster_1 - _the name of a cluster associated with the study, for cluster-specific files_
                       - `genes` -  _this indicates that the files in this subdirectory are gene-specific_
-                         - 12345.png -  _this is a T-SNE plot associated with the gene with NCBI ID 12345 and cluster Cluster_1
+                         - 12345.png -  _this is a T-SNE plot associated with the gene with NCBI ID 12345 and cluster Cluster_1_
                          - 23456_1.png -  _this is a T-SNE plot associated with the gene with NCBI ID 23456 and cluster Cluster_1, and if there are multiple files associated with that gene/cluster, this one should be displayed first_
 
