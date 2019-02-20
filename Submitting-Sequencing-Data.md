@@ -109,7 +109,7 @@ $userid
 ```
 where
   - `deriva` is the name of our software 
-  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the mass sequencing data (e.g. non single-cell)
+  - `Seq` is a subfolder of `deriva`. This indicates that everything within is the sequencing data (e.g. non single-cell and single cell)
   - `<Study Internal ID>` is what is specified in the study metadata e.g. `NPC_stability`
   - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `mNPC_RNA`
   - `<Biological Replicate Number>` is the biological replicate number associated with the replicate e.g. `1`
