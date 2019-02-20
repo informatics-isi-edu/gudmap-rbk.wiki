@@ -1,7 +1,7 @@
 **DRAFT**
 
 ## Gene Naming Convention 
-Please use NCBI Gene Symbol in naming your files and metadata
+Please use NCBI Gene Symbol when naming your files and metadata. The [Gene Page](https://www.gudmap.org/chaise/recordset/#2/Common:Gene) lists the genes records existing in the Consortium repository.
 
 ## Directory Structure
 The directory structure to organize the data
