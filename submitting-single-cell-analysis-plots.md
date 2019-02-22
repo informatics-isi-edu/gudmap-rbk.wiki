@@ -68,17 +68,19 @@ $userid
           \- K.I.T.        # directory structure from KIT
             \- T-SNE
               \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- 59_1.png       # gene ACTA2, displayed with rank 1
+                \- 800_1.png      # gene CALD1, displayed with rank 1
                 \- ...
             \- Violin
               \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- 59_2.png       # gene ACTA2, displayed with rank 2
+                \- 800_2.png      # gene CALD1, displayed with rank 2
                 \- ...
             \- Dotplot
               \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- 59_3.png       # gene ACTA2, displayed with rank 3
+                \- 800_3.png      # gene CALD1, displayed with rank 3
                 \- ...
-
           \- Strand_Viz            # directory structure from Strand Viz
             \- T-SNE
               \- All
