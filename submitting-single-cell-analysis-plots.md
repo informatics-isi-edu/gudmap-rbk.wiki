@@ -36,7 +36,7 @@ $userid
               \- genes                             # Gene-specific files
                 \- <NCBI Gene ID>_<Display Rank>.<suffix>  # e.g. 10736_1.png  
                 \- ...
-              \- Cluster_<Cluster Number>           # Cluster-specific folders
+              \- <Cluster Number>                   # Cluster-specific folders
                 \- genes                            # Gene-specific files
                   \- <NCBI Gene ID>_<Display Rank>.<suffix>
                   \- ...
@@ -49,7 +49,7 @@ where
 * `<Application File Tag>` is the name of a tag (e.g. T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
 * `<Cluster/Gene Agnostic File>.png` corresponds to image files that are not specific to clusters or genes. 
 * `genes` indicates that the folder contains gene-specific files
-* `Cluster_<Cluster Number>` (e.g. Cluster_1) indicates the cluster number. All the folders/files under this cluster folder are specific to this cluster
+* `<Cluster Name>` (e.g. Stroma) indicates the name of a cluster. All the folders/files under this cluster folder are specific to this cluster
 * `<NCBI Gene ID>_<Display Rank>.<Suffix>` (e.g. 10736_1.png) represents gene-specific files. 
   * `<NCBI Gene ID>` is the NCBI Gene ID. This ID uniquely identifies the specific gene in the repository.
   * `<Display Order>` if exists represents the preferred display order of files associated with the gene. For example, if T-SNE should be displayed before Violin, then all the files under T-SNE folder should have `<Display Order>` of 1 and all the files under Violin should have `<Display Order>` of 2. This display order can be queried by applications and will be used by our software to determine the order in which the files are displayed.
@@ -63,38 +63,45 @@ $userid
     \- Seq
       \- my_study_1
         \- application_files      
-          \- Humphrey_KIT        # directory structure from KIT
+          \- Humphrey_KIT           # directory structure from KIT
             \- T-SNE
-              \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+              \- genes              # contains per gene images
+                \- 59_1.png         # ACTA2
+                \- 800_1.png        # CALD1
                 \- ...
             \- Violin
-              \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+              \- genes              # contains per gene images
+                \- 59_2.png 
+                \- 800_2.png 
                 \- ...
             \- BarPlot
-              \- genes            # contains per gene images
-                \- <Gene NCBI ID>_<Display Rank>.png 
+              \- genes              # contains per gene images
+                \- 59_3.png 
+                \- 800_3.png 
                 \- ...
 
-          \- Strand_Viz            # directory structure from Strand Viz
-            \- T-SNE
-              \- Cluster_1
+          \- Strand_Viz             # directory structure from Strand Viz
+            \- UMAP
+              \- Stroma
                 \- genes            # contains per gene images
-                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- 59_1.png       # ACTA2
+                  \- 800_1.png      # CALD1
                   \- ...
-              \- Cluster_2
+              \- Pedocyte
                 \- genes            # contains per gene images
-                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- 301_1.png      # ANXA1
+                  \- 4059_1.png     # BCAM
                   \- ...
             \- Violin
-              \- Cluster_1
+              \- Stroma             # cluster named Stroma
                 \- genes            # contains per gene images
-                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- 59_2.png 
+                  \- 800_2.png 
                   \- ...
-              \- Cluster_2
+              \- Pedocyte           # cluster named Pedocyte
                 \- genes            # contains per gene images
-                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- 301_2.png 
+                  \- 4059_2.png 
                   \- ...
  
 ```
