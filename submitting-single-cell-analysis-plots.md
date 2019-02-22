@@ -4,32 +4,78 @@
 Please use numeric NCBI Gene ID when naming your files and metadata. The [Gene Page](https://www.gudmap.org/chaise/recordset/#2/Common:Gene) lists the genes records existing in the Consortium repository.
 
 ## Directory Structure
-* The top-level directory should be named `deriva` (this is the name of our software)
-* The next level should be named `Seq` (to indicate RNA sequencing data)
-* The next should have a name of the form <Study_Internal_ID>, corresponding to the `Internal_ID` field of an existing `Study` record.
-* The next should be the name of a visualization application registered in our server.
-* Files that aren't specific to any cluster or gene (e.g., T-SNE or UMAP plots of athe entire studdy) can appear in this directory.
-* If the files are specific to individual clusters, the next level should be the name of a cluster associated with the study. This level can be skipped for non-cluster-specific files.
-* The next level should be called `genes`, indicating that all files in that subdirectory are gene-specific.
-* Finally, each gene-specific file should be named <gene_id>.suffix (e.g., "12345.png"), to specify that the file is associated with the gene with that NCBI id. If there are multiple files associated with a gene, you can add an ordinal number (e.g., "12345_1.png", "12345_2.png"); this ordinal number can be queried by applications and will be used by our software to determine the order in which the files are displayed.
+```
+$userid
+  \- deriva
+    \- Seq
+      \- <Study Internal ID>                       # e.g. my_study_1
+        \- application_files      
+          \- <Application Name>                    # e.g. Humphrey's KIT, Strand_Viz
+            \- <Application File Tag>              # e.g. T-SNE, Violin
+              \- <Cluster/Gene Agnostic File>.png  # Files that are not specific to cluster/gene
+              \- genes                             # Gene-specific files
+                \- <NCBI Gene ID>_<Display Rank>.<suffix>  # e.g. 10736_1.png  
+                \- ...
+              \- Cluster_<Cluster Number>           # Cluster-specific folders
+                \- genes                            # Gene-specific files
+                  \- <NCBI Gene ID>_<Display Rank>.<suffix>
+                  \- ...
+```                 
+where
+* `deriva` is the top-level directory. Deriva is the name of our software.
+* `Seq` indicates that the folder contains sequencing data
+* `<Study Internal ID>` corresponding to the `Internal_ID` field of an existing `Study` record.
+* `<Application Name>` is the name of a visualization application (e.g. Humphrey's KIT) registered in our server. Click [Visualization Application](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Visualization_Application) to check for the existing applications. 
+* `<Application File Tag>` is the name of a tag (e.g. T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
+* `<Cluster/Gene Agnostic File>.png` corresponds to image files that are not specific to clusters or genes. 
+* `genes` indicates that the folder contains gene-specific files
+* `Cluster_<Cluster Number>` (e.g. Cluster_1) indicates the cluster number. All the folders/files under this cluster folder are specific to this cluster
+* `<NCBI Gene ID>_<Display Rank>.<Suffix>` (e.g. 10736_1.png) represents gene-specific files. 
+  * `<NCBI Gene ID>` is the NCBI Gene ID. This ID uniquely identifies the specific gene in the repository.
+  * `<Display Order>` if exists represents the preferred display order of files associated with the gene. For example, if T-SNE should be displayed before Violin, then all the files under T-SNE folder should have `<Display Order>` of 1 and all the files under Violin should have `<Display Order>` of 2. This display order can be queried by applications and will be used by our software to determine the order in which the files are displayed.
+  * `<Suffix>` (e.g. png, jpg, txt) is the file extension.  
 
-Some examples:
 
-- `deriva`
-  - `Seq`
-      - my_study_id -  _the `Internal_ID` field of your `Study` record_
-         - `application_files`
-            - K.I.T. -  _the name of a visualization application registered to our service_
-               - T-SNE  -  _an application file tag registered in our system_
-                  - my-whole-study-t-sne-plot.png  - _this file can have any name, but should end with a suffix that indicates what type it is_
-               - Violin -   _another application file tag registered in our system_
-                   - `genes` -  _this indicates that the files in this subdirectory are gene-specific_
-                       - 12345.png -  _this is a Violin plot associated with the gene with NCBI ID 12345_
-                       - 23456_1.png -  _this is a Violin plot associated with the gene with NCBI ID 23456, and if there are multiple files associated with that gene, this one should be displayed first_
-            - `Strand_Viz_App` -  _the name of a visualization application registered to our service_
-               - T-SNE  -  _an application file tag registered in our system_
-                   - Cluster_1 - _the name of a cluster associated with the study, for cluster-specific files_
-                      - `genes` -  _this indicates that the files in this subdirectory are gene-specific_
-                         - 12345.png -  _this is a T-SNE plot associated with the gene with NCBI ID 12345 and cluster Cluster_1_
-                         - 23456_1.png -  _this is a T-SNE plot associated with the gene with NCBI ID 23456 and cluster Cluster_1, and if there are multiple files associated with that gene/cluster, this one should be displayed first_
+**Examples:**
+```
+$userid
+  \- deriva
+    \- Seq
+      \- my_study_1
+        \- application_files      
+          \- Humphrey_KIT        # directory structure from KIT
+            \- T-SNE
+              \- genes            # contains per gene images
+                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- ...
+            \- Violin
+              \- genes            # contains per gene images
+                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- ...
+            \- BarPlot
+              \- genes            # contains per gene images
+                \- <Gene NCBI ID>_<Display Rank>.png 
+                \- ...
+
+          \- Strand_Viz            # directory structure from Strand Viz
+            \- T-SNE
+              \- Cluster_1
+                \- genes            # contains per gene images
+                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- ...
+              \- Cluster_2
+                \- genes            # contains per gene images
+                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- ...
+            \- Violin
+              \- Cluster_1
+                \- genes            # contains per gene images
+                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- ...
+              \- Cluster_2
+                \- genes            # contains per gene images
+                  \- <Gene NCBI ID>_<Display Rank>.png 
+                  \- ...
+ 
+```
 
