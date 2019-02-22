@@ -33,17 +33,19 @@ The data model has been updated on 02/01/2019 to unify the replicate and bio-sam
 
 ![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
 
+A **Study** describes high-level objectives and overall design of the involved experiments. An **Experiment** describes the protocols, procedures, and experiment settings done to a set of Replicates. A **Replicate** contains information about bio-samples as well as its biological and technical replicate numbers. For single cell RNA-Seq, a **Single Cell Metrics** summarizing the statistics of a replicate can be attached to a replicate. All the replicate experimental assays such as sequencing files, analysis files can be uploaded under **File** and attach to the proper replicate.  
+
 The sequencing data model was updated to V3 on 02/01/19. Deprecated data models can be found here:
 - [Sequencing Data Model V2](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
 
 ### 3. Create metadata associated with sequencing assays using data explorer
 
 * [Create **studies**](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the `Study` form. Please make sure to fill in all the mandatory fields including `Summary` and `Overall Design` of the study. Hover over the field names on that left that have dotted lines underneath for description of the fields. Once all the fields are filled in, click submit to create a study.  
-* Create experiments. On the detail page of the study, click `Add` on top of the `Experiment` table section to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page. Fill in the detail of your experiment, then click submit to create an experiment. Note that multiple experiments can be created simultaneously by clicking the plus button at the upper right corner. 
-* Create experiment settings. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table section to add the detail related to the data processing. 
-* Create Antibodies. On the detail page of the experiment, click `Add` on top of the `Antibody` table to add the detail related to the antibodies used for cell isolation in the experiment. 
-* Create replicates. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates.
-  * While creating a new replicate, click the place holder for the `Specimen RID`; this will pop-up a window displaying a list of existing specimens. Select from an existing specimen or create a new one to capture the bio-sample used in the experiment. Note that the plus sign at the upper right corner of the `Specimen` pop-up window allows you to create a new specimen. Be sure to provide as much information as you can related to your bio specimen.  
+* Create **experiments**. On the detail page of the study, click `Add` on top of the `Experiment` table section to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page. Fill in the detail of your experiment, then click submit to create an experiment. Note that multiple experiments can be created simultaneously by clicking the plus button at the upper right corner. 
+* Create **experiment settings**. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table section to add the detail related to the data processing. 
+* Create **Antibodies**. On the detail page of the experiment, click `Add` on top of the `Antibody` table to add the detail related to the antibodies used for cell isolation in the experiment. 
+* Create **replicates**. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates.
+  * Create **specimen**. While creating a new replicate, click the place holder for the `Specimen RID`; this will pop-up a window displaying a list of existing specimens. Select from an existing specimen or create a new one to capture the bio-sample used in the experiment. Note that the plus sign at the upper right corner of the `Specimen` pop-up window allows you to create a new specimen. Be sure to provide as much information as you can related to your bio specimen.  
   * After a specimen is created, make sure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. 
 * For single cell RNASeq data, create Single Cell Metrics. On the detail page of an single cell RNASeq replicate, click `Add` on top of the `Single Cell Metrics` table to add new entry.
 
