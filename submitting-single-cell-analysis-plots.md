@@ -26,18 +26,18 @@ $userid
     \- Seq
       \- <Study Internal ID>                       # E.g., my_study_1
         \- application_files      
-          \- <Application Name>                    # The name of your application corresponding to an entry  
-                                                   #   created in the Visualization_Application record
-            \- <Application File Tag>              # E.g., T-SNE, Violin. This should correspond to the name of a tag
-                                                   #   in an Application_File_Tag record
-              \- <filename>.<suffix>               # Files that are not specific to a cluster or gene (e.g. all_tsne.png)
+          \- <Application Name>                    # The application name corresponding to an   
+                                                   #   Visualization_Application record in the repository.
+            \- <Application File Tag>              # The application file tag (e.g., T-SNE, Violin) corresponding 
+                                                   #   to an Application_File_Tag record in the repository.
+              \- <Study-wide File>.<Suffix>        # Files that are not specific to a cluster or gene (e.g. all_tsne.png)
               \- ...
               \- genes                             # The word "genes", indicating that files  
                                                    #   in this directory are gene-specific
-                \- <NCBI Gene ID>_<Display Rank>.<suffix>  # e.g. 10736_1.png  
+                \- <NCBI Gene ID>_<Display Rank>.<Suffix>  # e.g. 10736_1.png  
                 \- ...
               \- <Cluster_Name>                    # Cluster-specific folder (e.g., "Epithelial Cells"). The folder name
-                                                   #   corresponds to a Cluster record
+                                                   #   corresponds to in the Study_Cluster record in the repository.
                 \- genes                           # The word "genes", indicating that the files in this directory
                                                    #    are gene-specific
                   \- <NCBI Gene ID>_<Display Rank>.<suffix>
@@ -49,7 +49,7 @@ where
 * `<Study Internal ID>` is the `Internal_ID` field of an existing `Study` record.
 * `<Application Name>` is the name of a visualization application (e.g. K.I.T.) registered in our server. Click [Visualization Application](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Visualization_Application) to check for the existing applications. 
 * `<Application File Tag>` is the name of a tag (e.g. T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
-* `<Cluster/Gene Agnostic File>.png` corresponds to image files that are not specific to clusters or genes. 
+* `<Study-wide File>.<Suffix>` corresponds to image or analysis files that are not specific to clusters or genes. `<Suffix>` is the file extensions such as .png, .jpg, .csv.
 * `genes` indicates that the folder contains gene-specific files
 * `Cluster Name` (e.g. Cluster_1) indicates the cluster number. All the folders/files under this cluster folder are specific to this cluster
 * `<NCBI Gene ID>_<Display Rank>.<Suffix>` (e.g. 10736_1.png) represents gene-specific files. 
