@@ -1,7 +1,27 @@
 **DRAFT**
 
+
 ## Gene Naming Convention 
 Please use numeric NCBI Gene ID when naming your files and metadata. The [Gene Page](https://www.gudmap.org/chaise/recordset/#2/Common:Gene) lists the genes records existing in the Consortium repository.
+
+## Process
+1. Create the Visualization Application records
+2. Prepare the following metadata files in the csv format. These files will be used to populate metadata entries associated with all the imaging files.  
+  2.1. Visualization metadata: containing  
+```
+Study_RID, Visualization_RID, NCBI_Gene_ID
+```
+  2.2. Cluster metadata: containing
+```
+Study_RID, Cluster_Number, Cluster_Name
+```
+  2.3. Cluster-Gene metadata: containing
+```
+Cluster_RID, Visualization_RID associated with the Gene in 2.1.
+```
+3. Arrange all the files following the instruction below.  
+
+ 
 
 ## Directory Structure
 ```
