@@ -33,9 +33,10 @@ The data model has been updated on 02/01/2019 to unify the replicate and bio-sam
 
 ![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
 
-A **Study** describes high-level objectives and overall design of the involved experiments. An **Experiment** describes the protocols, procedures, and experiment settings done to a set of Replicates. A **Replicate** contains information about bio-samples as well as its biological and technical replicate numbers. For single cell RNA-Seq, a **Single Cell Metrics** summarizing the statistics of a replicate can be attached to a replicate. All the replicate experimental assays such as sequencing files, analysis files can be uploaded under **File** and attach to the proper replicate.  
+A **Study** describes high-level objectives and overall design of the experiments. A study contains one or more experiments. An **Experiment** describes the protocols, procedures, and experiment settings done to a set of Replicates. A **Replicate** contains information about bio-samples as well as its biological and technical replicate numbers. For single cell RNA-Seq, a **Single Cell Metrics** summarizing the statistics of a replicate can be attached to a replicate. All the replicate-specific experimental assays such as sequencing files, analysis files can be uploaded under **File** and attach to the proper replicate. The study-level analysis files can be uploaded to **Study_File** associated with a study.    
 
-The sequencing data model was updated to V3 on 02/01/19. Deprecated data models can be found here:
+
+**Old Data Models**: The sequencing data model was updated to V3 on 02/01/19. Deprecated data models can be found here:
 - [Sequencing Data Model V2](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
 
 ### 3. Create metadata associated with sequencing assays using data explorer
