@@ -20,7 +20,7 @@ To use our self-curation tools to add or edit data, see:
 - [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 - [Protocols](Submitting-Protocols)
 - [Sequencing Data](Submitting-Sequencing-Data)
-- [Single Cell Visualization Files](submitting-single-cell-analysis-plots) (DRAFT)
+- [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files) (DRAFT)
 - Specimens (Coming Soon)
 
 For uploading your data files:
