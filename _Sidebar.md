@@ -15,6 +15,7 @@
 * [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
 * [Protocols](Submitting-Protocols)
 * [Sequencing Data](Submitting-Sequencing-Data)
+* [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files)
 * Specimens (Coming soon)
 
 # Data Submission Process
