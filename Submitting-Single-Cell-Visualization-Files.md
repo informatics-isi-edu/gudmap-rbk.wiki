@@ -30,7 +30,7 @@ $userid
                                                    #   Visualization_Application record in the repository.
             \- <Application File Tag>              # The application file tag (e.g., T-SNE, Violin) corresponding 
                                                    #   to an Application_File_Tag record in the repository.
-              \- <Study-wide File>.<Suffix>        # Files that are not specific to a cluster or gene (e.g. all_tsne.png)
+              \- <Study-wide File>                 # Files that are not specific to a cluster or gene (e.g. all_tsne.png)
               \- ...
               \- genes                             # The word "genes", indicating that files  
                                                    #   in this directory are gene-specific
@@ -47,9 +47,17 @@ where
 * `deriva` is the top-level directory. Deriva is the name of our software.
 * `Seq` indicates that the folder contains sequencing data
 * `<Study Internal ID>` is the `Internal_ID` field of an existing `Study` record.
-* `<Application Name>` is the name of a visualization application (e.g. K.I.T.) registered in our server. Click [Visualization Application](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Visualization_Application) to check for the existing applications. 
-* `<Application File Tag>` is the name of a tag (e.g. T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
-* `<Study-wide File>.<Suffix>` corresponds to image or analysis files that are not specific to clusters or genes. `<Suffix>` is the file extensions such as .png, .jpg, .csv.
+* `application_files` indicates that the folder contains application files
+* `<Application Name>` is the name of a visualization application (e.g. K.I.T.) registered in our server. Click [Visualization Application](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Visualization_Application) to check for the existing applications. There are 4 different types of files and sub-directory structure that go under this folder: 
+  1. Study-wide files: `<Application File Tag> / <file>`
+  2. Gene-specific files: `<Application File Tag> / genes / <NCBI_ID>_<rank>.png` where "gene" is the exact word.
+  3. Files that are specific to a cluster group but not a gene:
+`<Application File Tag> / <Cluster Group Name> / <file>.png`
+  4. Files that are specific to both a cluster group and a gene :
+`<Application Name> / <File Tag> / <Cluster Group> / genes / <NCBI_ID>_<rank>.png`  where "genes" is the exact word.  
+* `<Application File Tag>` is the name of a tag (e.g. Feature, T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
+There are 4 different types of files  and therefore different paths of directory structures that go under this folder:  
+* `<Study-wide File>` corresponds to image or analysis files that are not specific to clusters or genes. 
 * `genes` indicates that the folder contains gene-specific files
 * `Cluster Name` (e.g. Cluster_1) indicates the cluster number. All the folders/files under this cluster folder are specific to this cluster
 * `<NCBI Gene ID>_<Display Rank>.<Suffix>` (e.g. 10736_1.png) represents gene-specific files. 
