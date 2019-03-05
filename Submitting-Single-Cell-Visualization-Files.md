@@ -43,17 +43,41 @@ $userid
                   \- <NCBI Gene ID>_<Display Rank>.<suffix>
                   \- ...
 ```                 
+* deriva
+  * Seq
+    * `<Study Internal ID>`
+      * application_files
+        * `<Application Name>` 
+          * `<Application File Tag>`
+            * `<Study-wide File>`     **--_study-wide files_**
+            * ...
+            * `<Study-wide File>`
+            * genes   
+              * `<NCBI Gene ID>_<Display Rank>.<Suffix>`   **--_gene specific files_**
+              * ...
+              * `<NCBI Gene ID>_<Display Rank>.<Suffix>`
+            * `<Cluster Group Name>`
+              * `<Cluster Group Specific File>`   **--_cluster-group specific files_**
+              * ...
+              * `<Cluster Group Specific File>`
+              * genes 
+                * `<NCBI Gene ID>_<Display Rank>.<Suffix>`  **--_cluster-group and gene specific files_**
+                * ... 
+                * `<NCBI Gene ID>_<Display Rank>.<Suffix>`  
+
+
+
+
 where
 * `deriva` is the top-level directory. Deriva is the name of our software.
 * `Seq` indicates that the folder contains sequencing data
 * `<Study Internal ID>` is the `Internal_ID` field of an existing `Study` record.
 * `application_files` indicates that the folder contains application files
 * `<Application Name>` is the name of a visualization application (e.g. K.I.T.) registered in our server. Click [Visualization Application](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Visualization_Application) to check for the existing applications. There are 4 different types of files and sub-directory structure that go under this folder: 
-  1. Study-wide files: `<Application File Tag> / <file>`
-  2. Gene-specific files: `<Application File Tag> / genes / <NCBI_ID>_<rank>.png` where "gene" is the exact word.
-  3. Files that are specific to a cluster group but not a gene:
-`<Application File Tag> / <Cluster Group Name> / <file>.png`
-  4. Files that are specific to both a cluster group and a gene :
+  1. **study-wide files**: The file path is `<Application File Tag> / <file>`
+  2. **gene-specific files**: The file path is `<Application File Tag> / genes / <NCBI_ID>_<rank>.png` where "gene" is the exact word.
+  3. **cluster-group specific files**: include files that are specific to a cluster group but not a gene. The file path is `<Application File Tag> / <Cluster Group Name> / <file>.png`
+  4. **cluster-group and gene specific files**: includes files that are specific to both a cluster group and a gene. The path is 
 `<Application Name> / <File Tag> / <Cluster Group> / genes / <NCBI_ID>_<rank>.png`  where "genes" is the exact word.  
 * `<Application File Tag>` is the name of a tag (e.g. Feature, T-SNE, UMAP, Violin) associated with files produced by the above application. Click [Application File Tag](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Application_File_Tag) to check for the existing application file tags. 
 There are 4 different types of files  and therefore different paths of directory structures that go under this folder:  
