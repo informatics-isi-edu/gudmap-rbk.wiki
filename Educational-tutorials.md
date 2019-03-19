@@ -12,15 +12,10 @@ To see our current offerings, go to [https://www.gudmap.org/tutorials/](/tutoria
 
 Current tutorials include:
 
-    * [Urogenital Development (Mouse)](/tutorials/urogenital-dev/) - Overview of urogenital development
-
-        * [Development of the murine urinary system](/tutorials/urogenital-dev/devmus.html)
-
-        * [Development of the murine reproductive system](/tutorials/urogenital-dev/devmrs.html)
-
-    * [Kidney Development (Human and Mouse)](/tutorials/kidney-dev/index.html) - Overview of kidney development in mouse and human.
-
-    * [Prostate Development (Mouse)](/tutorials/prostate-dev/index.html) - Overview of prostate development
-
-    * [3D Penis Atlas (Mouse)](/tutorials/mri/) - Detailed MRI data of the adult mouse penis
+* [Urogenital Development (Mouse)](/tutorials/urogenital-dev/) - Overview of urogenital development
+    * [Development of the murine urinary system](/tutorials/urogenital-dev/devmus.html)
+    * [Development of the murine reproductive system](/tutorials/urogenital-dev/devmrs.html)
+* [Kidney Development (Human and Mouse)](/tutorials/kidney-dev/index.html) - Overview of kidney development in mouse and human.
+* [Prostate Development (Mouse)](/tutorials/prostate-dev/index.html) - Overview of prostate development
+* [3D Penis Atlas (Mouse)](/tutorials/mri/) - Detailed MRI data of the adult mouse penis
 
