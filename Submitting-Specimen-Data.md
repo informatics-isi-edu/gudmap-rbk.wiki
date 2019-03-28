@@ -68,7 +68,7 @@ The first thing you’ll do is create the base metadata record which describes t
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
-1. Go to a _Specimen_ data page and log in (this link will change): _Search > Imaging/Specimen Data > All Imaging/Specimen Data)_ or [click this link](https://www.gudmap.org/chaise/recordset/#2/Gene_Expression:Specimen/*::facets::N4IghgdgJiBcDaoDOB7ArgJwMYFM6JHQBcAjdafEAcRwhwH0BRADwAcMckkBLFCEADQgAyqxxZuAW1r0AglzABPegBVFY+gDMA1jkUgAugF8hAOTDTDQrAAsU3XEkoAJbkiIoANigDm+oQCSws6CIAHOAMKGRsZAA@sort(Stage_Ordinal,RID)).
+1. Go to a _Specimen_ data page and log in (this link will change): _Search > Gene Expression > Specimens_ or [click this link](https://www.gudmap.org/chaise/recordset/#2/Gene_Expression:Specimen/*::facets::N4IghgdgJiBcDaoDOB7ArgJwMYFM6JHQBcAjdafEAcRwhwH0BRADwAcMckkBLFCEADQgAyqxxZuAW1r0AglzABPegBVFY+gDMA1jkUgAugF8hAOTDTDQrAAsU3XEkoAJbkiIoANigDm+oQCSws6CIAHOAMKGRsZAA@sort(Stage_Ordinal,RID)).
 
 2. Log in and then click + **Create** in the header.
 
