@@ -158,18 +158,16 @@ The way you finish submitting this data depends upon the type of data you are su
   <tr>
     <td>Histological data</td>
     <td>Add an Image record for each slide image.
-If you used an antibody to stain the slide, you’ll need to add </td>
+If you used an antibody to stain the slide, you’ll need to add a Specimen Antibody. </td>
   </tr>
   <tr>
     <td>Immunohistochemical (IHC)</td>
     <td>Add an Image record for each image.
-Add Specimen Antibody record for each related antibodies</td>
+Add Specimen Antibody record for each related antibodies.</td>
   </tr>
   <tr>
     <td>In Situ Hybridization (ISH)</td>
-    <td>Add an Image record for each slide record
-Add Probes
-Add Specimen Expression (scored expression regions)</td>
+    <td>Add an Image record for each slide record, and then add a Probe record and appropriate Specimen Expression (scored expression regions).</td>
   </tr>
 </table>
 
