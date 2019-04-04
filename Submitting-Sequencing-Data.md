@@ -15,9 +15,9 @@ Table of content:
 * [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
 
 Related Material:
-* [Tutorial slides containing screenshots (Sequencing Model V3)](https://docs.google.com/presentation/d/1dHg9LmThF7vXFYcUDmZ1s0IgmRhIT8qHAGnxkue1TCE/edit#slide=id.g3cef0a6f7b_0_412)
-* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432)
-* [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be)
+* [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1dHg9LmThF7vXFYcUDmZ1s0IgmRhIT8qHAGnxkue1TCE/edit#slide=id.g3cef0a6f7b_0_412)
+* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment. 
+* [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment. 
 
 ## Updates
 
