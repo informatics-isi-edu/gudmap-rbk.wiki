@@ -13,12 +13,12 @@
 	- [2. Create a *Specimen* record](#2-create-a-specimen-record)
 		- [Tips for navigating the base Specimen record](#tips-for-navigating-the-base-specimen-record)
 	- [3. Add Anatomical Source](#3-add-anatomical-source)
-	- [What type of imaging data are you submitting?](#what-type-of-imaging-data-are-you-submitting)
+	- [Add related records](#add-related-records)
 	- [4. Add Image Records (all imaging/specimen data)](#4-add-image-records-all-imagingspecimen-data)
 		- [Batch Add Image Records](#batch-add-image-records)
-	- [5. Add Antibody record (for IHC and Histology if you used an antibody to stain the slide)](#5-add-antibody-record-for-ihc-and-histology-if-you-used-an-antibody-to-stain-the-slide)
-	- [6. Add Specimen Probe Association (for ISH)](#6-add-specimen-probe-association-for-ish)
-	- [7. Add Specimen Expression record (for ISH)](#7-add-specimen-expression-record-for-ish)
+	- [5. Add an Antibody record if you used an antibody to stain the slide)](#5-add-antibody-record-for-ihc-and-histology-if-you-used-an-antibody-to-stain-the-slide)
+	- [6. Add Specimen Probe Association if you used a probe to probe for a gene](#6-add-specimen-probe-association-for-ish)
+	- [7. Add Specimen Expression records (for ISH)](#7-add-specimen-expression-record-for-ish)
 	- [9. Submit to the Hub](#9-submit-to-the-hub)
 	- [Processing CZI files](#processing-czi-files)
 	- [Viewing 3D Images](#viewing-3d-images)
@@ -39,15 +39,15 @@ The following are the minimum requirements:
 
 2. Create a Specimen record - this is the base metadata record that all related data and tables will link to.
 
-3. Add an Anatomical source - this is a metadata field that indicates the related anatomical region.
+3. Add an Anatomical source - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
 
 4. Add Image records.
 
-5. Add an Antibody record (for IHC and H&E data if you used an antibody to stain the slide.
+5. Add an Antibody record if an antibody was used to stain the slide.
 
-6. Add Specimen Probe Association record (for ISH data)
+6. Add a Specimen Probe Association record if a probe was used to probe for a gene.
 
-7. Add Specimen Expression record (for ISH data)
+7. Add Specimen Expression records if the slide was scored for gene expression in one or more anatomical regions.
 
 8. Review internally and then submit to the Hub when you’re finished using the *Curation Status* field.
 
@@ -64,7 +64,7 @@ We recommend using an existing credential if that is available.
 
 ## 2. Create a *Specimen* record
 
-The first thing you’ll do is create the base metadata record which describes the Specimen dataset. 
+The first thing you’ll do is create the base metadata record which describes the Specimen (slide). 
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
@@ -82,11 +82,11 @@ However, we recommend filling in as many fields as possible. **The more fields y
 
 Required fields - click the dropdown field and choose the appropriate value:
 
-* **Species**: *Homo sapiens*, *Mus musculus*, *Danio renio*, *Pan troglodytes*
+* **Species**: *Homo sapiens*, *Mus musculus*
 
-* **Assay type**: The imaging related types are *IHC*, *ISH*, *Histology*, and *TG* (Transgenic Line).
+* **Assay type**: The imaging related types are *IHC*, *ISH*, and *Histology*.
 
-* **Stage**: A list of Theiler stages (preferred). If you cannot provide the Theiler stage, there is also the **Chronological Age** field where you can type in the age.
+* **Stage**: The Theiler or Carnegie stage (preferred). If you cannot provide the stage, there is also the **Chronological Age** field where you can type in the age.
 
 * How the sample was prepared:
 
@@ -116,8 +116,6 @@ These fields may not be required but are useful:
 
     * **Sex**
 
-    * **Passage**
-
     * **Cell Line**
 
 * Descriptive fields:
@@ -126,9 +124,9 @@ These fields may not be required but are useful:
 
     * **Probe Usage Notes**
 
-* **Parent Specimen:** If you want to indicate the parent specimen, you’ll need to create a specimen record for the parent. Then you can choose it in this field.
+* **Parent Specimen:** If you've subdivided a biological sample, you can create a Specimen record for the original sample and designate it as the "parent" of the Specimen records for all the subdivided samples.
 
-* **Representative Image**: This is an optional thumbnail of the image. If you do not add one, the system will automatically render a thumbnail from the first image record.
+* **Representative Image**: This is an optional thumbnail of the image. If you do not add one, the system will automatically select the thumbnail from the first image record.
 
 Once you have filled out the fields, click the **Submit** button at the top of the form. 
 
@@ -146,30 +144,14 @@ On the new base Specimen record, you can now indicate the Anatomical Source. Amo
 
 ![image alt text](specimen-imgs/image_1.png)
 
-## What type of imaging data are you submitting?
+## Add related records
 
-The way you finish submitting this data depends upon the type of data you are submitting. Consult the table below for the minimum amount of records you need to add.
+To finish, you'll eed to add some related records:
 
-<table>
-  <tr>
-    <td>If you are submitting:</td>
-    <td>You need to add:</td>
-  </tr>
-  <tr>
-    <td>Histological data</td>
-    <td>Add an Image record for each slide image.
-If you used an antibody to stain the slide, you’ll need to add a Specimen Antibody. </td>
-  </tr>
-  <tr>
-    <td>Immunohistochemical (IHC)</td>
-    <td>Add an Image record for each image.
-Add Specimen Antibody record for each related antibodies.</td>
-  </tr>
-  <tr>
-    <td>In Situ Hybridization (ISH)</td>
-    <td>Add an Image record for each slide record, and then add a Probe record and appropriate Specimen Expression (scored expression regions).</td>
-  </tr>
-</table>
+For all imaging data types, you'll need to add at least one Image record.
+If an antibody was used to stain the slide, you'll need to add an Antibody record.
+If a probe was used to probe for a gene, you'll need to add a probe record.
+If you examined the slide and scored expression values (present, not present, etc.) for a gene, you'll need to add Specimen Expression records.
 
 <div class="page-break"></div>
 
