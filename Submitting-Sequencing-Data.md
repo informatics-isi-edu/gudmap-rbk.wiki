@@ -34,6 +34,9 @@ The data model has been updated on 02/01/2019 to unify the replicate and bio-sam
 
 ![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
 
+* Green boxes are the records directly related to this assay type.
+* Yellow boxes indicate links to other assay types (in this case _Specimen_ and _Antibody_, which have their own metadata requirements).
+
 A **Study** describes high-level objectives and overall design of the experiments. A study contains one or more experiments. An **Experiment** describes the protocols, procedures, and experiment settings done to a set of Replicates. A **Replicate** contains information about bio-samples as well as its biological and technical replicate numbers. For single cell RNA-Seq, a **Single Cell Metrics** summarizing the statistics of a replicate can be attached to a replicate. All the replicate-specific experimental assays such as sequencing files, analysis files can be uploaded under **File** and attach to the proper replicate. The study-level analysis files can be uploaded to **Study_File** associated with a study.    
 
 
