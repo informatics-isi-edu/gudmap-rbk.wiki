@@ -12,13 +12,13 @@
 	- [1. Join the kidney-writers group.](#1-join-the-kidney-writers-group)
 	- [2. Create a *Specimen* record](#2-create-a-specimen-record)
 		- [Tips for navigating the base Specimen record](#tips-for-navigating-the-base-specimen-record)
-	- [3. Add Anatomical Source](#3-add-anatomical-source)
+	- [3. Add an Anatomical Source](#3-add-an-anatomical-source)
 	- [Add related records](#add-related-records)
-	- [4. Add Image Records (all imaging/specimen data)](#4-add-image-records-all-imagingspecimen-data)
+	- [4. Add Image Records (all imaging data)](#4-add-image-records-all-imaging-data)
 		- [Batch Add Image Records](#batch-add-image-records)
-	- [5. Add an Antibody record if an antibody was used to stain the slide](#5-add-antibody-record-if-an-antibody-was-used-to-stain-the-slide)
-	- [6. Add Specimen Probe Association if a probe was used to probe for a gene](#6-add-specimen-probe-association-for-ish)
-	- [7. Add Specimen Expression records (for ISH)](#7-add-specimen-expression-record-for-ish)
+	- [5. Add an Antibody record if an antibody was used to stain the slide](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide)
+	- [6. Add Specimen Probe Association if a probe was used to probe for a gene](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene)
+	- [7. Add Specimen Expression records if gene expression was scored](#7-add-specimen-expression-record-if-gene-expression-was-scored)
 	- [9. Submit to the Hub](#9-submit-to-the-hub)
 	- [Processing CZI files](#processing-czi-files)
 	- [Viewing 3D Images](#viewing-3d-images)
@@ -47,7 +47,7 @@ The following are the minimum requirements:
 
 6. Add a Specimen Probe Association record if a probe was used to probe for a gene.
 
-7. Add Specimen Expression records if the slide was scored for gene expression in one or more anatomical regions.
+7. Add Specimen Expression records (for ISH).
 
 8. Review internally and then submit to the Hub when you’re finished using the *Curation Status* field.
 
@@ -138,7 +138,7 @@ Once you have filled out the fields, click the **Submit** button at the top of t
 
 * The default is to show all possible records that you could link to the Specimen. To hide the empty ones, click "Hide Empty Records" in the header.
 
-## 3. Add Anatomical Source
+## 3. Add an Anatomical Source
 
 On the new base Specimen record, you can now indicate the Anatomical Source. Among the top rows of the record, look for "Anatomical Source". To the right of this field, click the **Add** button. Start typing a term and choose your term from the list, then click **Submit**.
 
@@ -155,7 +155,7 @@ If you examined the slide and scored expression values (present, not present, et
 
 <div class="page-break"></div>
 
-## 4. Add Image Records (all imaging/specimen data)
+## 4. Add Image Records (all imaging data)
 
 For each image, you will need to add an Image record. 
 
@@ -219,7 +219,7 @@ Here is how it looks after adding a probe to the Specimen Association Table:
 
 ![image alt text](specimen-imgs/image_12.png)
 
-## 7. Add Specimen Expression record (if you examined the specimen and scored gene association for specific expression regions)
+## 7. Add Specimen Expression record (if gene expression was scored)
 
 For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click **Add**.
 
