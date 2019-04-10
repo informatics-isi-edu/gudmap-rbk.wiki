@@ -37,7 +37,7 @@ The following are the minimum requirements:
 
 1. Join (if you haven’t already) the kidney-writers access group.
 
-2. Create a Specimen record - this is the base metadata record that all related data and tables will link to.
+2. Create a Specimen record for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 
 3. Add an Anatomical source - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
 
@@ -64,7 +64,7 @@ We recommend using an existing credential if that is available.
 
 ## 2. Create a *Specimen* record
 
-The first thing you’ll do is create the base metadata record which describes the Specimen (slide). 
+The first thing you’ll do is create the base metadata record which describes the Specimen (slide). A specimen is a unit of tissue from a single organism (person/mouse/zebrafish). For example, three kidney biopsies from a single person would be three replicates from a single kidney of that person. 
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
