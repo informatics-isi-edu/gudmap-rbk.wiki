@@ -187,7 +187,7 @@ If you decide you do not want that one of the records, just click the x icon to 
 
 When you are finished, click **Submit** to save the record.
 
-## 5. Add Antibody record (for IHC and Histology if you used an antibody to stain the slide)
+## 5. Add an Antibody record if an antibody was used to stain the slide
 
 Go to the *Specimen Antibody* table and click **Add** to add an antibody. 
 
