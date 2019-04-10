@@ -16,8 +16,8 @@
 	- [Add related records](#add-related-records)
 	- [4. Add Image Records (all imaging/specimen data)](#4-add-image-records-all-imagingspecimen-data)
 		- [Batch Add Image Records](#batch-add-image-records)
-	- [5. Add an Antibody record if you used an antibody to stain the slide)](#5-add-antibody-record-for-ihc-and-histology-if-you-used-an-antibody-to-stain-the-slide)
-	- [6. Add Specimen Probe Association if you used a probe to probe for a gene](#6-add-specimen-probe-association-for-ish)
+	- [5. Add an Antibody record if an antibody was used to stain the slide](#5-add-antibody-record-if-an-antibody-was-used-to-stain-the-slide)
+	- [6. Add Specimen Probe Association if a probe was used to probe for a gene](#6-add-specimen-probe-association-for-ish)
 	- [7. Add Specimen Expression records (for ISH)](#7-add-specimen-expression-record-for-ish)
 	- [9. Submit to the Hub](#9-submit-to-the-hub)
 	- [Processing CZI files](#processing-czi-files)
@@ -207,9 +207,9 @@ If you do not see the antibody company listed, click the plus (+) sign to add it
 
 <div class="page-break"></div>
 
-## 6. Add Specimen Probe Association (if you used a probe or want to associate a gene with this specimen)
+## 6. Add Specimen Probe Association if a probe was used to probe for a gene
 
-You’ll need to populate the *Specimen Probe Association* table. In the following screenshot, two tables are highlighted. Specimen Probe Association is where you will associate the probe(s) with the data. The *Probe* table will display details of the probe(s) you chose - you do not manually add anything to this table.
+If you want to associate one or more genes with this specimen, you’ll need to populate the *Specimen Probe Association* table. In the following screenshot, two tables are highlighted. Specimen Probe Association is where you will associate the probe(s) with the data. The *Probe* table will display details of the probe(s) you chose - you do not manually add anything to this table.
 
 Of course, to add a record to the Specimen Probe Association table, you’ll click the **Add** link.
 
