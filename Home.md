@@ -16,12 +16,12 @@ To use our self-curation tools to add or edit data, see:
 - [Antibodies](Submitting-Antibodies)
 - [Cell Lines](Submitting-Cell-Lines)
 - [Data Collections (esp for publications!)](Submitting-Data-Collections)
-- [Histology Data](Submitting-Histology-Data)
-- [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
+- [Histology Data see Submitting Specimen Data](Submitting-Specimen-Data)
+- [Immunofluorescence Images see Submitting Specimen Data](Submitting-Specimen-Data)
 - [Protocols](Submitting-Protocols)
 - [Sequencing Data](Submitting-Sequencing-Data)
 - [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files) (DRAFT)
-- Specimens (Coming Soon)
+- [Specimen Data](Submitting-Specimen-Data)
 
 For uploading your data files:
 - [Uploading Files via the DERIVA Client Tools](Uploading-files-via-Deriva-client-tools)
