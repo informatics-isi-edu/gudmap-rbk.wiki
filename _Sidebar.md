@@ -11,12 +11,12 @@
 * [Antibodies](Submitting-Antibodies)
 * [Cell Lines](Submitting-Cell-Lines)
 * [Data Collections](Submitting-Data-Collections)
-* [Histology Data](Submitting-Histology-Data)
-* [Immunofluorescence Images](Submitting-Immunofluorescence-Images)
+* [Histology Data](Submitting-Specimen-Data)
+* [Immunofluorescence Images](Submitting-Specimen-Data)
 * [Protocols](Submitting-Protocols)
 * [Sequencing Data](Submitting-Sequencing-Data)
 * [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files)
-* Specimens (Coming soon)
+* [Specimens](Submitting-Specimen-Data)
 
 # Data Submission Process
 * [Curation Workflow](Curation-Workflow)
