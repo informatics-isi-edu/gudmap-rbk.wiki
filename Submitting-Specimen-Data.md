@@ -88,6 +88,8 @@ Required fields - click the dropdown field and choose the appropriate value:
 
 * **Stage**: The Theiler or Carnegie stage (preferred). If you cannot provide the stage, there is also the **Chronological Age** field where you can type in the age.
 
+* **Sex**: Choose a value from the dropdown menu.
+
 * How the sample was prepared:
 
     * **Preparation**
@@ -113,8 +115,6 @@ These fields may not be required but are useful:
     * **Wild Type**
 
     * **Phenotype**
-
-    * **Sex**
 
     * **Cell Line**
 
@@ -146,7 +146,7 @@ On the new base Specimen record, you can now indicate the Anatomical Source. Amo
 
 ## Add related records
 
-To finish, you'll eed to add some related records:
+To finish, you'll need to add some related records:
 
 For all imaging data types, you'll need to add at least one Image record.
 If an antibody was used to stain the slide, you'll need to add an Antibody record.
@@ -207,7 +207,7 @@ If you do not see the antibody company listed, click the plus (+) sign to add it
 
 <div class="page-break"></div>
 
-## 6. Add Specimen Probe Association (for ISH)
+## 6. Add Specimen Probe Association (if you used a probe or want to associate a gene with this specimen)
 
 You’ll need to populate the *Specimen Probe Association* table. In the following screenshot, two tables are highlighted. Specimen Probe Association is where you will associate the probe(s) with the data. The *Probe* table will display details of the probe(s) you chose - you do not manually add anything to this table.
 
@@ -219,7 +219,7 @@ Here is how it looks after adding a probe to the Specimen Association Table:
 
 ![image alt text](specimen-imgs/image_12.png)
 
-## 7. Add Specimen Expression record (for ISH)
+## 7. Add Specimen Expression record (if you examined the specimen and scored gene association for specific expression regions)
 
 For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click **Add**.
 
