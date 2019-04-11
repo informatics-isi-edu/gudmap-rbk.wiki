@@ -62,7 +62,7 @@ Add related records in the following tables:
 
 ### Cell Type Marked
 
-Click the "Add" link to the right of the table.
+Click the `Add` link to the right of the table.
 
 ![Add Cell Type](wiki_images/submitting-data/cell-lines-types-add.png)
 
@@ -81,7 +81,7 @@ When you are finished, click the "Submit" button and close the browser tab.
 
 ###  Pluripotency, Reporter, Targeting Validation Asset Records
 
-There are three types of validation asset records that you may link to this record: _pluripotency_, _report_ and _targeting_. For each of these, click the "Add" link.
+There are three types of validation asset records that you may link to this record: _pluripotency_, _report_ and _targeting_. For each of these, click the `Add` link.
 
 ![Add Validation asset record](wiki_images/submitting-data/cell-lines-validation-add.png)
 
@@ -100,7 +100,7 @@ Click the "Submit" button at the top of the page and then close the browser tab.
 
 ###  Reporter Vector Map
 
-Towards the bottom of the page, you'll find the Reporter Vector Map section. Click the "Add" link.
+Towards the bottom of the page, you'll find the Reporter Vector Map section. Click the `Add` link.
 
 ![Add vector map record](wiki_images/submitting-data/cell-lines-vector-map-add.png)
 

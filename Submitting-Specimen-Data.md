@@ -5,51 +5,24 @@
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data.pdf)**
 
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
-
-- [Submitting Specimen and Imaging Data (H&E, IF, ISH, etc)](#submitting-specimen-and-imaging-data-he-if-ish-etc)
-	- [Overview of data submission process](#overview-of-data-submission-process)
-	- [1. Join the kidney-writers group.](#1-join-the-kidney-writers-group)
-	- [2. Create a *Specimen* record](#2-create-a-specimen-record)
-		- [Tips for navigating the base Specimen record](#tips-for-navigating-the-base-specimen-record)
-	- [3. Add an Anatomical Source](#3-add-an-anatomical-source)
-	- [Add related records](#add-related-records)
-	- [4. Add Image Records (all imaging data)](#4-add-image-records-all-imaging-data)
-		- [Batch Add Image Records](#batch-add-image-records)
-	- [5. Add an Antibody record if an antibody was used to stain the slide](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide)
-	- [6. Add Specimen Probe Association if a probe was used to probe for a gene](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene)
-	- [7. Add Specimen Expression records if gene expression was scored](#7-add-specimen-expression-record-if-gene-expression-was-scored)
-	- [9. Submit to the Hub](#9-submit-to-the-hub)
-	- [Processing CZI files](#processing-czi-files)
-	- [Viewing 3D Images](#viewing-3d-images)
-
-<!-- /TOC -->
-
 This page provides instructions for adding specimen and imaging data (such as histology, immunohistochemical, in situ hybridization images, etc) to the GUDMAP/RBK Data Explorer.
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
-## Overview of data submission process
+## Overview of specimen data submission process
 
 The following are the basic steps you’ll take to add specimen and imaging data. Note that you will see many other possible fields/tables you can add and the more information you provide, the more discoverable is your data.
 
 The following are the minimum requirements:
 
-1. Join (if you haven’t already) the kidney-writers access group.
-
-2. Create a Specimen record for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
-
-3. Add an Anatomical source - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
-
-4. Add Image records.
-
-5. Add an Antibody record if an antibody was used to stain the slide.
-
-6. Add a Specimen Probe Association record if a probe was used to probe for a gene.
-
-7. Add Specimen Expression records (for ISH).
-
-8. Review internally and then submit to the Hub when you’re finished using the *Curation Status* field.
+1. [Join (if you haven’t already) the `kidney-writers` access group.]((#1-join-the-kidney-writers-group))
+2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
+3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
+4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or use our client tools to do a bulk upload (TBD).
+5. [Add an **Specimen Antibody** record](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide) if an antibody was used to stain the slide.
+6. [Add a **Specimen Probe Association** record](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene) if a probe was used to probe for a gene.
+7. [Add **Specimen Expression** records](#7-add-specimen-expression-record-if-gene-expression-was-scored) if gene expression was scored (for ISH).
+8. [Review internally and then submit to the Hub](#9-submit-to-the-hub) when you’re finished via the *Curation Status* field.
 
 Here are the details for each step.
 
@@ -62,13 +35,13 @@ We recommend using an existing credential if that is available.
 
 * For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources). If you have *any* problems, please email [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
-## 2. Create a *Specimen* record
+## 2. Create a **Specimen** record
 
-The first thing you’ll do is create the base metadata record which describes the Specimen (slide). A specimen is a unit of tissue from a single organism (person/mouse/zebrafish). For example, three kidney biopsies from a single person would be three replicates from a single kidney of that person. 
+The first thing you’ll do is create the base metadata record which describes the Specimen (slide). A specimen is a unit of tissue from a single organism (person/mouse/zebrafish). 
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
-1. Go to a _Specimen_ data page and log in (this link will change): _Search > Gene Expression > Specimens_ or [click this link](https://www.gudmap.org/chaise/recordset/#2/Gene_Expression:Specimen/*::facets::N4IghgdgJiBcDaoDOB7ArgJwMYFM6JHQBcAjdafEAcRwhwH0BRADwAcMckkBLFCEADQgAyqxxZuAW1r0AglzABPegBVFY+gDMA1jkUgAugF8hAOTDTDQrAAsU3XEkoAJbkiIoANigDm+oQCSws6CIAHOAMKGRsZAA@sort(Stage_Ordinal,RID)).
+1. Go to a _Specimen_ data page and log in: _Search > Gene Expression > Specimens_ or use this link: [For GUDMAP](https://www.gudmap.org/chaise/recordset/#2/Gene_Expression:Specimen/*::facets::N4IghgdgJiBcDaoDOB7ArgJwMYFM6JHQBcAjdafEAcRwhwH0BRADwAcMckkBLFCEADQgAyqxxZuAW1r0AglzABPegBVFY+gDMA1jkUgAugF8hAOTDTDQrAAsU3XEkoAJbkiIoANigDm+oQCSws6CIAHOAMKGRsZAA@sort(Stage_Ordinal,RID)).
 
 2. Log in and then click + **Create** in the header.
 
@@ -138,20 +111,29 @@ Once you have filled out the fields, click the **Submit** button at the top of t
 
 * The default is to show all possible records that you could link to the Specimen. To hide the empty ones, click "Hide Empty Records" in the header.
 
-## 3. Add an Anatomical Source
+## 3. Add the Anatomical Source
 
-On the new base Specimen record, you can now indicate the Anatomical Source. Among the top rows of the record, look for "Anatomical Source". To the right of this field, click the **Add** button. Start typing a term and choose your term from the list, then click **Submit**.
+On the new base Specimen record, you can now indicate the Anatomical Source. Among the top rows of the record, look for "Anatomical Source". To the right of this field, click the `Add` button. Start typing a term and choose your term from the list, then click **Submit**.
 
 ![image alt text](specimen-imgs/image_1.png)
+
+### 3.1. To add the same anatomical source to several Specimen records
+
+This is a great shortcut if you have many Specimen records that you want to add the same Anatomical Source. You can do an anatomy search for the term and then link multiple Specimen records to it:
+
+1. Go to _Search > Anatomy Terms > Faceted Search_ in the menu. 
+2. Search or filter to find the anatomical term you need and click its eye icon.
+3. Click `Specimens` in the right Content sidebar or scroll down to that section, then click `Add` to the right of the table.
+4. In this window, you can filter or search for your Specimens, select the ones you want to associate with this anatomical term, and click `Submit`.
 
 ## Add related records
 
 To finish, you'll need to add some related records:
 
-For all imaging data types, you'll need to add at least one Image record.
-If an antibody was used to stain the slide, you'll need to add an Antibody record.
-If a probe was used to probe for a gene, you'll need to add a probe record.
-If you examined the slide and scored expression values (present, not present, etc.) for a gene, you'll need to add Specimen Expression records.
+* For all imaging data types, you'll need to add at least one Image record.
+* If an antibody was used to stain the slide, you'll need to add an Antibody record.
+* If a probe was used to probe for a gene, you'll need to add a Probe record.
+* If you examined the slide and scored expression values (_present, not present_, etc.) for a gene, you'll need to add Specimen Expression records.
 
 <div class="page-break"></div>
 
@@ -159,15 +141,25 @@ If you examined the slide and scored expression values (present, not present, et
 
 For each image, you will need to add an Image record. 
 
-From your base Specimen record, scroll down and find the *Images* table. There you’ll click the **Add** link.
+From your base Specimen record, scroll down and find the **Images** table and click the `Add` link to the right.
 
 ![image alt text](specimen-imgs/image_2.png)
 
-This will open the Create Record page for your image.
+This will open the Create Record form.
 
 ![image alt text](specimen-imgs/image_3.png)
 
-Fill out the fields on this form. Use the **Original File URL** field to upload your image file and click Submit to save the record.
+Fill out the fields on this form. Use the **Original File URL** field to upload your image file and click `Submit` to save the record.
+
+### 4.1. Processing CZI files
+
+Where applicable, we encourage submitting CZI files. The system will convert CZI files for in-browser viewing. This may take a few hours but it will automatically appear once it has been converted.
+
+The browser will allow the user to manipulate channels and zoom in to see details in high resolution.
+
+### 4.1.2. Note about Viewing 3D Images
+
+In the future, we plan to support 3D viewing. Until then, users will need to download the file and use your own local tools for viewing 3D images.
 
 <div class="page-break"></div>
 
@@ -189,7 +181,7 @@ When you are finished, click **Submit** to save the record.
 
 ## 5. Add an Antibody record if an antibody was used to stain the slide
 
-Go to the *Specimen Antibody* table and click **Add** to add an antibody. 
+Go to the *Specimen Antibody* table and click `Add` to add an antibody. 
 
 ![image alt text](specimen-imgs/image_7.png)
 
@@ -211,7 +203,7 @@ If you do not see the antibody company listed, click the plus (+) sign to add it
 
 If you want to associate one or more genes with this specimen, you’ll need to populate the *Specimen Probe Association* table. In the following screenshot, two tables are highlighted. Specimen Probe Association is where you will associate the probe(s) with the data. The *Probe* table will display details of the probe(s) you chose - you do not manually add anything to this table.
 
-Of course, to add a record to the Specimen Probe Association table, you’ll click the **Add** link.
+Of course, to add a record to the Specimen Probe Association table, you’ll click the `Add` link.
 
 ![image alt text](specimen-imgs/image_11.png)
 
@@ -221,7 +213,7 @@ Here is how it looks after adding a probe to the Specimen Association Table:
 
 ## 7. Add Specimen Expression record (if gene expression was scored)
 
-For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click **Add**.
+For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click `Add`.
 
 ![image alt text](specimen-imgs/image_13.png)
 
@@ -235,7 +227,7 @@ Click the *Strength* field to choose from *uncertain*, *present*, and *not detec
 
 The click **Submit** to save the Specimen Expression record.
 
-## 9. Submit to the Hub
+## 9. Submit and Releasing your Data
 
 Once you have completed the record and any internal review and are ready to submit to the Hub, edit the Specimen base record.
 
@@ -245,13 +237,4 @@ Scroll down to the *Curation Status* field and change the status to **Submitted*
 
 This record will then go to **Biocuration Review** and the biocurator may contact you to clarify something or to correct an aspect of the data before they update the status to **Released**. Only when at this point can the public view the data.
 
-<div class="page-break"></div>
-
-## Processing CZI files
-
-When you are uploading CZI files, keep in mind that the system will convert CZI files for in-browser viewing. This may take a few hours but it will automatically appear once it has been converted.
-
-## Viewing 3D Images
-
-In the future, we plan to support 3D viewing. Until then, users will need to download the file and use your own local tools for viewing 3D images.
 

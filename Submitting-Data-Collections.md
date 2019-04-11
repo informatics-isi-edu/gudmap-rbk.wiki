@@ -88,7 +88,7 @@ Once the base Collection record is created, now you can link the related data. T
 
 For the full length image of the screen, [click here](wiki_images/submitting-data/collection-record-blank-full.png).
 
-* In each relevant section, click "Add" to the right of the section header.
+* In each relevant section, click `Add` to the right of the section header.
 
 ![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-record-blank-add-if.png)
 

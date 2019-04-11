@@ -89,7 +89,7 @@ Although only one Subject Term is required for a protocol, we **highly recommend
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections.png)
 
-* Click the "Add" link in the upper right corner of the "Protocol Subject" section. 
+* Click the `Add` link in the upper right corner of the "Protocol Subject" section. 
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-choose-add.png)
 
@@ -125,7 +125,7 @@ Although only one Keyword is required for a protocol, we **highly recommend addi
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-key.png)
 
-* Click the "Add" link in the upper right corner of the "Protocol Keyword" section. 
+* Click the `Add` link in the upper right corner of the "Protocol Keyword" section. 
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-choose-add-keywords.png)
 
@@ -159,7 +159,7 @@ OR
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-authors.png)
 
-* Click the "Add" link in the upper right corner of the "Protocol Authors" section. 
+* Click the `Add` link in the upper right corner of the "Protocol Authors" section. 
 
 ![Screenshot of related records section](wiki_images/submitting-data/chaise-record-sections-author-add.png)
 
@@ -207,7 +207,7 @@ The process of adding image files to a protocol is two-fold: you add the file to
 
 ![Screenshot of using navbar to search histological slides](wiki_images/submitting-data/search-protocol-nav.png)
 
-* Scroll down to the _Figures_ section and click **Add**. A new tab appears with a form.
+* Scroll down to the _Figures_ section and click `Add`. A new tab appears with a form.
 
 ![Screenshot of clicking to add a figure](wiki_images/submitting-data/chaise-record-add-figures.png)
 

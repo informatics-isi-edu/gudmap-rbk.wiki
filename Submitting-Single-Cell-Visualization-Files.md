@@ -6,9 +6,9 @@ Please use numeric NCBI Gene ID when naming your files and metadata. The [Gene P
 ## Process
 1. Create the [Visualization Application](https://www.gudmap.org/chaise/recordedit/#2/RNASeq:Visualization_Application) record.
 * In the Create menu, choose "Sequencing Data" and then "Visualization Application". Enter a name, description, and maintainer (e.g., your name or contact email - we will probably expand on this section in the future).
-* Once that has been created, add one or more "Application File Tag" records to it (by clicking "Add" under "Application File Tag"). These tags will later be associated with files that you (or other data providers) upload; they can be [queried by applications ](https://github.com/informatics-isi-edu/rbk-project/wiki/Proposed-process-for-creating-new-RNASeq-visualization-apps) and will be used by our software to determine the order in which the files are displayed. If your application provides image files for our server to display, the tags should probably be things like "T-SNE" or "UMAP".
+* Once that has been created, add one or more "Application File Tag" records to it (by clicking `Add` under "Application File Tag"). These tags will later be associated with files that you (or other data providers) upload; they can be [queried by applications ](https://github.com/informatics-isi-edu/rbk-project/wiki/Proposed-process-for-creating-new-RNASeq-visualization-apps) and will be used by our software to determine the order in which the files are displayed. If your application provides image files for our server to display, the tags should probably be things like "T-SNE" or "UMAP".
 
-2. Create Cluster records. Go to your Study, click "Add" on top of the "Study Cluster" section, and enter a name and (optionally) a number and description for each cluster.
+2. Create Cluster records. Go to your Study, click `Add` on top of the "Study Cluster" section, and enter a name and (optionally) a number and description for each cluster.
 
 3. Create Visualization records. An automated process for this is currently in development.
 
