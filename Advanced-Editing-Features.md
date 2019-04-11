@@ -51,7 +51,7 @@ Another useful feature is the ability to copy any record. This is a good idea if
 screenshots
 
 
-### Bulks uploading of data files
+### Bulk uploading your data files
 
 We have client tools available that can make the uploading of many or large files much easier than the browser method. This method is more involved in the sense that you need to download and install the tools once and set up your directory structure and file naming convention so that the tool can automatically relate the data files to the correct metadata records. But once it's set up you can submit your upload job for all of the files at once.
 
