@@ -1,9 +1,9 @@
-<!-- uncomment when generating PDF in Atom -->
+<!-- uncomment when generating PDF in Atom 
 # Bulk Upload with DERIVA Client Tools
-
-<!-- comment out when generating PDF in Atom 
-**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-Upload-with-DERIVA-Client-Tools.pdf)**
 -->
+<!-- comment out when generating PDF in Atom -->
+**[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-Upload-with-DERIVA-Client-Tools.pdf)**
+
 Our underlying software system, DERIVA, has client tools for authenticating (DERIVA-Auth) and performing a bulk upload of sequencing data files (DERIVA-Upload). This is recommended if you have a large or complex sequencing data submission.
 
 There are two versions of the client tool: 
