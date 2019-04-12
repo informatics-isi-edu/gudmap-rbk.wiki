@@ -27,6 +27,10 @@ You can add many records at a time this way, but depending on the quality of you
 What's especially helpful is that when you click either button, the new entries it generates copies any field values from the last form appearing. This means that you can fill out any common field values (ie, Species, Age Stage, etc) and they will be carried over as you click the plus sign or down arrow. 
 
 Here's a quick video demonstration:
+<video width="320" height="240" controls>
+  <source src="wiki_images/advanced/advanced-features-multi-create-1.mp4" type="video/mp4">
+</video>
+
 <video src="wiki_images/advanced/advanced-features-multi-create-1.mp4" type="video/mp4s" />
 
 ## 2. Multi-edit
