@@ -5,22 +5,26 @@
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Advanced-Editing-Features.pdf)**
 
 
-Table of contents:
+The following are some very useful features of editing in the Data Browser that can make data entry much faster and easier.
 
 1. [Multi-create](#1-multi-create)
 2. [Multi-edit](#2-multi-edit)
 3. [Copy record](#3-copy-record)
 4. [Bulk uploading your data files](#4-bulk-uploading-your-data-files)
 
-The following are some very useful features of editing in the Data Browser that can make data entry much faster and easier.
 
 ## 1. Multi-create
 
-Whenever you are on an editing form, you can click the plus sign in the upper right corner to add duplicates of that form. 
+Whenever you are on an editing form, you can click the plus sign or down arrow in the upper right corner to add duplicates of that form. 
 
-screenshot
+![Screenshot of the multi-create buttons](wiki_images/advanced/multi-create-buttons.png)
 
-You can add many records at a time this way, but depending on the quality of your wireless connection, you might want to keep it to no more than 10 at a time. What's especially helpful is that when you click the plus sign, it will generate a new form entry that copies any field values from the last form appearing. This means that you can fill out any common field values (ie, Species, Age Stage, etc) and they will be filled in as you click the plus sign. 
+- The plus sign will add a new record each time you click it.
+- The down arrow will let you enter a number of records to create at once. The maximum is 200 records, but it's more manageable to do a smaller number at a time.
+
+You can add many records at a time this way, but depending on the quality of your wireless connection, you might want to keep it to no more than 10 at a time. 
+
+What's especially helpful is that when you click either button, the new entries it generates copies any field values from the last form appearing. This means that you can fill out any common field values (ie, Species, Age Stage, etc) and they will be carried over as you click the plus sign or down arrow. 
 
 screenshot
 
