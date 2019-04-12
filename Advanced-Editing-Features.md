@@ -6,11 +6,15 @@
 
 
 Table of contents:
-TBD
+
+1. [Multi-create](#1-multi-create)
+2. [Multi-edit](#2-multi-edit)
+3. [Copy record](#3-copy-record)
+4. [Bulk uploading your data files](#4-bulk-uploading-your-data-files)
 
 The following are some very useful features of editing in the Data Browser that can make data entry much faster and easier.
 
-### Multi-create
+## 1. Multi-create
 
 Whenever you are on an editing form, you can click the plus sign in the upper right corner to add duplicates of that form. 
 
@@ -24,7 +28,7 @@ Here's a quick video demonstration:
 
 video
 
-### Multi-edit
+## 2. Multi-edit
 
   - Multi-record edit: Go to the search page, filter the list according to your criteria, then click edit at the upper right of the page.
     - Batch-copy under multi-record create/edit: click pencil next to the column name and enter the value you would like to apply to all records.
@@ -42,7 +46,7 @@ This puts all of those records in editing mode at the same time. You can edit in
 screenshot
 
 
-### Copy record 
+## 3. Copy record
 
   - Copy: you can go to any individual record; click copy to create a new record based on the existing record that you are at.
 
@@ -51,7 +55,7 @@ Another useful feature is the ability to copy any record. This is a good idea if
 screenshots
 
 
-### Bulk uploading your data files
+## 4. Bulk uploading your data files
 
 We have client tools available that can make the uploading of many or large files much easier than the browser method. This method is more involved in the sense that you need to download and install the tools once and set up your directory structure and file naming convention so that the tool can automatically relate the data files to the correct metadata records. But once it's set up you can submit your upload job for all of the files at once.
 
