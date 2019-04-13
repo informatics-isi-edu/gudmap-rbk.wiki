@@ -28,7 +28,7 @@ What's especially helpful is that when you click either button, the new entries 
 
 Here's a quick video demonstration:
 
-[![Multi-create Demonstration](http://img.youtube.com/vi/HHMIBXcQ4zg/0.jpg)](https://www.youtube.com/watch?v=HHMIBXcQ4zg "Multi-create")
+[![Multi-create Demonstration](http://img.youtube.com/vi/CRTEb0Z7sEw/0.jpg)](https://www.youtube.com/watch?v=CRTEb0Z7sEw "Multi-create")
 
 ## 2. Multi-edit
 
