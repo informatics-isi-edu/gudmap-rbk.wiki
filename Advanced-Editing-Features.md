@@ -35,15 +35,24 @@ Here's a quick video demonstration:
   - Multi-record edit: Go to the search page, filter the list according to your criteria, then click edit at the upper right of the page.
     - Batch-copy under multi-record create/edit: click pencil next to the column name and enter the value you would like to apply to all records.
 
-To edit multiple records at the same time - for example, if you want to make a change to a field across all of your experiments in a study - you can filter your search to display all of the records that you want to change (Go to Search > Gene Expression > Sequencing Data > Studies) in the Title filter type one of the words you know is in the title to pull it up. Click the eye for that Study to go to its detail page. Scroll down to the Experiments table and click `View More` to the right side of the table:
+To edit multiple records at the same time - for example, if you want to make a change to a field across all of your experiments in a study - you can filter your search to display all of the records that you want to change and edit them all at the same time. Here's the process:
+
+1. In the menu, go to _Search > Gene Expression > Sequencing Data > Studies_.
+2. In the **Title** filter (in the lefthand filtering sidebar) type one of the words you know is in the title of the study you want to pull it up. 
+3. Click the eye for that Study to go to its record page. 
+4. Scroll down to the Experiments table and click `View More` to the right side of the table:
 
 screenshot
 
-This pulls up search results for just those Experiments. Then click `Edit` in the record header:
+This pulls up a search results for all of those Experiments. 
+
+5. Then click `Edit` in the record header:
 
 screenshot
 
-This puts all of those records in editing mode at the same time. You can edit individual fields from here OR you can click the pencil icon to the left side of a row to add the same field value to all of them:
+This puts all of those records into editing mode at the same time. 
+
+6. Click the pencil icon to the left side of a row to add the same field value to all of them:
 
 screenshot
 
