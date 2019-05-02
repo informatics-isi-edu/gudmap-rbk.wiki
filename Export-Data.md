@@ -18,10 +18,13 @@ Since the fastq files are protected, you will need to obtain a credential before
 Then you can use the bdbag command line to fetch the file.
 
 
-cd to the folder where you have the zip file, unzip the file.
+* cd to the folder where you have the zip file, unzip the file.
+`unzip Study_W-RAHW.zip`
 
-Run the following command line to fetch only the fastq files
+* Run the following command line to fetch only the fastq files
 
-bdbag --fetch-filter 'filename$*fastq.gz' --resolve-fetch missing  Study_W-RAHW
+`bdbag --fetch-filter 'filename$*fastq.gz' --resolve-fetch missing  Study_W-RAHW`
+
+Here is the detailed instruction on how to use the bdbag command: https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
 
