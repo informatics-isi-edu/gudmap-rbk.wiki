@@ -1,0 +1,27 @@
+We have deployed an export feature, which is an alpha version, that you can use to export a folder of metadata and file manifest associated with a study.
+
+
+You can login and go to the gudmap site.
+
+
+On the upper right corner, there is an export menu. Please click export, and select the BDBAG option. This feature will allow you to download a zip file in the BagIt format.
+
+To fetch the files, you will need to install out client tool....
+
+
+
+Since the fastq files are protected, you will need to obtain a credential before you can download the file. To do this..
+
+..
+
+
+Then you can use the bdbag command line to fetch the file.
+
+
+cd to the folder where you have the zip file, unzip the file.
+
+Run the following command line to fetch only the fastq files
+
+bdbag --fetch-filter 'filename$*fastq.gz' --resolve-fetch missing  Study_W-RAHW
+
+
