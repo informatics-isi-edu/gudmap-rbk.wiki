@@ -1,30 +1,73 @@
-We have deployed an export feature, which is an alpha version, that you can use to export a folder of metadata and file manifest associated with a study.
+
+## 1. Download and install DERIVA Client Tools 
+The DERIVA Client Tools ([deriva-client](https://github.com/informatics-isi-edu/deriva-client)) are a set of software packages that allow users to interact with DERIVA platform servers.
+
+* Windows and Mac users, please download and install bundle [here](https://github.com/informatics-isi-edu/deriva-client-bundle/releases)
 
 
-You can login and go to the gudmap site.
+* Linux users, please install deriva-client. And refer to [details](https://github.com/informatics-isi-edu/deriva-client#deriva-client) if needed.
+```python
+pip install deriva-client
+```
+
+following two programs are necessary to exporting data
+* deriva-auth: used for logging in to update credential.
+* bdbag: used for downloading files.
 
 
-On the upper right corner, there is an export menu. Please click export, and select the BDBAG option. This feature will allow you to download a zip file in the BagIt format.
+Users could open the command line and run following to see if bdbag installed correctly or not.
+```
+bdbag --version
+```
 
-To fetch the files, you will need to install out client tool....
-
-
-
-Since the fastq files are protected, you will need to obtain a credential before you can download the file. To do this..
-
-..
+## 2. Login using DERIVA Authentication Agent
+Open DERIVA Authentication Tool to login. You could log in server *www.gudmap.org* using different types of accounts through Globus.
 
 
-Then you can use the bdbag command line to fetch the file.
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_auth.PNG" alt="deriva login page" width="800"/>
 
-* Run the following command line to fetch only the fastq files
 
-`bdbag --fetch-filter 'filename$*fastq.gz' --materialize  Study_W-RAHW.zip`
+After login successfully.
 
-* If there is a network error which causes some files to be missing, you can run the following command on the directory that has the unziped bag
 
-`bdbag --fetch-filter 'filename$*fastq.gz' -resolve-fetch missing Study_W-RAHW`
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_success.PNG" alt="deriva login success" width="800"/>
+
+
+## 3. Export metadata files through [www.gudmap.org](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Study).
+Open the record page for a study, e.g. https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82
+then click the Export link towards the upper right part of the screen and choose BAG. (Note that you will not see the BAG option unless you are logged in.)
+
+A progress window appears saying that the BAG is being created.
+
+
+Then a ZIP file is downloaded to your current directory with the metadata files describing the data (including appropriate MD5 checksums). e.g. Study_16-DW82.zip
+
+
+If you unzip the file, you could see a bunch of metadata files and folders.
+There are CSV files under folder "data"
+There are source files(such as fastq, bam) listed in fetch.txt, and they could be downloaded using bdbag showing the next step.
+
+
+## 3. Export source files using bdbag
+### 3.1 Download source files on the local computer.
+
+Open the command line and run following command, which will download all the files listed in "fetch.txt"
+```
+bdbag "download\path\Study_16-DW82" --resolve-fetch all
+```
+User could also filter and only download files of limited size.
+```
+bdbag "download\path\Study_16-DW82" --resolve-fetch all --fetch-filter "length<=623874671"
+```
+User could also filter and only download fastq files.
+```
+bdbag --resolve-fetch all "download\path\Study_16-DW82" --fetch-filter filename$*fastq.gz
+```
+
+for this example, the downloaded files will show up in folder "./data/asset/"
+
 
 Here is the detailed instruction on how to use the bdbag command: https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
+### 3.2 Download source files on the cluster/server.
 
