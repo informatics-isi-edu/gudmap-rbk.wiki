@@ -20,7 +20,7 @@ Users could open the command line and run following to see if bdbag installed co
 bdbag --version
 ```
 
-## 2. Login using DERIVA Authentication Agent
+## 2. Login using DERIVA Authentication Tool
 Open DERIVA Authentication Tool to login. You could log in server *www.gudmap.org* using different types of accounts through Globus.
 
 
@@ -35,10 +35,15 @@ After login successfully.
 
 ## 3. Export metadata files through [www.gudmap.org](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Study).
 Open the record page for a study, e.g. https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82
-then click the Export link towards the upper right part of the screen and choose BAG. (Note that you will not see the BAG option unless you are logged in.)
+then click the Export link towards the upper right part of the screen and choose BAG.
+
+
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_bdbag.PNG" alt="export bdbag" width="800"/>
+
 
 A progress window appears saying that the BAG is being created.
 
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar.PNG" alt="export progress" width="800"/>
 
 Then a ZIP file is downloaded to your current directory with the metadata files describing the data (including appropriate MD5 checksums). e.g. Study_16-DW82.zip
 
@@ -47,9 +52,10 @@ If you unzip the file, you could see a bunch of metadata files and folders.
 There are CSV files under folder "data"
 There are source files(such as fastq, bam) listed in fetch.txt, and they could be downloaded using bdbag showing the next step.
 
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped.PNG" alt="export file unzipped" width="800"/>
 
-## 3. Export source files using bdbag
-### 3.1 Download source files on the local computer.
+## 4. Export source files using bdbag
+### 4.1 Download source files on the local computer.
 
 Open the command line and run following command, which will download all the files listed in "fetch.txt"
 ```
@@ -69,5 +75,9 @@ for this example, the downloaded files will show up in folder "./data/asset/"
 
 Here is the detailed instruction on how to use the bdbag command: https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
-### 3.2 Download source files on the cluster/server.
+### 4.2 Download source files on the cluster/server.
+1. Make sure you have logged in using DERIVA Authentication Tool
+2. Make sure bdbag has been installed on the server
+3. Copy "deriva-cookies.txt" from local to the server under the folder ".bdbag"
+4. Open the command line and Run bdbag commands showing in section 4.1
 
