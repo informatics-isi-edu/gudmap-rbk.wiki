@@ -33,7 +33,7 @@ After login successfully.
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_success.PNG" alt="deriva login success" width="800"/>
 
 
-## 3. Export metadata files through [www.gudmap.org](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Study).
+## 3. Export metadata files through [www.gudmap.org](https://www.gudmap.org/chaise/recordset/#2/RNASeq:Study)
 Open the record page for a study, e.g. https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82
 then click the Export link towards the upper right part of the screen and choose BAG.
 
@@ -55,7 +55,7 @@ There are source files(such as fastq, bam) listed in fetch.txt, and they could b
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped.PNG" alt="export file unzipped" width="800"/>
 
 ## 4. Export source files using bdbag
-### 4.1 Download source files on the local computer.
+### 4.1 Download source files on the local computer
 
 Open the command line and run following command, which will download all the files listed in "fetch.txt"
 ```
@@ -75,7 +75,7 @@ for this example, the downloaded files will show up in folder "./data/asset/"
 
 Here is the detailed instruction on how to use the bdbag command: https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
-### 4.2 Download source files on the cluster/server.
+### 4.2 Download source files on the cluster/server
 1. Make sure you have logged in using DERIVA Authentication Tool
 2. Make sure bdbag has been installed on the server
 3. Copy "deriva-cookies.txt" from local to the server under the folder ".bdbag"
