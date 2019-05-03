@@ -43,7 +43,7 @@ then click the Export link towards the upper right part of the screen and choose
 
 A progress window appears saying that the BAG is being created.
 
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar.PNG" alt="export progress" width="800"/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar.PNG" alt="export progress" />
 
 Then a ZIP file is downloaded to your current directory with the metadata files describing the data (including appropriate MD5 checksums). e.g. Study_16-DW82.zip
 
