@@ -62,20 +62,27 @@ After login successfully.
 ## 3. Export source files using bdbag
 ### 3.1 Download source files on the local computer
 
-Open the command line window and run following commands, which will download all the files listed in "fetch.txt".
+Open the command line window and run following commands:
+
+To materialize the bag (e.g. download all the files listed in "fetch.txt")
 
 ```
-bdbag "download\path\Study_16-DW82.zip" --materialize 
+bdbag --materialize  "download\path\Study_16-DW82.zip" 
 ```
 
-User could also filter and only download fastq files.
+User could also download all the files with a particular file extensions (e.g. fastq.gz).
 ```
-bdbag --resolve-fetch all "download\path\Study_16-DW82" --fetch-filter filename$*fastq.gz
+bdbag --resolve-fetch all --fetch-filter filename$*fastq.gz "download\path\Study_16-DW82"
+```
+
+User could also download only the missing with a particular file extensions (e.g. fastq.gz).
+```
+bdbag --resolve-fetch missing --fetch-filter filename$*fastq.gz "download\path\Study_16-DW82"
 ```
 
 User could also filter and only download files of limited size.
 ```
-bdbag "download\path\Study_16-DW82" --resolve-fetch all --fetch-filter "length<=623874671"
+bdbag --resolve-fetch all --fetch-filter "length<=623874671" "download\path\Study_16-DW82" 
 ```
 
 for this example, the downloaded files will show up in folder "./data/asset/"
