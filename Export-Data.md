@@ -1,4 +1,4 @@
-## 0. Obtain the exported BDBAG. 
+## 1. Obtain the exported BDBAG. 
 
 The BDBAG export is available on the Search or Detail page of the data of your interest on [www.gudmap.org](https://www.gudmap.org), [www.rebuildingakidney.org](https://www.rebuildingakidney.org). For example, navigate to the record of interest e.g. https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82, 
 then click the "Export" link towards the upper right part of the screen and choose BAG.
@@ -20,7 +20,7 @@ The actual asset files are listed in the BDBAG manifest and can be downloaded us
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped.PNG" alt="export file unzipped" width="800"/>
 
  
-## 1. Download and install DERIVA Client Tools on the local computer.
+## 2. Download and install DERIVA Client Tools on the local computer.
 The DERIVA Client Tools ([deriva-client](https://github.com/informatics-isi-edu/deriva-client)) are a set of software packages that allow users to interact with DERIVA platform servers.
 
 * Windows and Mac users, please download and install bundle [here](https://github.com/informatics-isi-edu/deriva-client-bundle/releases)
@@ -42,13 +42,13 @@ if not installed, run following command
 ```
 pip install bdbag
 ```
-## 2. Login using DERIVA Authentication Agent
+## 3. Login using DERIVA Authentication Agent
 Open DERIVA Authentication Agent to log in. Run following command in command line or click the "DERIVA Authentication Agent" on Desktop.
 ```
 deriva-auth
 ```
 
-You could log in server *www.gudmap.org* or *www.rebuildingakidney.org" using different types of accounts through Globus.
+Type in the server name i.e. www.gudmap.org or www.rebuildingakidney.org to login using different types of accounts through Globus.
 
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_auth.PNG" alt="deriva login page" width="800"/>
 
@@ -59,8 +59,8 @@ After login successfully.
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_success.PNG" alt="deriva login success" width="800"/>
 
 
-## 3. Export source files using bdbag
-### 3.1 Download source files on the local computer
+## 4. Export source files using bdbag
+### 4.1 Download source files on the local computer
 
 Open the command line window and run following commands:
 
@@ -90,7 +90,7 @@ for this example, the downloaded files will show up in folder "./data/asset/"
 
 Here is the detailed instruction on how to use the bdbag command: https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
-### 3.2 Download source files on the cluster/server
+### 4.2 Download source files on the cluster/server
 1. Install bdbag on the server
 ```
 pip install bdbag
