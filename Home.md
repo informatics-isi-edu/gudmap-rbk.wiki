@@ -3,9 +3,9 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 - For GUDMAP: [help@gudmap.org](mailto:help@gudmap.org)
 - For RBK: [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
-## Using the GUDMAP/RBK Data Browser
-
-Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). Note, that the description is focusing on the GUDMAP site right now due its recent launch, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
+## Accessing the GUDMAP/RBK Data 
+- Data Browser: Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). Note, that the description is focusing on the GUDMAP site right now, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
+- Export Data: [How to export data (Draft)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Export-Data)
 
 ## Submitting Data (for members of GUDMAP and RBK)
 
