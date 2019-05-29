@@ -4,7 +4,8 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 - For RBK: [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 ## Accessing the GUDMAP/RBK Data 
-- Data Browser: Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). Note, that the description is focusing on the GUDMAP site right now, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
+- Data Browser: Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). 
+  - Note, that the description is focusing on the GUDMAP site right now, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
 - [Accessing protected human sequencing data (fastq and bam)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-human-sequencing-data)
 - Export Data: [How to export data (Draft)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Export-Data)
 
