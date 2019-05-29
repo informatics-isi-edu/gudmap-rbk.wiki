@@ -1,5 +1,5 @@
 ## Protected Human Sequencing Data ##
-The following sequencing data (fastq and bam) are protected for privacy. 
+The following sequencing data (fastq and bam) are protected in order to maintain donor privacy. 
 - Embryonic human sequencing data
 - Consented adult human sequencing data (will be made publicly available soon)
 
