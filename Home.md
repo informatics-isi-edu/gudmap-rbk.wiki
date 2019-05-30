@@ -18,8 +18,7 @@ To use our self-curation tools to add or edit data, see:
 - [Antibodies](Submitting-Antibodies)
 - [Cell Lines](Submitting-Cell-Lines)
 - [Data Collections (esp for publications!)](Submitting-Data-Collections)
-- [Histology Data](Submitting-Specimen-Data)
-- [Immunofluorescence Images](Submitting-Specimen-Data)
+- [Imaging Data (Histology, Immunofluorescence/Immunohistochemistry, In Situ Hybridization)](Submitting-Specimen-Data)
 - [Protocols](Submitting-Protocols)
 - [Sequencing Data](Submitting-Sequencing-Data)
 - [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files) (DRAFT)
@@ -31,7 +30,7 @@ For uploading your data files:
 **Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.**
 
 ## Images and Videos
-- [Thumbnail creation gudeline](Thumbnail-creation-guideline)
+- [Thumbnail creation guideline](Thumbnail-creation-guideline)
 - [Supported Video Platforms](Video-Players) 
 
 ## Data Publication and Citation 
