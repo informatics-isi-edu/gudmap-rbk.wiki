@@ -9,6 +9,11 @@ This page provides instructions for adding specimen and imaging data (such as hi
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
+## Related materials
+
+- [Tutorial slides from 5/30/2019 - Model V2](slides/Specimen-Training-20190530-slides.pptx)
+- [Webinar from 5/30/2019](https://youtu.be/J9v8N1brHcY)
+
 ## Overview of specimen data submission process
 
 The following are the basic steps you’ll take to add specimen and imaging data. Note that you will see many other possible fields/tables you can add and the more information you provide, the more discoverable is your data.
