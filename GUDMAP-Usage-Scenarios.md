@@ -1,6 +1,6 @@
 The following are descriptions of common scenarios for users on [gudmap.org](https://www.gudmap.org).
 
-# Gene Centric Scenario
+# Gene-centric Scenario
 
 Reading a paper, I come upon a gene that appears to play a role in the cap mesenchyme of the developing kidney. The gene is Six2 and I would like to see what might be informative in the GUDMAP database.
 
@@ -11,7 +11,7 @@ Reading a paper, I come upon a gene that appears to play a role in the cap mesen
 - What transcriptomic data (RNA-seq or scRNA-seq) is available that may aid in my quest?
 - For the human gene, what tools or reagents are available for me to use?
 
-# Cell population of interest
+# Cell Population of Interest
 
 Cap mesenchyme is an important cell population in the developing kidney and I want to know more.
 
