@@ -28,7 +28,7 @@ The following are the minimum requirements:
 6. [Add a **Specimen Probe Association** record](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene) if a probe was used to probe for a gene.
 7. [Add **Specimen Expression** records](#7-add-specimen-expression-record-if-gene-expression-was-scored) if gene expression was scored (for ISH).
 8. [Stages and timing for human organoid specimens](#8-stagestiming-for-human-organoid-specimens)
-9. [Review internally and then submit to the Hub](#9-submit-to-the-hub) when you’re finished via the *Curation Status* field.
+9. [Review internally and then submit to the Hub](#9-submit-and-releasing-your-data) when you’re finished via the *Curation Status* field.
 
 Here are the details for each step.
 
