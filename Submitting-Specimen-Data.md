@@ -232,6 +232,20 @@ Click the *Strength* field to choose from *uncertain*, *present*, and *not detec
 
 The click **Submit** to save the Specimen Expression record.
 
+## 8. Stages/Timing for Human Organoid Specimens
+
+Kidney organoids are derived from pluripotent stems cells (ESC or iPSC) using a variety of possible protocols. To help standardize assignment of stages of organoid development, we will adopt the convention found in the published literature. This defines the onset of induction as Day 0.
+
+- Day 0 = Induction of iPSCs or ESCs to begin differentiation (i.e. CHIR99021 added)
+
+Each protocol may vary in the rate of formation subsequent to induction, thus the protocol used for a given experiment must be clearly documented with an entered specimen. This can be a reference to a protocol in the GUDMAP database, or the published paper that details the approach (include PMCID/PMID number).
+
+
+**REFERENCES:**
+Takasato M, Er PX, Chiu HS, Maier B, Baillie GJ, Ferguson C, Parton RG, Wolvetang EJ, Roost MS, Chuva de Sousa Lopes SM, Little MH, 2015. Kidney organoids from human iPS cells contain multiple lineages and model human nephrogenesis. Nature 526, 564–568. PMID: 26444236
+
+Morizane R, Lam AQ, Freedman BS, Kishi S, Valerius MT, Bonventre JV, 2015. Nephron organoids derived from human pluripotent stem cells model kidney development and injury. Nat Biotechnol 33, 1193–1200. PMCID: PMC4747858
+
 ## 9. Submit and Releasing your Data
 
 Once you have completed the record and any internal review and are ready to submit to the Hub, edit the Specimen base record.
