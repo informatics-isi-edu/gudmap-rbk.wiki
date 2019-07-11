@@ -33,7 +33,7 @@ After you've saved your spreadsheet as an xlsx file, save another copy as CSV (t
 In this picture, both the CSV and Excel file are in the Gene_Expression folder; only the CSV file is necessary, but it's convenient to keep them together.
 
 ## Step 3: Upload the CSV file
-Follow [these instructions](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools) to upload your file, pointing the uploader at the `records` folder.
+Follow [these instructions](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools) to upload your file, pointing the uploader at the `records` subfolder.
 
 ## Step 4: Fill in any missing data
 Follow the instructions at [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) to add anatomical sites, antibodies, etc.
