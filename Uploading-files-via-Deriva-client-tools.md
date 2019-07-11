@@ -8,7 +8,7 @@ Although the process for downloading and running the above tools are different, 
 
 ### 1. Initial setup
 
-First download and install the latest version of DERIVA-Upload [here](https://github.com/informatics-isi-edu/deriva-qt/releases) (for Mac or Windows desktops) or [here](https://github.com/informatics-isi-edu/deriva-qt) (for Linux desktops).
+First download and install the latest version of the Deriva client tools [here](https://github.com/informatics-isi-edu/deriva-client).
 
 The first time you launch deriva-upload (through the applications menu on Windows or MacOS, or with the `deriva-upload` command on Linux), the tool will ask you if you want to add a server configuration. Click "yes" to bring up the "Options" screen (you can also do this at any time by clicking the "Options" button at the top of the page).
 
