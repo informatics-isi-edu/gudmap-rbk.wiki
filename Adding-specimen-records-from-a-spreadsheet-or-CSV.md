@@ -40,8 +40,8 @@ Follow [these instructions](https://github.com/informatics-isi-edu/gudmap-rbk/wi
 ## Step 4: Upload images
 To upload them one at a time through the browser, follow the instructions at [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data). To upload them in bulk, follow the instructions at [Bulk uploading image files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files).
 
-## Step 4: Fill in any missing data
+## Step 5: Fill in any missing data
 Follow the instructions at [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) to add anatomical sites, antibodies, etc.
 
-## Step 5: Update the curation status
+## Step 6: Update the curation status
 Your new records will initially be marked "In Preparation" and will be visible only to consortium members. Change their status to "Submitted" to forward them on to the biocurator for review and release.
