@@ -24,9 +24,9 @@ Important: do not change any column headings or add or delete any columns. Fill 
 ## Step 2: Create the CSV file, and put it where the deriva upload client can find it.
 After you've saved your spreadsheet as an xlsx file, save another copy as CSV (that's plain CSV, not UTF-8 CSV). In order for the upload tool to find it, you'll need to create:
 * A folder called `deriva`.
-** Within `deriva`, a folder called `records`
-*** Within `records`, a folder called `Gene_Expression`
-**** Within `Gene_Expression`, your CSV file, named `Specimen_simple.csv`.
+  * Within `deriva`, a folder called `records`
+    * Within `records`, a folder called `Gene_Expression`
+      * Within `Gene_Expression`, your CSV file, named `Specimen_simple.csv`.
 
 ![Directory structure: deriva/records/Gene_Expression/Specimen_simple.csv](https://raw.githubusercontent.com/wiki/informatics-isi-edu/gudmap-rbk/specimen-imgs/uploader/specimen_csv.png)
 
