@@ -21,6 +21,8 @@ Important: do not change any column headings or add or delete any columns. Fill 
 * Fixation - required for image data. Select a value from the drop-down menu
 * Upload_Notes - optional. Enter any free-form notes here.
 
+![CSV-to-specimen relationships](https://raw.githubusercontent.com/wiki/informatics-isi-edu/gudmap-rbk/specimen-imgs/uploader/csv_to_spec.jpeg)
+
 ## Step 2: Create the CSV file, and put it where the deriva upload client can find it.
 After you've saved your spreadsheet as an xlsx file, save another copy as CSV (that's plain CSV, not UTF-8 CSV). In order for the upload tool to find it, you'll need to create:
 * A folder called `deriva`.
