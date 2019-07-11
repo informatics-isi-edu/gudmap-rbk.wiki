@@ -37,5 +37,11 @@ In this picture, both the CSV and Excel file are in the Gene_Expression folder; 
 ## Step 3: Upload the CSV file
 Follow [these instructions](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools) to upload your file, pointing the uploader at the `records` subfolder.
 
+## Step 4: Upload images
+To upload them one at a time through the browser, follow the instructions at [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data). To upload them in bulk, follow the instructions at [Bulk uploading image files])https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files).
+
 ## Step 4: Fill in any missing data
 Follow the instructions at [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) to add anatomical sites, antibodies, etc.
+
+## Step 5: Update the curation status
+Your new records will initially be marked "In Preparation" and will be visible only to consortium members. Change their status to "Submitted" to forward them on to the biocurator for review and release.
