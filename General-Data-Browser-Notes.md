@@ -39,7 +39,7 @@ image
 
 ## How do I submit data to the Data Browser?
 
-First, if you haven't already done so, **you must ask to join the `kidney-writers` authentication group**: https://www.globus.org/app/groups/af0b4010-5b75-11e6-9575-22000aef184d/about
+First, if you haven't already done so, **you must ask to join the `kidney-writers` authentication group**: [https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
 
 Once you are approved, you will be able to login to the Data Browser with editing access. You can find more details about this process at [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources).
 

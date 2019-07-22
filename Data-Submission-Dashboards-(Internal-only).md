@@ -1,14 +1,12 @@
 Note this page describes a feature only available to those with the proper permissions.
 
-In the GUDMAP/RBK data browser, there is a menu item "Dashboards (requires login)" that offers views for GUDMAP or RBK. When you click either of those links (and login if you're not already - requires membership in the kidney-writers group LINK TBD), you'll be taken to a matrix of data records by PI and Data Type and indicating [curation status](LINK TBD) (In Preparation, Hub Attention, Released, etc).
+In the GUDMAP/RBK data browser, there is a menu item "Dashboards (requires login)" that offers views for GUDMAP or RBK. When you click either of those links (and login if you're not already - requires membership in the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)), you'll be taken to a matrix of data records by PI and Data Type and indicating [curation status](Curation-Workflow) (_In Preparation_, _Hub Attention_, _Released_, etc).
 
 This data works like other data where you can use the filtering sidebar to narrow down the results. 
 
 ## Finding and logging in to the Dashboard
 
-First you need to get to the Data Browser part of the site. Note you can do enter either from gudmap.org or rebuildingakidney.org. In either site, if you're coming from the homepage, for example, you need to click on one of the data links (ie, Search by Gene or Protocols) to get to the Data Browser part of the site. You'll know you're there when you see a navigation header like this:
-
-TBD
+First you need to get to the Data Browser part of the site. Note you can enter either from gudmap.org or rebuildingakidney.org. In either site, if you're coming from the homepage, for example, you need to click on one of the data links (ie, Search by Gene or Protocols) to get to the Data Browser part of the site. 
 
 From there, choose "Dashboards (login required)" > "GUDMAP Monthly Submission Dashboard". 
 
