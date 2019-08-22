@@ -84,8 +84,10 @@ Please follow the following file extension convention below. Remember the fastq 
 | `.bam` | bam | alignment | mandatory |
 | `.bed` | bed | positive regions | optional |
 | `.bw` | bigWig | visualization track | optional |
-| `.rpkm.csv`, `.rpkm.tsv`, or `.rpkm.txt` | csv, tsv, or txt respectively | expression value | optional |
 | `.tpm.csv`, `.tmp.tsv`, or `.tpm.txt` | csv, tsv, or txt respectively| expression value | optional |
+| `.rpkm.csv`, `.rpkm.tsv`, or `.rpkm.txt` | csv, tsv, or txt respectively | expression value | optional |
+| `.fpkm.csv`, `.fpkm.tsv`, or `.fpkm.txt` | csv, tsv, or txt respectively| expression value | optional |
+| `.ReadsPerGene.csv`, `.ReadsPerGene.tsv`, or `.ReadsPerGene.txt` | csv, tsv, or txt respectively| Reads per gene | optional |
 
 #### 4.2. Preparing your files on disk
 
