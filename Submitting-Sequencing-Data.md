@@ -78,14 +78,14 @@ Please follow the following file extension convention below. Remember the fastq 
 
 | Extension | File Type | Description (will appear in file caption) | mandatory |
 |---|---|---|---|
-| .R1.fastq.gz | FastQ | F reads | mandatory |
-| .R2.fastq.gz | FastQ | R reads | mandatory for Paired-End |
-| .I1.fastq.gz | FastQ | I1 reads | mandatory for Paired-End |
-| .bam | bam | alignment | mandatory |
-| .bed | bed | positive regions | optional |
-| .bw | bigWig | visualization track | optional |
-| .rpkm.csv/.rpkm.tsv/.rpkm.txt | csv/tsv/txt | expression value | optional |
-| .tpm.csv/.tmp.tsv/.tpm.txt | csv/tsv/txt | expression value | optional |
+| `.R1.fastq.gz` | FastQ | F reads | mandatory |
+| `.R2.fastq.gz` | FastQ | R reads | mandatory for Paired-End |
+| `.I1.fastq.gz` | FastQ | I1 reads | mandatory for Paired-End |
+| `.bam` | bam | alignment | mandatory |
+| `.bed` | bed | positive regions | optional |
+| `.bw` | bigWig | visualization track | optional |
+| `.rpkm.csv`, `.rpkm.tsv`, or `.rpkm.txt` | csv, tsv, or txt respectively | expression value | optional |
+| `.tpm.csv`, `.tmp.tsv`, or `.tpm.txt` | csv, tsv, or txt respectively| expression value | optional |
 
 #### 4.2. Preparing your files on disk
 
