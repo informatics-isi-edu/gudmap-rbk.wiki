@@ -16,7 +16,7 @@
 * [Sequencing Data](Submitting-Sequencing-Data)
 * [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files)
 * [Specimens](Submitting-Specimen-Data)
-* [Bulk uploading image files (DRAFT)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files)
+* [Bulk uploading image files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files)
 * [Bulk uploading Specimen data (DRAFT)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV)
 
 # Data Submission Process
