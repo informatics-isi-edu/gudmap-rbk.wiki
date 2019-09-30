@@ -23,7 +23,7 @@ The following are the minimum requirements:
 1. [Join (if you haven’t already) the `kidney-writers` access group.]((#1-join-the-kidney-writers-group))
 2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
-4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or use our client tools to do a bulk upload (TBD).
+4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](../Bulk-uploading-image-files).
 5. [Add an **Specimen Antibody** record](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide) if an antibody was used to stain the slide.
 6. [Add a **Specimen Probe Association** record](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene) if a probe was used to probe for a gene.
 7. [Add **Specimen Expression** records](#7-add-specimen-expression-record-if-gene-expression-was-scored) if gene expression was scored (for ISH).
@@ -146,6 +146,8 @@ To finish, you'll need to add some related records:
 ## 4. Add Image Records (all imaging data)
 
 For each image, you will need to add an Image record. 
+
+Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](../Bulk-uploading-image-files).
 
 From your base Specimen record, scroll down and find the **Images** table and click the `Add` link to the right.
 
