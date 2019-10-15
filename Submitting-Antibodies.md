@@ -201,7 +201,8 @@ To add a test-related files:
     
     ![Screenshot of the Select File button in the Create Antibody Media Files window](wiki_images/submitting-data/antibody-create-media-files-select.png)
     
-    * Fill in the rest of the fields on the form. Required fields are:
+* Please use the _Comment_ Field to paste in the summary of the test result doc from the PDF.    
+* Fill in the rest of the fields on the form. Required fields are:
       * _Principal Investigator_: Choose the name of the contact PI for your project. If their name isn't available, please contact the Hub.
       * _Curation Status_: Choose either
         * _In Preparation_ (still drafting), 
