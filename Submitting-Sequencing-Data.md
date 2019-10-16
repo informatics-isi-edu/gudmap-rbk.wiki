@@ -5,11 +5,12 @@
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data.pdf)**
 
 
-Table of content:
-  1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
-  2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#2-sequencing-data-model)
-  3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#3-create-metadata-associated-with-bio-samples-and-sequencing-assays-using-data-explorer)
-  4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#4-uploading-sequencing-and-analysis-files)
+Table of contents:
+* [Submitting sequencing data](#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
+    1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
+    2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#2-sequencing-data-model)
+    3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#3-create-metadata-associated-with-bio-samples-and-sequencing-assays-using-data-explorer)
+    4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#4-uploading-sequencing-and-analysis-files)
 * [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#data-submission-dashboard)
 * [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
 
