@@ -26,9 +26,9 @@ Note: the above convention follows the scientific data citation based on [the Na
 
 #### Citing in the Methods section
 
-In the appropriate section of the paper (usually the Methods section), add the DOI link to the data collection:
+In the appropriate section of the paper (usually the Methods section), add the DOI link to the data collection. You can use the following example paragraph as a reference for writing your own:
 
-> To increase rigor and reproducibility, the <type of data> data generated as part of this study were uploaded into the <consortium> database and are fully accessible at https://doi.org/10.25548/16-E08W [1]. 
+> To increase rigor and reproducibility, the raw sequencing data as well as analysis files generated as part of this study were uploaded into the (Re)Buildingakidney (RBK) consortium database and are fully accessible at https://doi.org/10.25548/16-E08W [1].  
 
 Where [1] is the reference number of the dataset in 1. 
 
