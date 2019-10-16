@@ -22,7 +22,7 @@ Use the following convention: `<PI Name>` GUDMAP Consortium. `<DOI ID>` (`<year>
 
 Example: McMahon, A. GUDMAP Consortium. https://doi.org/10.25548/R-ZD44 (2017)
 
-Note: the above convention follows the scientific data citation based on [the nature site](http://blogs.nature.com/scientificdata/2016/07/14/data-citations-at-scientific-data/)
+Note: the above convention follows the scientific data citation based on [the Nature site](http://blogs.nature.com/scientificdata/2016/07/14/data-citations-at-scientific-data/)
 
 #### Citing in the Methods section
 
