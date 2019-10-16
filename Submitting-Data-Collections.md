@@ -107,13 +107,13 @@ For the full length image of the screen, [click here](wiki_images/submitting-dat
 
 ## 3. Reviewing and Submitting Data Collections
 
-**Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
+Here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "In Preparation" or "PI Review"**
 
 * Make sure you are logged in.
 
 * From the navigation bar, click _Search > Collections_.
     
-* In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
+* In the faceting sidebar on the left, scroll to **Curation Status** and choose _PI Review_ and _In Preparation_. Note: Keep in mind that the data submitter may have forgotten to set the Curation Status field, in which case the status would still be _In Preparation_.
 
 * In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
 
