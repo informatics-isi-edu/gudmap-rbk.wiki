@@ -8,8 +8,14 @@ You can find complete documentation for [creating a data collection here](Submit
 2. Add all the existing data to the collection.
 3. Release your data collection by changing the Curation Status to "Release". You will also need to make sure that the Curation Status associated with the relevant data in your collection are marked as "Release". Please note that only "Release" records will be available to the public. 
  
-### Cite your data collection 
-Convention: `<PI Name>` GUDMAP Consortium. `<DOI ID>` (`<year>`)
+### Cite your data collection in the manuscript
+
+We recommend linking to these as both a reference and in the Methods section.
+
+#### Citing as a reference
+
+Use the following convention: `<PI Name>` GUDMAP Consortium. `<DOI ID>` (`<year>`)
+
   - `<PI Name>` is the name of the principal investigator e.g., McMahon, A. 
   - `<DOI ID>` is the DOI ID generated for your collection 
   - `<year>` is the year of the publication 
@@ -17,3 +23,13 @@ Convention: `<PI Name>` GUDMAP Consortium. `<DOI ID>` (`<year>`)
 Example: McMahon, A. GUDMAP Consortium. https://doi.org/10.25548/R-ZD44 (2017)
 
 Note: the above convention follows the scientific data citation based on [the nature site](http://blogs.nature.com/scientificdata/2016/07/14/data-citations-at-scientific-data/)
+
+#### Citing in the Methods section
+
+In the appropriate section of the paper (usually the Methods section), add the DOI link to the data collection:
+
+> To increase rigor and reproducibility, the <type of data> data generated as part of this study were uploaded into the <consortium> database and are fully accessible at https://doi.org/10.25548/16-E08W [1]. 
+
+Where [1] is the reference number of the dataset in 1. 
+
+
