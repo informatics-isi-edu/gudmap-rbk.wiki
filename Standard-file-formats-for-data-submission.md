@@ -56,32 +56,32 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   <tr>
     <td>Sequencing files</td>
     <td>F/R read fastq (.fastq.gz)</td>
-    <td>mandatory</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
     <td>Alignment </td>
-    <td>bam (.bam)</td>
-    <td>mandatory</td>
+    <td>BAM (.bam)</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
     <td>Positive Region</td>
-    <td>bed (.bed)</td>
-    <td>if available</td>
+    <td>BED (.bed)</td>
+    <td>If available</td>
   </tr>
   <tr>
     <td>Visualization track</td>
-    <td>bigwig (.bw)</td>
-    <td>if available</td>
+    <td>BigWig (.bw)</td>
+    <td>If available</td>
   </tr>
   <tr>
     <td>Expression value (RPKM/TPM)</td>
-    <td>text (.txt)</td>
-    <td>if available</td>
+    <td>Text (.txt)</td>
+    <td>If available</td>
   </tr>
   <tr>
     <td>Single-cell Analysis file</td>
-    <td>csv</td>
-    <td>if available</td>
+    <td>.csv</td>
+    <td>If available</td>
   </tr>
 </table>
 
@@ -97,12 +97,12 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   <tr>
     <td>H&E images</td>
     <td>High resolution image formats (from devices)</td>
-    <td>mandatory</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
-    <td>H&E images</td>
-    <td>jpeg or png for preview</td>
-    <td>if available</td>
+    <td>H&E thumbnails</td>
+    <td>.jpeg or .png for preview</td>
+    <td>If available</td>
   </tr>
 </table>
 
@@ -118,17 +118,17 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   <tr>
     <td>Immunofluorescence images </td>
     <td>High resolution image formats (from devices)</td>
-    <td>mandatory</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
     <td>Immunofluorescence videos</td>
-    <td>mp4 (in play)</td>
-    <td>if available</td>
+    <td>.mp4 (in play)</td>
+    <td>If available</td>
   </tr>
   <tr>
-    <td>Immunofluorescence images</td>
-    <td>jpeg or png for preview</td>
-    <td>if available</td>
+    <td>Immunofluorescence thumbnails</td>
+    <td>.jpeg or .png for preview</td>
+    <td>If available</td>
   </tr>
 </table>
 
@@ -143,13 +143,13 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Images</td>
-    <td>output from device (do not downsample)</td>
-    <td>mandatory</td>
+    <td>Output from device (do not downsample)</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
-    <td>Images</td>
-    <td>jpeg or png for preview</td>
-    <td>if available</td>
+    <td>Thumbnails</td>
+    <td>.jpeg or .png for preview</td>
+    <td>If available</td>
   </tr>
 </table>
 
@@ -164,13 +164,13 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Antibody test summary sheets</td>
-    <td>jpeg, png, pdf</td>
-    <td>mandatory</td>
+    <td>.jpeg, .png, .pdf</td>
+    <td>Mandatory</td>
   </tr>
   <tr>
     <td>Antibody test images</td>
-    <td>jpeg, png</td>
-    <td>mandatory</td>
+    <td>.jpeg, .png</td>
+    <td>Mandatory</td>
   </tr>
 </table>
 
@@ -185,18 +185,18 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Source publication/manuscript</td>
-    <td>pdf</td>
-    <td>if available</td>
+    <td>.pdf</td>
+    <td>If available</td>
   </tr>
   <tr>
     <td>Figure images</td>
-    <td>jpg, png</td>
-    <td>if available</td>
+    <td>.jpg, .png</td>
+    <td>If available</td>
   </tr>
   <tr>
     <td>Figure videos</td>
-    <td>mp4 (in play)</td>
-    <td>if available</td>
+    <td>.mp4 (in play)</td>
+    <td>If available</td>
   </tr>
 </table>
 
