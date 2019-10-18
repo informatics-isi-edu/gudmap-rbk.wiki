@@ -1,16 +1,29 @@
 On this page, you'll find the standard files and formats agreed upon by the GUDMAP and RBK Consortium for data submissions:
 
-### Sequencing Formats
+Table of contents:
+* [General file format requirements](#general-file-format-requirements)
+    * [Sequencing formats](#sequencing-formats)
+    * [High resolution image formats](#high-resolution-image-formats)
+    * [Thumbnail formats](#thumbnail-formats)
+    * [Video formats](#video-formats)
+* [Mandatory assets for data submission (detailed)](#mandatory-assets-for-data-submission-detailed)
+    * [Sequencing data](#sequencing-data)
+    * [H&E data](#he-data)
+    * [IHC/immunofluorescence data](#ihcimmunofluorescence-data)
+    * [In-situ hybridization (ISH) specimen](h#in-situ-hybridization-ish-specimen)
+    * [Antibodies](#antibodies)
+    * [Protocols](#[protocols)
+
+
+## General file format requirements
+
+### Sequencing formats
 
 * .fastq
-
 * .bam
 
-### Video formats
 
-* .mp4
-
-### High Resolution Image Formats 
+### High resolution image formats 
 
 * .czi
 
@@ -18,21 +31,27 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 
 * OME-TIFF
 
-### Thumbnail Format
+### Thumbnail formats
 
 * **General:** The thumbnail should highlight the area of interest in your original image. It is usually displayed on the general search page to provide quick impression of the original images.
 * **Resolution:** Make the height and width of the thumbnail 150 pixels and around 72 DPI.
 * **File format**: .png, .jpeg (Note: These are browser-supported image formats)
 
-## Mandatory assets for data submission
+### Video formats
 
-### Sequencing data (RNA-Seq, CHIP-Seq, ATAC-Seq, scRNA-seq)
+* .mp4
+
+## Mandatory assets for data submission (detailed)
+
+### Sequencing data
+
+For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>Sequencing files</td>
@@ -67,13 +86,13 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 </table>
 
 
-### H&E Data
+### H&E data
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>H&E images</td>
@@ -88,13 +107,13 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 </table>
 
 
-### IHC/Immunofluorescence Data
+### IHC/Immunofluorescence data
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>Immunofluorescence images </td>
@@ -103,7 +122,7 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
   </tr>
   <tr>
     <td>Immunofluorescence videos</td>
-    <td>Mp4 (in play)</td>
+    <td>mp4 (in play)</td>
     <td>if available</td>
   </tr>
   <tr>
@@ -118,9 +137,9 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>Images</td>
@@ -135,13 +154,13 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 </table>
 
 
-### Antibody
+### Antibodies
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>Antibody test summary sheets</td>
@@ -160,9 +179,9 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
 
 <table>
   <tr>
-    <td>File Type</td>
-    <td>Preferred File Format</td>
-    <td>Mandatory</td>
+    <th>File Type</th>
+    <th>Preferred File Format</th>
+    <th>Mandatory?</th>
   </tr>
   <tr>
     <td>Source publication/manuscript</td>
@@ -176,7 +195,7 @@ On this page, you'll find the standard files and formats agreed upon by the GUDM
   </tr>
   <tr>
     <td>Figure videos</td>
-    <td>Mp4 (in play)</td>
+    <td>mp4 (in play)</td>
     <td>if available</td>
   </tr>
 </table>
