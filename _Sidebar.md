@@ -8,6 +8,7 @@
 * [Batch Query](Batch-Query)
 
 # Submitting Data
+* [Standard files and formats for submission](Standard-file-formats-for-data-submission)
 * [Antibodies](Submitting-Antibodies)
 * [Cell Lines](Submitting-Cell-Lines)
 * [Data Collections](Submitting-Data-Collections)
