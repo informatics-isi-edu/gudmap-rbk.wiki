@@ -40,6 +40,7 @@ Table of contents:
 ### Video formats
 
 * .mp4
+* .avi
 
 ## Mandatory assets for data submission (detailed)
 
@@ -122,7 +123,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Immunofluorescence videos</td>
-    <td>.mp4 (in play)</td>
+    <td>.mp4, .avi (in play)</td>
     <td>If available</td>
   </tr>
   <tr>
@@ -195,7 +196,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Figure videos</td>
-    <td>.mp4 (in play)</td>
+    <td>.mp4, .avi (in play)</td>
     <td>If available</td>
   </tr>
 </table>
