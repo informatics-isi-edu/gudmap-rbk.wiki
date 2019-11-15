@@ -5,7 +5,26 @@ The GUDMAP/RBK repository can be accessed programmatically through command line 
 * R client library
 * [js client library](https://github.com/informatics-isi-edu/ermrestjs)
 
+## Client tools 
+- For folks that have python3 installed run  `pip install deriva-client` to install the tool. 
+- For Windows/Mac users who want bundles, download here: https://github.com/informatics-isi-edu/deriva-client-bundle/releases/latest
+- General information on deriva-client here: https://github.com/informatics-isi-edu/deriva-client  
+
 ## Command lines 
 
-### Download a BDBAG through command lines
-`deriva-download-cli dev.gudmap.org --catalog 2 ./gudmap-replicate.json ./deriva-downloads rid=16-1ZX4`
+### Download an exported BDBAG through command lines
+- Download and install Deriva.py 
+- Download the appropriate export configs  
+  - [RNASeq Replicates](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/config/replicate_export_config.json)
+  - Note: all our configs can be found [here](https://github.com/informatics-isi-edu/gudmap-rbk/tree/master/config).
+- Run the deriva-download-cli commands: 
+```
+usage: deriva-download-cli [-h] [--version] [--quiet] [--debug]
+                           [--credential-file <file>]
+                           [--token <auth-token> | --oauth2-token <oauth2-token>]
+                           [--catalog <1>]
+                           <host> <config file> <output dir> [<key=value key=value>]
+```
+For example:
+
+`deriva-download-cli www.gudmap.org --catalog 2 ./gudmap-replicate.json ./deriva-downloads rid=16-1ZX4`
