@@ -12,6 +12,7 @@ Click on the appropriate link below to request joining that group:
 | [kidney-readers](https://app.globus.org/groups/25ade6a8-6ab6-11e9-9461-0ef301d936cc/about) | This group provides read-only access to certain GUDMAP/RBK data. |
 | [rbk-internal](https://app.globus.org/groups/54109e68-2626-11e7-9ad7-22000b74c0b7/about) | This group provides access to non-restricted areas of the RBK Internal site (appropriate for lab members other than PIs).  Once you are a member of this group, you may access:  https://www.rebuildingakidney.org/internal/ |
 | [rbk-pis](https://app.globus.org/groups/617b83f0-4567-11e7-a48d-22000b100078/about) | This group provides access to all areas of the GUDMAP Internal site, including restricted content. Appropriate for PIs, NIH and EEP (and select Hub members) only.  Once you are a member of this group, you may access:  https://www.rebuildingakidney.org/internal/  https://www.rebuildingakidney.org/internal/pis/ |
+| [kpmp-writers](https://app.globus.org/groups/ffe848c2-354b-11e9-ae2c-0ee7d80087ee/about) | This group provides the ability for KPMP lab members to add and edit data on the Data Browser. Your PIs must give us confirmation by email to have you added to this group.  Once you are a member of this group, you may log in on any page under:  https://www.gudmap.org/chaise/search/ or https://www.rebuildingakidney.org/chaise/search/ . For instructions for creating data, see: https://github.com/informatics-isi-edu/gudmap-rbk/wiki |
 
 ## Step 2: Choose how to log in
 
