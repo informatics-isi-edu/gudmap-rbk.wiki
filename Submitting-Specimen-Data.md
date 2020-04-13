@@ -105,7 +105,7 @@ These fields may not be required but are useful:
 
 * **Parent Specimen:** If you've subdivided a biological sample, you can create a Specimen record for the original sample and designate it as the "parent" of the Specimen records for all the subdivided samples.
 
-* **Representative Image**: This is an optional thumbnail of the image. If you do not add one, the system will automatically select the thumbnail from the first image record.
+* **Representative Image**: This is an optional thumbnail of the image. If you do not add one, the system will automatically select the thumbnail from the first image record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 
 Once you have filled out the fields, click the **Submit** button at the top of the form. 
 
@@ -158,6 +158,8 @@ This will open the Create Record form.
 ![image alt text](specimen-imgs/image_3.png)
 
 Fill out the fields on this form. Use the **Original File URL** field to upload your image file and click `Submit` to save the record.
+
+We also recommend adding a thumbnail for this image record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 
 ### 4.1. Processing CZI files
 
