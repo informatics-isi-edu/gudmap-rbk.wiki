@@ -6,14 +6,15 @@ If you're not already familiar with the concepts and steps described in the [Sub
 Create specimen records using either the the web interface, as described in [Submitting Specimen Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data), or the bulk upload process described in [Adding specimen records from a spreadsheet or CSV](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV). Make sure you assign each record a unique Internal ID; the Internal ID is used to link image files with the corresponding Specimen records.
 
 ## Step 2: Create image files, and put them where the upload tool can find them.
-In order for the upload tool to find your image files, you'll need to create:
+In order for the upload tool to find your image files, you'll need to:
 
-* A folder called `deriva`.
-  * Within `deriva`, a folder called `images`
-    * Within `images`, your image files, each with a name of the form {internal_id}-{number}.{suffix}, where:
+* Create a folder called `deriva`.
+  * Within `deriva`, create a folder called `images`
+    * Within `images`, save your image files, each with a filename of the form `{internal_id}-{number}.{suffix}`, where:
       * {internal_id} is the same as the `Internal_ID` value of the corresponding specimen
       * {number} is a number; if you have a specimen with multiple images, this will control the order in which they're displayed (if you only have one image per specimen, just use "1").
       * {suffix} is the suffix, indicating the file type (`czi`, `jpeg`, `tiff`, etc.)
+    * Note that a hyphen (`-`) is used to separate the {internal_id} and the {number} in the image filename.
 
 ![Relationships between specimen Internal_ID values and image file names](https://raw.githubusercontent.com/wiki/informatics-isi-edu/gudmap-rbk/specimen-imgs/uploader/spec_to_files.png)
 
