@@ -58,7 +58,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
 
 ## 1. Search for the antibody you're working on
 
-* In the top navigation bar, click `Search`, select `Antibody`, then `Antibodies`. 
+* Go to https://www.gudmap.org/chaise/recordset/#2/Antibody:Antibodies@sort(Protein_Target,RID)
 
 * This will take you to the antibody search page, which you can use to find out if the antibody you're working on is already listed in our database. Start typing the name of the antibody in the search field or use the filtering sidebar on the left to narrow down the results.
 
