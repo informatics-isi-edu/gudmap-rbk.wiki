@@ -48,17 +48,19 @@ Other related tables include:
 
 <div class="page-break"></div>
 
-## Are you in the `kidney-writers` group? (Required)
+## 0. Are you in the `kidney-writers` group? (Required)
 
 If you haven't already done so, go to this link to join the group: [https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about)
 
 You can find more details about this process at [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources).
 
+**NOTE: We only use Globus for authentication, not for file or data management.**
+
 <a name="search-antibody"/>
 
 ## 1. Search for the antibody you're working on
 
-* Go to https://www.gudmap.org/chaise/recordset/#2/Antibody:Antibodies@sort(Protein_Target,RID)
+* Go to https://www.gudmap.org/chaise/recordset/#2/Antibody:Antibodies@sort(Protein_Target,RID) and log in.
 
 * This will take you to the antibody search page, which you can use to find out if the antibody you're working on is already listed in our database. Start typing the name of the antibody in the search field or use the filtering sidebar on the left to narrow down the results.
 
