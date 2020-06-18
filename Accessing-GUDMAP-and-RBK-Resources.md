@@ -58,6 +58,6 @@ You’ll receive an email notification that your membership is pending.
 
 Note that the "About" tab of the group's page should include a description of what you may access.
 
-**If you have any problems or questions, please email us at rbk-ops@rebuildingakidney.org.**
+**If you have any problems or questions, please email us at help@rebuildingakidney.org.**
 
 
