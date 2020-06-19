@@ -31,7 +31,7 @@ After logging in, you'll see an "Authentication Successful" message.
 
 To create the initial "BDBAG", go to the Detail page with the data you want, click the *Export* link towards the upper right part of the screen and choose *BDBAG (All)*.
 
-We'll use this study as an example: [https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-DW82)
+We'll use this study as an example: [https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M)
 
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_bdbag_2.png" alt="export bdbag" width="600"/>
 
