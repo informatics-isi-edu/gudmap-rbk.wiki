@@ -4,9 +4,9 @@ If there are many files or they are very large or if you want to export them to 
 
 This page describes the process and prerequisites for exporting data files via a bag (using the `bdbag` program). To read how to actually export the files, go to [Exporting data as a BDBAG](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-data-as-a-BDBAG).
 
-# What is a BAG?
+# What is a BDBAG?
 
-BDBag (Big Data Bag) is a program that allows for reliable transfer of a "bag" of digital content - in this context, a group of files that you want to export in bulk instead of clicking various links to download them individually. At this time, it is available as a command-line client (we do plan to release a GUI client in the near future).
+BDBAG (Big Data Bag) is a program that allows for reliable transfer of a "bag" of digital content - in this context, a group of files that you want to export in bulk instead of clicking various links to download them individually. At this time, it is available as a command-line client (we do plan to release a GUI client in the near future).
 
 This is a convenient method for dealing with many and/or very large files that aren’t practical for downloading via a web browser. It’s also the preferred method if you want to export files to a remote server or cluster.
 
