@@ -80,7 +80,7 @@ Please follow the following file extension convention below. Remember the fastq 
 |---|---|---|---|
 | `.R1.fastq.gz` | FastQ | F reads | mandatory |
 | `.R2.fastq.gz` | FastQ | R reads | mandatory for Paired-End |
-| `.I1.fastq.gz` | FastQ | I1 reads | mandatory for Paired-End |
+| `.I1.fastq.gz` | FastQ | I1 reads | optional |
 | `.bam` | bam | alignment | mandatory |
 | `.bed` | bed | positive regions | optional |
 | `.bw` | bigWig | visualization track | optional |
