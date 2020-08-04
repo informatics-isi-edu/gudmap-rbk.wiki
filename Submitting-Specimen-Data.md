@@ -126,6 +126,7 @@ On the new base Specimen record, you can now indicate the Anatomical Source. Amo
 ![image alt text](specimen-imgs/image_1.png)
 
 * To indicate stem cell lines, search for iPSC or hiPSC. 
+* You may enter more than one anatomical source, for example, if you entered iPSC or hiPSC, add another anatomical source and search for "podocyte", "kidney organoid", etc. 
 * To enter the cell line, click "Edit" for the Specimen record, scroll down to the Cell Line field and click the dropdown field to show available lines. Search for the cell line. If it is not available, you can click "Create new", fill in the form and click "Submit" to add it to the list.
 
 ### 3.1. To add the same anatomical source to several Specimen records
