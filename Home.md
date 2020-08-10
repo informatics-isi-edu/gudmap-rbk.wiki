@@ -26,6 +26,7 @@ To use our self-curation tools to add or edit data, see:
 - [Sequencing Data](Submitting-Sequencing-Data)
 - [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files) (DRAFT)
 - [Specimen Data](Submitting-Specimen-Data)
+- [Color Palette for Image Annotation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Color-palette-for-annotating-histological-images)
 
 For uploading your data files:
 - [Uploading Files via the DERIVA Client Tools](Uploading-files-via-Deriva-client-tools)
