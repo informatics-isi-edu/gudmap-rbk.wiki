@@ -1,5 +1,5 @@
-2020-06-02
 Todd Valerius
+2020-06-02
 
 Annotating histological images requires drawing outlines of structures on the image and adding a Class name (the anatomical term from the approved ontology). Typically there are several examples of a given structure in an image to annotate to illustrate the various perspectives a 2D section captures of a 3D tissue structure. The same color and same anatomical name are assigned in this case. These examples are collectively merged in QuPath to collapse them into a single group annotation with a Class (Term) assigned. Next, several other structures are annotated using with the same approach with each group of like structures assigned a shared color and anatomy term after being merged. The resulting annotated image will have several sets of structures labeled and named for use. 
 
