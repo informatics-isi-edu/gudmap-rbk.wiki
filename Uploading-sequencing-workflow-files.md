@@ -7,6 +7,5 @@ deriva
       \- Workflow_Runs
           \- <Study_RID>
               \- <Execution_Run_RID>
-                  \- Processed_Files
-                      \- <filename>.<extension>
+                  \- <filename>.<extension>
 ```              
