@@ -151,7 +151,7 @@ To finish, you'll need to add some related records:
 
 ## 4. Add Image Records (all imaging data)
 
-For each image, you will need to add an Image record. 
+For each image, you will need to add an Image record. Please consult this list of accepted file formats for GUDMAP/RBK data: [Standard file formats for data submission](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Standard-file-formats-for-data-submission).
 
 Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](Bulk-uploading-image-files).
 
