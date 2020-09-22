@@ -60,11 +60,14 @@ A **Study** describes high-level objectives and overall design of the experiment
     * By default, the `Curation Status` associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
     * For convenience of the data submitter, all records (e.g. Replicates, Specimen, Files) associated with an experiment will have the same `Curation Status` as the experiment. Once the experiment is released, all those related records will also be released.
     * Data submitters can control the curation status of a study and experiments within a study; a study that is released can have experiments that are released co-existing with experiments that are not.
-    * Multiple runs: if a data submitter has multiple sequencing runs per replicate, those fastq's should be concatenated prior to upload. There should be one R1 (and one R2/I1 if appropriate). See FAQ's for example code to do that. Contact the data hub for help doing this.
 
 ### 4. Uploading sequencing and analysis files
 
 According to the consortium, the fastq files and bam files are mandatory. However, data submitters are encouraged to upload corresponding analysis files if they are available.   
+
+For sequencing files, there should be one R1 (and one R2/I1 if appropriate). This constraint is required for our QC analysis. If a data submitter conducts multiple runs which generates multiple sequencing files per replicate, those fastq's should be concatenated prior to upload.  See [FAQ's](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#frequently-asked-questions) for example code to do that. Contact the data hub for further help, if needed.
+ 
+https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#frequently-asked-questions
 
 There are 2 different ways to upload files to our data repository: 
 1. Through the browser GUI. 
