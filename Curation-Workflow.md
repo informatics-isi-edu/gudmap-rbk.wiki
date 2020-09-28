@@ -1,6 +1,6 @@
 Approved curation workflow for both GUDMAP and RBK.
 
-![diagram of Curation Workflow](wiki_images/submitting-data/curation-workflow.png)
+![diagram of Curation Workflow](wiki_images/submitting-data/curation-workflow-v2.png)
 
 <a name="curation-status"/>
 
