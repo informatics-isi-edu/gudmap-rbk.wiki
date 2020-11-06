@@ -115,7 +115,7 @@ You should now see the following screen:
   <br/>
 Log in with the credentials you chose when you joined the [`kidney-writers` group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources).
 
-After logging in, you'll see an "Authentication Successful" message.
+After logging in, you'll see an "Authentication Successful" message in the bottom console window.
 
 ### 3.4 Download the data files
 
