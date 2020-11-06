@@ -115,7 +115,12 @@ You should now see the following screen:
   <br/>
 Log in with the credentials you chose when you joined the [`kidney-writers` group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources).
 
-After logging in, you'll see an "Authentication Successful" message in the bottom console window.
+After logging in, you'll see an "Authentication Successful" message:
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_success.PNG" alt="deriva login page" width="750"/>
+  <br/>
+  <br/>
 
 ### 3.4 Download the data files
 
