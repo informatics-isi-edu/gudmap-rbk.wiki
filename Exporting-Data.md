@@ -24,10 +24,11 @@ Available data files displayed on a page may be downloaded individually by click
 SCREENSHOT
 
 The "Export" button offers many more options:
-
-
+  <br />
+  <br />
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="750" style="border:3px #CCC;"/>
-
+  <br />
+  <br />
 
 * **search results (csv)**: Available on every search or detail page, this option downloads a CSV file of the metadata displayed for the search results or detail page. For search results, it will include metadata for all of the results, not just those visible on the current page.
 * **BAG/BDBAG/BDBAG (All)/BDBAG (metadata and all files)**: Available on all detail pages, clicking this options downloads a file with metadata and information about the files that are used with our tool (see below) to export the files to your desired location (locally or on a remote server). This is recommended for many files or very large files.
@@ -49,13 +50,17 @@ A BDBAG consists of a hierarchical directory containing the data files and other
 To create the initial "BDBAG", go to the detail page with the data you want, click the *Export* button towards the upper right part of the screen and choose *BDBAG*.
 
 We'll use this study as an example: [https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M)
-
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_bdbag_2.png" alt="export bdbag" width="600"/>
-
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_bdbag_2.png" alt="export bdbag" width="750"/>
+  <br/>
+  <br/>
 A progress window appears saying that the BDBAG is being created.
-
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar_2.png" alt="export progress" width="600" />
-
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar_2.png" alt="export progress" width="750" />
+  <br/>
+  <br/>
 Then a ZIP file downloads to your local environment with the metadata files describing the data (including appropriate MD5 checksums), e.g. `Study_16-WW2M.zip`. This will *not* include the actual data files themselves.
 
 **Make a note of the path to this file** - it will be used in the `bdbag` command to fetch the files.
@@ -65,9 +70,11 @@ Then a ZIP file downloads to your local environment with the metadata files desc
 If you unzip the file, you will see a list of BDBAG manifest files and folders. The "data" folder contains the exported metadata in the CSV format relevant to the record of your interest, e.g. Study.csv, Experiment.csv, etc.
 
 The actual asset files are listed in the BDBAG manifest and may be downloaded using `bdbag` commands as shown in the next step.
-
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped_2.png" alt="export file unzipped" width="800"/>
-
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped_2.png" alt="export file unzipped" width="750"/>
+  <br/>
+  <br/>
 ## 3. Download the data files
 
 Once you are in the correct authentication group and have installed the software package, you'll be able to use the exported BDBAG to download the data files to a destination.
@@ -91,15 +98,19 @@ Open the DERIVA Auth application:
 * Linux: Run `deriva-auth`.
 
 The first time you log in, you'll see a mostly-empty window:
-
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_auth_2.png" alt="deriva login page" width="800"/>
-
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/login_deriva_auth_2.png" alt="deriva login page" width="750"/>
+  <br/>
+  <br/>
 In the "Server:" field, type in `www.gudmap.org` or `www.rebuildingakidney.org` and click _Enter_ or click the _Add_ button.
 
 You should now see the following screen:
-
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/blank-auth.png" alt="deriva login page" width="800"/>
-
+  <br/>
+  <br/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/blank-auth.png" alt="deriva login page" width="750"/>
+  <br/>
+  <br/>
 Log in with the credentials you chose when you joined the [`kidney-writers` group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources).
 
 After logging in, you'll see an "Authentication Successful" message.
