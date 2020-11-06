@@ -29,7 +29,9 @@ Table of contents:
 
 * .lif 
 
-* OME-TIFF
+* OME-TIFF 
+
+**NOTE:** We require OME-TIFF for in-browser viewing of the image file through our imaging pipeline. If you upload regular TIFF files, they will be available for download but the user will *not* be able to view the image in the browser. Please contact [help@gudmap.org](mailto:help@gudmap.org) if you have questions about TIFF vs OME-TIFF.
 
 ### Thumbnail formats
 

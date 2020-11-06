@@ -19,6 +19,7 @@
 * [Specimens](Submitting-Specimen-Data)
 * [Bulk uploading image files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files)
 * [Bulk uploading Specimen data (DRAFT)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV)
+* [Color palette for image annotation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Color-palette-for-annotating-histological-images)
 
 # Data Submission Process
 * [Curation Workflow](Curation-Workflow)

@@ -125,6 +125,10 @@ On the new base Specimen record, you can now indicate the Anatomical Source. Amo
 
 ![image alt text](specimen-imgs/image_1.png)
 
+* To indicate stem cell lines, search for iPSC or hiPSC. 
+* You may enter more than one anatomical source, for example, if you entered iPSC or hiPSC, add another anatomical source and search for "podocyte", "kidney organoid", etc. 
+* To enter the cell line, click "Edit" for the Specimen record, scroll down to the Cell Line field and click the dropdown field to show available lines. Search for the cell line. If it is not available, you can click "Create new", fill in the form and click "Submit" to add it to the list.
+
 ### 3.1. To add the same anatomical source to several Specimen records
 
 This is a great shortcut if you have many Specimen records that you want to add the same Anatomical Source. You can do an anatomy search for the term and then link multiple Specimen records to it:
@@ -147,7 +151,7 @@ To finish, you'll need to add some related records:
 
 ## 4. Add Image Records (all imaging data)
 
-For each image, you will need to add an Image record. 
+For each image, you will need to add an Image record. Please consult this list of accepted file formats for GUDMAP/RBK data: [Standard file formats for data submission](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Standard-file-formats-for-data-submission#high-resolution-image-formats).
 
 Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](Bulk-uploading-image-files).
 

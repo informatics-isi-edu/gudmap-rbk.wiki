@@ -28,7 +28,7 @@ The data model has been updated on 02/01/2019 to unify the replicate and bio-sam
 ### 1. Join the `kidney-writers` group. 
 * Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). 
 * When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. 
-* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [rbk-ops@rebuildingakidney.org](mailto:rbk-ops@rebuildingakidney.org).
+* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
 ### 2. Sequencing data model 
 
@@ -58,12 +58,16 @@ A **Study** describes high-level objectives and overall design of the experiment
 * Notes:
     * Please make sure that all the relevant records are properly created. `Record Status` associated with your record will inform you whether all mandatory records are "Complete".
     * By default, the `Curation Status` associated with individual record is by default set to `In preparation` which allow you to keep refining or editing your records. It will not be released to the public. Once all the records are ready to submit, please change the `Curation Status` to "Submitted". All records that are "Complete" and "Submitted" will be routed to the bio-curator for final review and finally release to the public. Until the `Curation Status` is marked as "Release", the data will not be visible to the public.
-    * For convenience of the data submitter, all records (e.g. Replicates, Specimen, Files) associated with an experiment will have the same `Curation Status` as the experiment. Once the experiment is released, all those related records will also be released. 
-    * Data submitters can control the curation status of a study and experiments within a study; a study that is released can have experiments that are released co-existing with experiments that are not.  
+    * For convenience of the data submitter, all records (e.g. Replicates, Specimen, Files) associated with an experiment will have the same `Curation Status` as the experiment. Once the experiment is released, all those related records will also be released.
+    * Data submitters can control the curation status of a study and experiments within a study; a study that is released can have experiments that are released co-existing with experiments that are not.
 
 ### 4. Uploading sequencing and analysis files
 
 According to the consortium, the fastq files and bam files are mandatory. However, data submitters are encouraged to upload corresponding analysis files if they are available.   
+
+For sequencing files, there should be one R1 (and one R2/I1 if appropriate). This constraint is required for our QC analysis. If a data submitter conducts multiple runs which generates multiple sequencing files per replicate, those fastq's should be concatenated prior to upload.  See [FAQ's](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#frequently-asked-questions) for example code to do that. Contact the data hub for further help, if needed.
+ 
+https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#frequently-asked-questions
 
 There are 2 different ways to upload files to our data repository: 
 1. Through the browser GUI. 
@@ -80,7 +84,7 @@ Please follow the following file extension convention below. Remember the fastq 
 |---|---|---|---|
 | `.R1.fastq.gz` | FastQ | F reads | mandatory |
 | `.R2.fastq.gz` | FastQ | R reads | mandatory for Paired-End |
-| `.I1.fastq.gz` | FastQ | I1 reads | mandatory for Paired-End |
+| `.I1.fastq.gz` | FastQ | I1 reads | optional |
 | `.bam` | bam | alignment | mandatory |
 | `.bed` | bed | positive regions | optional |
 | `.bw` | bigWig | visualization track | optional |
@@ -229,10 +233,19 @@ _Answer_**: You can run the following command on the shell prompt to rename file
 ``` 
 
 
-**Question**: CellRange software expects the sequencing files to be in the form of `*.R1_001.fastq.gz`. How do I change the file names from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
+**Question**: CellRanger software expects the sequencing files to be in the form of `*.R1_001.fastq.gz`. How do I change the file names from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
 
 _Answer_: You can run the following command on the shell prompt to rename files in bulk. 
 ```
 # to change *.R1.fastq.gz to *.R1_001.fastq.gz
 > for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1.fastq.gz$/.R1_001.fastq.gz/'); done
 ``` 
+**Question**: I have multiple sequencing runs per replicate, so I have multiple R1.fastq.gz. How do I combine these?
+
+_Answer_: You can run the following command in the shell prompt to combine R1.fastq.gz files into one.
+```
+# to combine *.R1.fastq.gz to one R1.fastq.gz
+# rename all the the files you want to combine to match <something>.R1.fastq.gz
+# this code will combine all files that match that naming convention in that folder... so don't mix replicates
+> cat *.R1.fastq.gz > RID_concat.R1.fastq.gz
+```
