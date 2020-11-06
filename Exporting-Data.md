@@ -19,14 +19,16 @@
 
 ## 1. Export Options
 
-Available data files displayed on a page may be downloaded individually by clicking the link.
-
-SCREENSHOT
-
+Available data files displayed on a page may be downloaded individually by clicking the link (indicated by the download icon): 
+  <br />
+  <br />
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/download-link.png" alt="export button" width="750"/>
+  <br />
+  <br />
 The "Export" button offers many more options:
   <br />
   <br />
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="750" style="border:3px #CCC;"/>
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="750"/>
   <br />
   <br />
 
@@ -35,7 +37,7 @@ The "Export" button offers many more options:
 * **GEO Excel**: Available on Study detail pages only (under Sequencing and Metabolomics links). Exports an Excel spreadsheet with metadata suitable for uploading to GEO.
 * **GEO BDBAG (GEO excel and sequencing files)**: Available on Study detail pages only (under Sequencing and Metabolomics links). Exports an Excel spreadsheet with metadata and BDBAG (to be used with our tool, see below) suitable for uploading to GEO.
 
-To use the "BDBAG" or "GEO BDBAG" option, follow the instructions on the rest of the page.
+**To use the "BDBAG" or "GEO BDBAG" option, follow the instructions on the rest of the page.**
 
 ## 2. Export the BDBAG
 
