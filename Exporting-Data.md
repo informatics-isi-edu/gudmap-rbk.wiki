@@ -25,7 +25,9 @@ SCREENSHOT
 
 The "Export" button offers many more options:
 
-SCREENSHOT of Export button
+
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="895"/>
+
 
 * **search results (csv)**: Available on every search or detail page, this option downloads a CSV file of the metadata displayed for the search results or detail page. For search results, it will include metadata for all of the results, not just those visible on the current page.
 * **BAG/BDBAG/BDBAG (All)/BDBAG (metadata and all files)**: Available on all detail pages, clicking this options downloads a file with metadata and information about the files that are used with our tool (see below) to export the files to your desired location (locally or on a remote server). This is recommended for many files or very large files.
