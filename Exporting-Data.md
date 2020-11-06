@@ -1,31 +1,50 @@
-Available data files may be downloaded individually by clicking each link.
 
-However, if there are many files or they are very large or if you want to export them to a remote cluster/server, you will need to export a "BDBAG" of content that represents information about the files, including their locations, and then use our tool to download (ie, materialize) the files.
+**On this page:**
+* [1. Export options](#1-export-options)
+* [2. Export the BDBAG](#2-export-the-bdbag)
+  * [2.1 What is a BDBAG?](#21-what-is-a-bdbag)
+  * [2.2 Create the BDBAG](#22-create-the-bdbag)
+  * [2.3 Contents of a BDBAG](#23-contents-of-a-bdbag)
+* [3. Download the data files](#3-download-the-data-files)
+  * [3.1 Join the `kidney-writers` Globus group](#31-join-the-kidney-wrters-globus-group)
+  * [3.2 Download and install DERIVA Client](#32-download-and-install-deriva-client)
+  * [3.3 Authenticate with DERIVA Auth](#33-authenticate-with-deriva-auth)
+  * [3.4 Download the data files](#34-download-the-data-file)
+    * [3.4.1 Download to your local computer](#341-download-to-your-local-computer)
+    * [3.4.2 Download to a remote cluster/server](#342-download-to-a-remote-cluster-server)
+* [4. Troubleshooting](#4-troubleshooting)
+  * [4.1 If you used DERIVA Auth but are still getting an error that you are not allowed to download data](#41-if-you-used-deriva-auth-but-are-still-getting-an-error-that-you-are-not-allowed-to-download-data)
+  * [4.2 If your BDBAG export failed](#42-if-your-bdbag-export-failed)
+  * [4.3 If you want to verify you received all of the files in the BDBAG](#43-if-you-want-to-verify-you-received-all-of-the-files-in-the-bdbag)
+
+## 1. Export Options
+
+Available data files displayed on a page may be downloaded individually by clicking the link.
+
+SCREENSHOT
+
+The "Export" button offers many more options:
+
+SCREENSHOT of Export button
+
+* **search results (csv)**: Available on every search or detail page, this option downloads a CSV file of the metadata displayed for the search results or detail page. For search results, it will include metadata for all of the results, not just those visible on the current page.
+* **BAG/BDBAG/BDBAG (All)/BDBAG (metadata and all files)**: Available on all detail pages, clicking this options downloads a file with metadata and information about the files that are used with our tool (see below) to export the files to your desired location (locally or on a remote server). This is recommended for many files or very large files.
+* **GEO Excel**: Available on Study detail pages only (under Sequencing and Metabolomics links). Exports an Excel spreadsheet with metadata suitable for uploading to GEO.
+* **GEO BDBAG (GEO excel and sequencing files)**: Available on Study detail pages only (under Sequencing and Metabolomics links). Exports an Excel spreadsheet with metadata and BDBAG (to be used with our tool, see below) suitable for uploading to GEO.
+
+To use the "BDBAG" or "GEO BDBAG" option, follow the instructions on the rest of the page.
+
+## 2. Export the BDBAG
+
+### 2.1 What is a BDBAG?
 
 **BDBAG (Big Data Bag)** is a program that allows for reliable transfer of a "bag" of digital content - in this context, a group of files that you want to export in bulk. At this time, it is available as a command-line client (we do plan to release a GUI client in the near future).
 
-A BDBAG consists of a hierarchical directory containing the data files and other accompanying metadata files that enable and document the secure transfer of the BDBAG to your chosen location. This provides verification that you have all the files you were trying to export AND that they were not corrupted in the process.
+A BDBAG consists of a hierarchical directory containing the data files and other accompanying metadata files that enable and document the **secure** transfer of the BDBAG to your chosen location. This provides **verification** that you have all the files you were trying to export AND that they were not corrupted in the process.
 
-**On this page:** (will add links once we agree on page structure)
-* 1 Export the BDBAG
-  * 1.1 Contents of a BDBAG
-* 2 Download the data files
-  * 2.1 Join the `kidney-writers` Globus group
-  * 2.2 Download and install DERIVA Client
-  * 2.3 Authenticate with DERIVA Auth
-  * 2.4 Download the data files
-    * 2.4.1 Download to your local computer
-    * 2.4.2 Download to a remote cluster/server
-* 3 Troubleshooting
-  * 3.1 If you used DERIVA Auth but are still getting an error that you are not allowed to download data
-  * 3.2 If your bag export failed
-  * 3.3 If you want to verify you received all of the files in the bag
+### 2.2 Create the BDBAG
 
-### What is a BDBAG?
-
-## 1. Export the BDBAG
-
-To create the initial "BDBAG", go to the Detail page with the data you want, click the *Export* link towards the upper right part of the screen and choose *BDBAG (All)*.
+To create the initial "BDBAG", go to the detail page with the data you want, click the *Export* button towards the upper right part of the screen and choose *BDBAG*.
 
 We'll use this study as an example: [https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M)
 
@@ -35,11 +54,11 @@ A progress window appears saying that the BDBAG is being created.
 
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_progress_bar_2.png" alt="export progress" width="600" />
 
-Then a ZIP file downloads to your local environment (for example, your "Downloads" directory) with the metadata files describing the data (including appropriate MD5 checksums). e.g. Study_16-WW2M.zip. This will *not* include the data files.
+Then a ZIP file downloads to your local environment with the metadata files describing the data (including appropriate MD5 checksums), e.g. `Study_16-WW2M.zip`. This will *not* include the actual data files themselves.
 
-**Make a note of the path to this file** - it will be the argument for the `bdbag` command used to fetch the files.
+**Make a note of the path to this file** - it will be used in the `bdbag` command to fetch the files.
 
-### 1.1 Contents of a BDBAG
+### 2.3 Contents of a BDBAG
 
 If you unzip the file, you will see a list of BDBAG manifest files and folders. The "data" folder contains the exported metadata in the CSV format relevant to the record of your interest, e.g. Study.csv, Experiment.csv, etc.
 
@@ -47,22 +66,22 @@ The actual asset files are listed in the BDBAG manifest and may be downloaded us
 
 <img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_unzipped_2.png" alt="export file unzipped" width="800"/>
 
-## 2. Download the data files
+## 3. Download the data files
 
 Once you are in the correct authentication group and have installed the software package, you'll be able to use the exported BDBAG to download the data files to a destination.
 
-### 2.1 Join the `kidney-writers` Globus group
+### 3.1 Join the `kidney-writers` Globus group
 
 GUDMAP and RBK use Globus for authentication and authorization. If you have not already done so, please follow the instructions for [Accessing GUDMAP and RBK Resources here](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources) and request to join the `kidney-writers` group.
 
-### 2.2 Download and install DERIVA Client
+### 3.2 Download and install DERIVA Client
 
-[DERIVA Client](https://github.com/informatics-isi-edu/deriva-client) is a set of software packages that includes the BDBag command line program (bdbag) for downloading the files and DERIVA Auth for authenticating your downloads. (Note that there are other programs within this package that are useful for data submitters, such as the upload program.)
+[DERIVA Client](https://github.com/informatics-isi-edu/deriva-client) is a set of software packages that includes the BDBag command line program (`bdbag`) for downloading the files and DERIVA Auth for authenticating your downloads. (Note that there are other programs within this package that are useful for data submitters, such as the upload program.)
 
-* Windows and Mac users/those who prefer a more "turnkey" installation: installers are available [here](https://github.com/informatics-isi-edu/deriva-client-bundle/releases/latest).
-* Linux users: DERIVA Client is built on Python and is available via the command "pip install deriva-client". A Python 3.5.4 or greater system installation is required. The latest stable version of Python is recommended. Detailed installation instructions are available [here](https://github.com/informatics-isi-edu/deriva-client#deriva-client).
+* Windows and Mac users or those who prefer a more "turnkey" installation: installers are available [here](https://github.com/informatics-isi-edu/deriva-client-bundle/releases/latest).
+* Linux users: DERIVA Client is built on Python and is available via the command `pip install deriva-client`. A Python 3.5.4 or greater system installation is required. The latest stable version of Python is recommended. Detailed installation instructions are available [here](https://github.com/informatics-isi-edu/deriva-client#deriva-client).
 
-### 2.3 Authenticate with DERIVA Auth
+### 3.3 Authenticate with DERIVA Auth
 
 Open the DERIVA Auth application:
 
@@ -83,25 +102,25 @@ Log in with the credentials you chose when you joined the [`kidney-writers` grou
 
 After logging in, you'll see an "Authentication Successful" message.
 
-### 2.4 Download the data files
+### 3.4 Download the data files
 
 The following describe two methods of downloading the data files: to your local computer and to a remote server.
 
-#### 2.4.1 Download to your local computer
+#### 3.4.1 Download to your local computer
 
 **If you used a Window/Mac installer to install DERIVA Client**, go to the "DERIVA Client Tools" folder on your computer and open "DERIVA Command Line Applications". This will display a special Terminal window to run your BDBag commands.
 
 Run the following command to export (i.e., materialize) the data and download them to the current directory:
 
 ```
-bdbag download\path\Study_16-WW2M.zip --materialize
+bdbag download\path\to\Study_16-WW2M.zip --materialize
 ```
 
-This program outputs messages as it extracts the bag, looks up the remote addresses of the data files and downloads each file. This program also automatically performs **full validation** of the files after they have been downloads.
+This program outputs messages as it extracts the bag, looks up the remote addresses of the data files and downloads each file. This program also automatically performs **full validation** of the files after they have been downloaded.
 
 The downloaded files are located in the folder `./data/asset/` relevant to the current directory.
 
-You can refine the download options further with the following options.
+You may refine the download options further with the following options.
 
 ##### To download only files with a particular file extension (e.g. .fastq.gz)...
 
@@ -132,9 +151,9 @@ You may find the complete list of command line options here:
 
 https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line-interface-cli
 
-#### 2.4.2 Download to a remote cluster/server
+#### 3.4.2 Download to a remote cluster/server
 
-If you want to download data files to a remote cluster or server, you will need to install the DERIVA Client tools on the remote environment as well as locally. The following instructions assume you have already installed DERIVA Client locally (as described in [2.2 Download and install DERIVA Client](#)).
+If you want to download data files to a remote cluster or server, you will need to install the DERIVA Client tools on the remote environment as well as locally. The following instructions assume you have already installed DERIVA Client locally (as described in [3.2 Download and install DERIVA Client](#32-download-and-install-deriva-client)).
 
 A Python 3.5.4 or greater system installation is required to use the client tools. The latest stable version of Python is recommended.
 
@@ -151,21 +170,21 @@ pip install bdbag
 
 4. Copy the downloaded and unzipped BDBag folder (e.g. "Study_16-WW2M") to the remote server.
 
-5. SSH to the remote server and run the `bdbag` commands from [2.4.1 Download to your local computer](#).
+5. SSH to the remote server and run the `bdbag` commands from [3.4.1 Download to your local computer](#341-download-to-your-local-computer).
 
 
-## Troubleshooting
+## 4. Troubleshooting
 
-### If you used DERIVA Auth but are still getting an error that you are not allowed to download data
+### 4.1 If you used DERIVA Auth but are still getting an error that you are not allowed to download data
 
 Make sure that you logged in to the right server! This is more possible if you are using this procedure on different websites - you want to make sure that you are logging in to the correct website. Make sure to double-check the content of the "Server" field in DERIVA Auth.
 
-### If your bag export failed
+### 4.2 If your BDBAG export failed
 
 BDBag keeps track of what files were exported. If the transfer is interrupted, it will re-try several times.
 
 If the transfer completely stops, you can rerun the same command with the option `--missing` and it will only get the appropriately missing files.
 
-### If you want to verify you received all of the files in the bag
+### 4.3 If you want to verify you received all of the files in the BDBAG
 
 Re-run your BDBag command with `--validate full` at the end to confirm the data integrity.
