@@ -133,7 +133,7 @@ The following describe two methods of downloading the data files: to your local 
 Run the following command to export (i.e., materialize) the data and download them to the current directory:
 
 ```
-bdbag download\path\to\Study_16-WW2M.zip --materialize
+bdbag download\path\Study_16-WW2M.zip --materialize
 ```
 
 This program outputs messages as it extracts the bag, looks up the remote addresses of the data files and downloads each file. This program also automatically performs **full validation** of the files after they have been downloaded.
