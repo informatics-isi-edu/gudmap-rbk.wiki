@@ -20,7 +20,7 @@ The following are the basic steps you’ll take to add specimen and imaging data
 
 The following are the minimum requirements:
 
-1. [Join (if you haven’t already) the `kidney-writers` access group.]((#1-join-the-kidney-writers-group))
+1. [Join (if you haven’t already) the `kidney-writers` access group.](#1-join-the-kidney-writers-group)
 2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
 4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](Bulk-uploading-image-files).
