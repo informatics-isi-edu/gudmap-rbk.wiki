@@ -20,11 +20,11 @@ The following are the basic steps you’ll take to add specimen and imaging data
 
 The following are the minimum requirements:
 
-1. [Join (if you haven’t already) the `kidney-writers` access group.]((#1-join-the-kidney-writers-group))
+1. [Join (if you haven’t already) the `kidney-writers` access group.](#1-join-the-kidney-writers-group)
 2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
 4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](Bulk-uploading-image-files).
-5. [Add an **Specimen Antibody** record](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide) if an antibody was used to stain the slide.
+5. [Add a **Specimen Antibody** record](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide) if an antibody was used to stain the slide.
 6. [Add a **Specimen Probe Association** record](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene) if a probe was used to probe for a gene.
 7. [Add **Specimen Expression** records](#7-add-specimen-expression-record-if-gene-expression-was-scored) if gene expression was scored (for ISH).
 8. [Stages and timing for human organoid specimens](#8-stagestiming-for-human-organoid-specimens)
@@ -49,7 +49,9 @@ The first thing you’ll do is create the base metadata record which describes t
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
-1. Go to a _Specimen_ data page and log in: _Search > Gene Expression > Specimens_ or use this link: [For GUDMAP](https://www.gudmap.org/chaise/recordset/#2/Gene_Expression:Specimen/*::facets::N4IghgdgJiBcDaoDOB7ArgJwMYFM6JHQBcAjdafEAcRwhwH0BRADwAcMckkBLFCEADQgAyqxxZuAW1r0AglzABPegBVFY+gDMA1jkUgAugF8hAOTDTDQrAAsU3XEkoAJbkiIoANigDm+oQCSws6CIAHOAMKGRsZAA@sort(Stage_Ordinal,RID)).
+Make sure you are logged in.
+
+1. Go to a _Specimen_ data page and log in: _Search > Gene Expression > Specimens_ or [use this link](https://www.rebuildingakidney.org/chaise/recordset/#2/Gene_Expression:Specimen@sort(RCT::desc::,Stage_Ordinal,RID)).
 
 2. Log in and then click + **Create** in the header.
 
@@ -79,7 +81,7 @@ Required fields - click the dropdown field and choose the appropriate value:
 
     * **Embedding**
 
-* **Curation Status**: Your relevant choices are *In Preparation* (ie, draft mode), *PI Review* (whatever your internal final level of review is), and *Submitted* (when you are finished and ready to send to the Hub for further curation before we release it). For more information, see 
+* **Curation Status**: The default is *In Preparation* which is draft mode and will only be viewable by other Consortium members who are logged in. *PI Review* is also available if your internal process would like to indicate records ready for the PI to review. Once you are finished and ready for the Hub to review for further curation, change this field to *Submitted*. For more information, see [Curation Workflow](Curation-Workflow) 
 
 * **Principal Investigator**: Choose the appropriate Principal Investigator. If your PI is not on the list, click the plus sign just to the top right of the list to create a new record for them.
 
@@ -109,13 +111,13 @@ These fields may not be required but are useful:
 
 * **Representative Image**: This is an optional thumbnail of the image. If you do not add one, the system will automatically select the thumbnail from the first image record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 
-Once you have filled out the fields, click the **Submit** button at the top of the form. 
+Once you have filled out the fields, click the **Submit** button at the top of the form to save the record.
 
 <div class="page-break"></div>
 
 ### Tips for navigating the base Specimen record 
 
-* The Contents sidebar (on the right) is a table of contents of all associated records for the Specimen.
+* The Sections sidebar (on the left) is a "table of contents" of all associated records for the Specimen.
 
 * The default is to show all possible records that you could link to the Specimen. To hide the empty ones, click "Hide Empty Records" in the header.
 
@@ -135,17 +137,19 @@ This is a great shortcut if you have many Specimen records that you want to add 
 
 1. Go to _Search > Anatomy Terms > Faceted Search_ in the menu. 
 2. Search or filter to find the anatomical term you need and click its eye icon.
-3. Click `Specimens` in the right Content sidebar or scroll down to that section, then click `Add` to the right of the table.
+3. Click `Specimens` in the left Sections sidebar or scroll down to that section, then click `Add` to the right of the table.
 4. In this window, you can filter or search for your Specimens, select the ones you want to associate with this anatomical term, and click `Submit`.
 
 ## Add related records
 
 To finish, you'll need to add some related records:
 
-* For all imaging data types, you'll need to add at least one Image record.
-* If an antibody was used to stain the slide, you'll need to add an Antibody record.
-* If a probe was used to probe for a gene, you'll need to add a Probe record.
-* If you examined the slide and scored expression values (_present, not present_, etc.) for a gene, you'll need to add Specimen Expression records.
+* For all imaging data types, you must add at least one Image record.
+* If an antibody was used to stain the slide, add an Antibody record.
+* If a probe was used to probe for a gene, add a Probe record.
+* If you examined the slide and scored expression values (_present, not present_, etc.) for a gene, add Specimen Expression records.
+
+The following sections describe how to add these types of records.
 
 <div class="page-break"></div>
 
@@ -163,7 +167,7 @@ This will open the Create Record form.
 
 ![image alt text](specimen-imgs/image_3.png)
 
-Fill out the fields on this form. Use the **Original File URL** field to upload your image file and click `Submit` to save the record.
+Fill out the fields on this form. Use the **Original File** field to upload your image file and click `Submit` to save the record.
 
 We also recommend adding a thumbnail for this image record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 
@@ -189,7 +193,7 @@ If uploading more than one image record, you can click the plus sign (+) to open
 
 Tip: If you are using similar field values - fill in the values of the field before you click the plus sign and those values will propagate to the duplicate record forms.
 
-If you decide you do not want that one of the records, just click the x icon to delete. A popup window will ask you to confirm you want to delete the record.
+If you decide you do not want one of the records, just click the x icon to delete. 
 
 ![image alt text](specimen-imgs/image_6.png)
 
@@ -201,15 +205,11 @@ Go to the *Specimen Antibody* table and click `Add` to add an antibody.
 
 ![image alt text](specimen-imgs/image_7.png)
 
-The *Create Record* form for the Specimen Antibody appears. 
-
-![image alt text](specimen-imgs/image_8.png)
+The *Create New Specimen Antibody* form appears. 
 
 Many of the fields on this page are automatically generated. The important thing to fill out her is the *Antibody RID* to indicate the antibody company. Click the field to see a list of companies.
 
-![image alt text](specimen-imgs/image_9.png)
-
-If you do not see the antibody company listed, click the plus (+) sign to add it.
+If you do not see the antibody company listed, click the plus "Create New" button to add it.
 
 ![image alt text](specimen-imgs/image_10.png)
 
@@ -227,7 +227,7 @@ Here is how it looks after adding a probe to the Specimen Association Table:
 
 ![image alt text](specimen-imgs/image_12.png)
 
-## 7. Add Specimen Expression record (if gene expression was scored)
+## 7. Add Specimen Expression record if gene expression was scored
 
 For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click `Add`.
 
