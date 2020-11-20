@@ -55,7 +55,7 @@ Make sure you are logged in.
 
 2. Log in and then click + **Create** in the header.
 
-![image alt text](specimen-imgs/image_0.png)
+[![Screenshot of the Create button](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-record-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-record.png)
 
 3. Fill out the form fields. 
 
