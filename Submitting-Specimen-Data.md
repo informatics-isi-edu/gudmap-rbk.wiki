@@ -1,9 +1,9 @@
 <!-- uncomment when generating PDF in Atom
 # Submitting Specimen and Imaging Data (H&E, IF, ISH, etc)
 -->
-<!-- comment out when generating PDF in Atom -->
+<!-- comment out when generating PDF in Atom
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data.pdf)**
-
+-->
 
 This page provides instructions for adding specimen and imaging data (such as histology, immunohistochemical, in situ hybridization images, etc) to the GUDMAP/RBK Data Explorer.
 
