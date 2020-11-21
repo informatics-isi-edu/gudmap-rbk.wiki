@@ -125,7 +125,7 @@ Once you have filled out the fields, click the **Submit** button at the top of t
 
 On the new base Specimen record, you can now indicate the Anatomical Source. In the summary section towards the top of the page, look for "Anatomical Source". To the right of this field, click the `Add record` button. Start typing a term and choose your term from the list, then click **Submit**.
 
-[![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source.png)
+[![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source.png)
 
 * To indicate stem cell lines, search for iPSC or hiPSC.
 * You may enter more than one anatomical source, for example, if you entered iPSC or hiPSC, add another anatomical source and search for "podocyte", "kidney organoid", etc.
