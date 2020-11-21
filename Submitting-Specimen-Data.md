@@ -1,4 +1,4 @@
-<!-- uncomment when generating PDF in Atom 
+<!-- uncomment when generating PDF in Atom
 # Submitting Specimen and Imaging Data (H&E, IF, ISH, etc)
 -->
 <!-- comment out when generating PDF in Atom -->
@@ -36,8 +36,8 @@ Here are the details for each step.
 
 * Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) by [clicking on this link](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). Note: We use Globus for authentication.
 
-* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. 
-We recommend using an existing credential if that is available. 
+* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID.
+We recommend using an existing credential if that is available.
 
 * For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources). If you have *any* problems, please email [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
@@ -45,7 +45,7 @@ NOTE: We only use Globus for authentication, not for file or data management. On
 
 ## 2. Create a **Specimen** record
 
-The first thing you’ll do is create the base metadata record which describes the Specimen (slide). A specimen is a unit of tissue from a single organism (person/mouse/zebrafish). 
+The first thing you’ll do is create the base metadata record which describes the Specimen (slide). A specimen is a unit of tissue from a single organism (person/mouse/zebrafish).
 
 Once you create this, then you’ll add the Specimen data (ie, upload image files) and link it to this record.
 
@@ -57,9 +57,9 @@ Make sure you are logged in.
 
 [![Screenshot of the Create button](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-record-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-record.png)
 
-3. Fill out the form fields. 
+3. Fill out the form fields.
 
-There are a few fields that are required or you may not save the form (these are indicated with the red asterisk *). 
+There are a few fields that are required or you may not save the form (these are indicated with the red asterisk *).
 
 However, we recommend filling in as many fields as possible. **The more fields you fill out the more ways users can find your data**. For example, if you include the species and age stage, then this data will show up for Specimen searches for that specific species and age stage.
 
@@ -81,7 +81,7 @@ Required fields - click the dropdown field and choose the appropriate value:
 
     * **Embedding**
 
-* **Curation Status**: The default is *In Preparation* which is draft mode and will only be viewable by other Consortium members who are logged in. *PI Review* is also available if your internal process would like to indicate records ready for the PI to review. Once you are finished and ready for the Hub to review for further curation, change this field to *Submitted*. For more information, see [Curation Workflow](Curation-Workflow) 
+* **Curation Status**: The default is *In Preparation* which is draft mode and will only be viewable by other Consortium members who are logged in. *PI Review* is also available if your internal process would like to indicate records ready for the PI to review. Once you are finished and ready for the Hub to review for further curation, change this field to *Submitted*. For more information, see [Curation Workflow](Curation-Workflow)
 
 * **Principal Investigator**: Choose the appropriate Principal Investigator. If your PI is not on the list, click the plus sign just to the top right of the list to create a new record for them.
 
@@ -115,7 +115,7 @@ Once you have filled out the fields, click the **Submit** button at the top of t
 
 <div class="page-break"></div>
 
-### Tips for navigating the base Specimen record 
+### Tips for navigating the base Specimen record
 
 * The Sections sidebar (on the left) is a "table of contents" of all associated records for the Specimen.
 
@@ -123,19 +123,19 @@ Once you have filled out the fields, click the **Submit** button at the top of t
 
 ## 3. Add the Anatomical Source
 
-On the new base Specimen record, you can now indicate the Anatomical Source. Among the top rows of the record, look for "Anatomical Source". To the right of this field, click the `Add` button. Start typing a term and choose your term from the list, then click **Submit**.
+On the new base Specimen record, you can now indicate the Anatomical Source. In the summary section towards the top of the page, look for "Anatomical Source". To the right of this field, click the `Add record` button. Start typing a term and choose your term from the list, then click **Submit**.
 
-![image alt text](specimen-imgs/image_1.png)
+[![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-anatomical-source.png)
 
-* To indicate stem cell lines, search for iPSC or hiPSC. 
-* You may enter more than one anatomical source, for example, if you entered iPSC or hiPSC, add another anatomical source and search for "podocyte", "kidney organoid", etc. 
+* To indicate stem cell lines, search for iPSC or hiPSC.
+* You may enter more than one anatomical source, for example, if you entered iPSC or hiPSC, add another anatomical source and search for "podocyte", "kidney organoid", etc.
 * To enter the cell line, click "Edit" for the Specimen record, scroll down to the Cell Line field and click the dropdown field to show available lines. Search for the cell line. If it is not available, you can click "Create new", fill in the form and click "Submit" to add it to the list.
 
 ### 3.1. To add the same anatomical source to several Specimen records
 
 This is a great shortcut if you have many Specimen records that you want to add the same Anatomical Source. You can do an anatomy search for the term and then link multiple Specimen records to it:
 
-1. Go to _Search > Anatomy Terms > Faceted Search_ in the menu. 
+1. Go to _Search > Anatomy Terms > Faceted Search_ in the menu.
 2. Search or filter to find the anatomical term you need and click its eye icon.
 3. Click `Specimens` in the left Sections sidebar or scroll down to that section, then click `Add` to the right of the table.
 4. In this window, you can filter or search for your Specimens, select the ones you want to associate with this anatomical term, and click `Submit`.
@@ -159,13 +159,13 @@ For each image, you will need to add an Image record. Please consult this list o
 
 Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](Bulk-uploading-image-files).
 
-From your base Specimen record, scroll down and find the **Images** table and click the `Add` link to the right.
+From your base Specimen record, scroll down and find the **Images** table and click the `Add record` button to the right.
 
-![image alt text](specimen-imgs/image_2.png)
+[![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image.png)
 
-This will open the Create Record form.
+This will open the **Create new Image** form.
 
-![image alt text](specimen-imgs/image_3.png)
+[![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-image-form-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-image-form.png)
 
 Fill out the fields on this form. Use the **Original File** field to upload your image file and click `Submit` to save the record.
 
@@ -185,33 +185,31 @@ In the future, we plan to support 3D viewing. Until then, users will need to dow
 
 ### Batch Add Image Records
 
-If uploading more than one image record, you can click the plus sign (+) to open multiple records. 
+If uploading more than one image record, you can click the `Clone` button to open multiple records.
 
-![image alt text](specimen-imgs/image_4.png)
+[![Screenshot of the Clone button](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-clone-button-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-clone-button.png)
 
-![image alt text](specimen-imgs/image_5.png)
+[![Screenshot of examples of cloned forms](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-clone-example-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-clone-example.png)
 
-Tip: If you are using similar field values - fill in the values of the field before you click the plus sign and those values will propagate to the duplicate record forms.
+**Tip:** If you are using similar field values - fill in the values of the field before you click the plus sign and those values will propagate to the duplicate record forms.
 
-If you decide you do not want one of the records, just click the x icon to delete. 
-
-![image alt text](specimen-imgs/image_6.png)
+If you decide you do not want one of the records, just click the `X` icon to delete.
 
 When you are finished, click **Submit** to save the record.
 
 ## 5. Add an Antibody record if an antibody was used to stain the slide
 
-Go to the *Specimen Antibody* table and click `Add` to add an antibody. 
+Go to the *Specimen Antibody* table and click `Add record` to add an antibody.
 
-![image alt text](specimen-imgs/image_7.png)
+[![Screenshot of examples of cloned forms](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-antibody-record-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-antibody-record.png)
 
-The *Create New Specimen Antibody* form appears. 
+The *Create new Specimen Antibody* form appears.
 
-Many of the fields on this page are automatically generated. The important thing to fill out her is the *Antibody RID* to indicate the antibody company. Click the field to see a list of companies.
+Many of the fields on this page are automatically generated. The important thing to fill out here is the *Antibody RID* to indicate the company. Click the field to see a list of existing companies in the catalog.
 
-If you do not see the antibody company listed, click the plus "Create New" button to add it.
+If you do not see the antibody company listed, click the **Create New** button to add it.
 
-![image alt text](specimen-imgs/image_10.png)
+[![Screenshot of Create New button when you open Antibody RID field](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-antibody-rid-create-new-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-antibody-rid-create-new.png)
 
 <div class="page-break"></div>
 
@@ -219,25 +217,25 @@ If you do not see the antibody company listed, click the plus "Create New" butto
 
 If you want to associate one or more genes with this specimen, you’ll need to populate the *Specimen Probe Association* table. In the following screenshot, two tables are highlighted. Specimen Probe Association is where you will associate the probe(s) with the data. The *Probe* table will display details of the probe(s) you chose - you do not manually add anything to this table.
 
-Of course, to add a record to the Specimen Probe Association table, you’ll click the `Add` link.
+Of course, to add a record to the Specimen Probe Association section, you’ll click the `Add record` link.
 
-![image alt text](specimen-imgs/image_11.png)
+[![Screenshot of Add Record in the Specimen Probe Association section](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-probe-association-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-probe-association.png)
 
 Here is how it looks after adding a probe to the Specimen Association Table:
 
-![image alt text](specimen-imgs/image_12.png)
+[![Screenshot of example of new probe record](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-probe-example-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-probe-example.png)
 
 ## 7. Add Specimen Expression record if gene expression was scored
 
-For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click `Add`.
+For In Situ Hybridization data, you’ll also add scored expression regions. Scroll down to the *Specimen Expression* table and click `Add record`.
 
-![image alt text](specimen-imgs/image_13.png)
+[![Screenshot of example of new probe record](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-expression-record-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-expression-record.png)
 
-The Create Record: Specimen Expression form appears. There are various descriptive fields you can fill out, but at the very least, you’ll need to indicate the anatomical region and its expression score (the strength of expression in that region).
+The "Create new Record: Specimen Expression" form appears. There are various descriptive fields you can fill out, but at the very least, you’ll need to indicate the anatomical region and its expression score (the strength of expression in that region).
 
-![image alt text](specimen-imgs/image_14.png)
+[![Screenshot of the fields for "Expression Region" and "Strength"](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-expression-scored-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-expression-scored.png)
 
-Click the *Expression Scored* field to choose the anatomical region.
+Click the *Expression Region* field to choose the anatomical region.
 
 Click the *Strength* field to choose from *uncertain*, *present*, and *not detected*.
 
@@ -262,10 +260,8 @@ Each protocol may vary in the rate of formation subsequent to induction, thus th
 
 Once you have completed the record and any internal review and are ready to submit to the Hub, edit the Specimen base record.
 
-![image alt text](specimen-imgs/image_15.png)
+[![Screenshot of where to find the Edit button](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-record-edit-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-record-edit.png)
 
-Scroll down to the *Curation Status* field and change the status to **Submitted**. Then click the **Submit** button to save the record.
+Scroll down to the *Curation Status* field and change the status to *Submitted*. Then click the **Submit** button to save the record.
 
-This record will then go to **Biocuration Review** and the biocurator may contact you to clarify something or to correct an aspect of the data before they update the status to **Released**. Only when at this point can the public view the data.
-
-
+This record will then go to **Biocuration Review** and the biocurator may contact you to clarify something or to correct an aspect of the data before they update the status to **Released**. Only at this point can the public view the data.
