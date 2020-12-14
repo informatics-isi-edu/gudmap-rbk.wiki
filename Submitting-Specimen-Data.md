@@ -159,7 +159,7 @@ For each image, you will need to add an Image record. Please consult this list o
 
 Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](Bulk-uploading-image-files).
 
-From your base Specimen record, scroll down and find the **Images** table and click the `Add record` button to the right.
+From your base Specimen record, scroll down and find the **Image** table (for 2-D files) or **Image 3D** table (for 3-D files) and click the `Add record` button to the right.
 
 [![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image.png)
 
@@ -176,10 +176,6 @@ We also recommend adding a thumbnail for this image record. [Read this doc for o
 Where applicable, we encourage submitting CZI files. The system will convert CZI files for in-browser viewing. This may take a few hours but it will automatically appear once it has been converted.
 
 The browser will allow the user to manipulate channels and zoom in to see details in high resolution.
-
-### 4.1.2. Note about Viewing 3D Images
-
-In the future, we plan to support 3D viewing. Until then, users will need to download the file and use your own local tools for viewing 3D images.
 
 <div class="page-break"></div>
 
