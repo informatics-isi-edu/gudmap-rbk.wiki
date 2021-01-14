@@ -4,6 +4,10 @@ There are two versions of the client tool:
 
 Although the process for downloading and running the above tools are different, they both use the same directory structure designed for different data types. 
 
+## Preparing sequencing files for upload
+
+Before you can use the tools for sequencing files, you'll need to use certain file naming and hierarchical conventions so the tool can map the files to their appropriate records on our system. Please read [this section of Submitting Sequencing Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#4-uploading-sequencing-and-analysis-files).
+
 ## From a desktop system
 
 ### 1. Initial setup
