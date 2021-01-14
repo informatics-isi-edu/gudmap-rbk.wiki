@@ -1,12 +1,25 @@
+**On this page:**
+* [Introduction](#introduction)
+* [Preparing files for upload](#preparing-files-for-upload)
+* [Uploading files from a desktop system](#from-a-desktop-server)
+* [Uploading files from a remote server](#from-a-remote-server)
+
+## Introduction
+
+The DERIVA Client tools allow you to authenticate with the system and upload files in bulk to the repository.
+
 There are two versions of the client tool: 
 * [a graphical interface that can be run to upload files from your desktop system](Uploading-files-via-Deriva-client-tools#from-a-desktop-system), and 
 * [a command-line interface that can be used to upload files from a remote server](Uploading-files-via-Deriva-client-tools#from-a-remote-server)
 
 Although the process for downloading and running the above tools are different, they both use the same directory structure designed for different data types. 
 
-## Preparing sequencing files for upload
+## Preparing files for upload
 
-Before you can use the tools for sequencing files, you'll need to use certain file naming and hierarchical conventions so the tool can map the files to their appropriate records on our system. Please read [this section of Submitting Sequencing Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#4-uploading-sequencing-and-analysis-files).
+Before you can use these tools, you'll need to set up your files using certain conventions so the tool can map the files to their appropriate records on our system. 
+
+* **For sequencing data**, please read [this section of Submitting Sequencing Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#4-uploading-sequencing-and-analysis-files).
+* **For imaging data**, please read [Adding specimen records from a spreadsheet or CSV](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV).
 
 ## From a desktop system
 
