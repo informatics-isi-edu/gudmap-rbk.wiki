@@ -100,7 +100,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>H&E images</td>
-    <td>High resolution image formats (from devices)</td>
+    <td>[High resolution image formats (from devices)](#high-resolution-image-formats)</td>
     <td>Mandatory</td>
   </tr>
   <tr>
@@ -121,7 +121,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Immunofluorescence images </td>
-    <td>High resolution image formats (from devices)</td>
+    <td>[High resolution image formats (from devices)](#high-resolution-image-formats)</td>
     <td>Mandatory</td>
   </tr>
   <tr>
@@ -147,7 +147,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Images</td>
-    <td>Output from device **(do not downsample)**</td>
+    <td>[Output from device](#high-resolution-image-formats) **(Do not downsample)**</td>
     <td>Mandatory</td>
   </tr>
   <tr>
