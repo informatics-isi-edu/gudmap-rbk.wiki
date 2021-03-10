@@ -25,13 +25,14 @@ Table of contents:
 
 ### High resolution image formats 
 
-* .czi
+These are in order of desirability (providing the best user experience):
 
-* .lif 
+* Native file formats: such as CZI, LIFE, LSM, VSI, Panaroma
 
-* OME-TIFF 
+* TIF
 
-**NOTE:** We require OME-TIFF for in-browser viewing of the image file through our imaging pipeline. If you upload regular TIFF files, they will be available for download but the user will *not* be able to view the image in the browser. Please contact [help@gudmap.org](mailto:help@gudmap.org) if you have questions about TIFF vs OME-TIFF.
+* JPG, PNG
+
 
 ### Thumbnail formats
 
@@ -146,7 +147,7 @@ For RNA-Seq, CHIP-Seq, ATAC-Seq and scRNA-seq data:
   </tr>
   <tr>
     <td>Images</td>
-    <td>Output from device (do not downsample)</td>
+    <td>Output from device **(do not downsample)**</td>
     <td>Mandatory</td>
   </tr>
   <tr>
