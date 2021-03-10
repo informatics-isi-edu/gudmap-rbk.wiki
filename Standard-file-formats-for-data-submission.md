@@ -27,11 +27,11 @@ Table of contents:
 
 These are in order of desirability (providing the best user experience):
 
-* Native file formats: such as CZI, LIFE, LSM, VSI, Panaroma
+* Native file formats: CZI, LIF, LSM, VSI, Panaroma
 
-* TIF
+* OME-TIF, TIFF
 
-* JPG, PNG
+* JPG, PNG, GIF
 
 
 ### Thumbnail formats
