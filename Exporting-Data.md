@@ -27,11 +27,6 @@ Add specifics about exporting data you've submitted for upload to GEO.
 ## 1. Export Options
 
 Available data files displayed on a page may be downloaded individually by clicking the link, but the "Export" button offers many more options:
-  <br />
-  <br />
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="750"/>
-  <br />
-  <br />
 
 * **search results (csv)**: Available on every search or detail page, this option downloads a CSV file of the metadata displayed for the search results or detail page. For search results, it will include metadata for all of the results, not just those visible on the current page.
 * **BDBAG**: Available only on detail pages. This option downloads a ZIP file with metadata and information about the files you want to download. This ZIP file is used with our tool (see below) to export the files to your desired location (locally or on a remote server). **This is recommended for many files or very large files.**
@@ -42,7 +37,7 @@ Available data files displayed on a page may be downloaded individually by click
 
 ### 1.1 What is a BDBAG?
 
-**BDBAG (Big Data Bag)** is a program that allows for reliable transfer of a "bag" of digital content - in this context, a group of files that you want to export in bulk. At this time, it is available as a command-line client (we do plan to release a GUI client in the near future).
+**BDBAG (Big Data Bag)** is a program that allows for reliable transfer of a "bag" of digital content - in this context, a group of files that you want to export in bulk. It is available as a command-line client and a GUI client.
 
 A BDBAG consists of a hierarchical directory containing the data files and other accompanying metadata files that enable and document the **secure** transfer of the BDBAG to your chosen location. This provides **verification** that you have all the files you were trying to export AND that they were not corrupted in the process.
 
@@ -51,11 +46,11 @@ A BDBAG consists of a hierarchical directory containing the data files and other
 To export the initial "BDBAG", go to the detail page with the data you want, click the *Export* button towards the upper right part of the screen and choose *BDBAG*.
 
 We'll use this study as an example: [https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=16-WW2M)
-  <br/>
-  <br/>
-<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export_bdbag_2.png" alt="export bdbag" width="750"/>
-  <br/>
-  <br/>
+<br />
+<br />
+<img src="https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/export_data/export-button-new.png" alt="export button" width="750"/>
+<br />
+<br />
 A progress window appears saying that the BDBAG is being created.
   <br/>
   <br/>
