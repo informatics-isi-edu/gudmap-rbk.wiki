@@ -59,11 +59,11 @@ A collection is useful anytime you want to group data under one DOI or citation.
 
 * Go to the Collection page and click the "Create" button:
 
-![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-create-update.png)
+![Screenshot of the Create Collection Record form](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/collection-create-update.png)
 
-    The `Create new Collection` form appears in a new browser tab.
+  The `Create new Collection` form appears in a new browser tab.
 
-    ![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-create-form-update.png)
+  ![Screenshot of the Create Collection Record form](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/collection-create-form-update.png)
 
 
 * Select the values for each relevant field. The required fields are:
@@ -90,13 +90,13 @@ Once the base Collection record is created, now you can add the related data. To
 
 **If you don't see a section for data you want to include, email [help@gudmap.org](help@gudmap.org) or [help@rebuildingakidney.org](help@rebuildingakidney.org).**
 
-[![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collections-record-blank-update.png)](wiki_images/submitting-data/collections-record-blank-update.png)
+[![Screenshot of the Create Collection Record form](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/collections-record-blank-update.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/collections-record-blank-update.png)
 
 * In each relevant section, click `Add record` to the right of the section header.
 
 * Browse or search for the records you want to add and then click the checkboxes to select them.
 
-![Screenshot of the Create Collection Record form](wiki_images/submitting-data/collection-record-blank-select-update.png)
+![Screenshot of the Create Collection Record form](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/collection-record-blank-select-update.png)
 
 * Click _Save_ to add them to the Collection record.  
 
