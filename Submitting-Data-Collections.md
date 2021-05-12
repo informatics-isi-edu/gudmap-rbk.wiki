@@ -25,6 +25,8 @@ Adding data Collections involves the following steps:
 
 ## What is a Collection for?
 
+A collection is useful anytime you want to group data under one DOI or citation. Some common use cases include:
+
 * An upcoming publication
     * A collection can be properly cited in the paper
     * Data set citation (based on the [Nature scientific data citation format](http://blogs.nature.com/scientificdata/2016/07/14/data-citations-at-scientific-data))
