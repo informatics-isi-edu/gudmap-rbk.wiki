@@ -154,13 +154,16 @@ If you want to download data files to a remote cluster or server, you will need 
 A Python 3.5.4 or greater system installation is required to use the client tools. The latest stable version of Python is recommended.
 
 1. [Install DERIVA Client](#32-download-and-install-deriva-client) on the remote cluster/server as well as locally. We recommend using the instructions for [Installing `deriva-client` from PyPi via `pip`](https://github.com/informatics-isi-edu/deriva-client#installing-deriva-client-from-pypi-via-pip).
-    Note if you choose to install as a `venv` environment, remember to activate the environment before you run the following commands with `source ./deriva-client-venv/bin/activate` and then to deactivate the environment when you're finished, using the `deactivate` command.
 
-2. Get a token: On your local computer, run `deriva-globus-auth-utils login --host <hostname> --no-local-server` where `<hostname>` is the server hosting the data (ie, `www.gudmap.org`).
+2. Get a token: On your local computer, run:
+    ```
+    deriva-globus-auth-utils login --host <hostname> --no-local-server
+    ```
+     where `<hostname>` is the server hosting the data (ie, `www.gudmap.org`).
 
 3. A browser window will open asking for your consent to authenticate using Globus. Click "Allow".
 
-4. Copy the displayed authorization code and go back to the `deriva-globus-auth-utils` command and paste in the code as instructed. You should see a `Login successful` message.
+4. Copy the displayed authorization code and go back to the `deriva-globus-auth-utils` command in your Terminal window and paste in the code as instructed. You should see a `Login successful` message.
 
 4. Copy the BDBag zip file (e.g. "Study_16-WW2M.zip") to the remote server.
 
