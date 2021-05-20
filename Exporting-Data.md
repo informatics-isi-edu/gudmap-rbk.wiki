@@ -1,5 +1,3 @@
-Add specifics about exporting data you've submitted for upload to GEO.
-
 
 **On this page:**
 * [1. Export options](#1-export-options)
@@ -217,7 +215,7 @@ https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line
 
 ## 4. Exporting to submit to GEO (for Data Submitters)
 
-GUDMAP/RBK members can upload their study to GUDMAP/RBK and then export the study in a GEO-compliant package.
+GUDMAP/RBK members can upload their study to GUDMAP/RBK and then export the study in a GEO-compliant package. This requires [downloading and installing DERIVA Client](#31-download-and-install-deriva-client) to your local environment if you haven't done so already.
 
 1. Create the study in GUDMAP/RBK.
 2. From the Study page, click Export and choose `GEO BDBAG (GEO excel and sequencing files)`. This will create a zip folder that has an Excel spreadsheet containing metadata and file locations.
