@@ -221,10 +221,11 @@ GUDMAP/RBK members can upload their study to GUDMAP/RBK and then export the stud
 1. Create the study in GUDMAP/RBK.
 2. From the Study page, click Export and choose `GEO BDBAG (GEO excel and sequencing files)`. This will create a zip folder that has an Excel spreadsheet containing metadata and file locations.
 3. Use the `bdbag` command to export all those files:
-```
-bdbag download\path\Study_16-WW2M.zip --materialize
-```
+    ```
+    bdbag download\path\Study_16-WW2M.zip --materialize
+    ```
     Alternatively, if the files are local, simply unzip the GEO BDBAG zip file and copy your files into the folder.
+    
 4. Zip the directory and **send this file to GEO**.
 
 ## 5. Troubleshooting
