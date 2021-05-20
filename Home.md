@@ -9,7 +9,7 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 - Data Browser: Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). 
   - Note, that the description is focusing on the GUDMAP site right now, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
 - [Accessing protected human sequencing data (fastq and bam)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-human-sequencing-data)
-- Exporting Data: [How to export data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Export-Data)
+- Exporting Data (includes how to export to a GEO-compliant file): [How to export data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data)
 - [Command lines and libraries](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Command-lines-and-libraries)
 
 ## Submitting Data (for members of GUDMAP and RBK)
