@@ -9,14 +9,16 @@ This is the home of public documentation for the GUDMAP/RBK Consortiums. If you 
 - Data Browser: Here are links to the videos we're making about [using the new data browser](Using-the-GUDMAP-RBK-Data-Browser). 
   - Note, that the description is focusing on the GUDMAP site right now, but the instructions for the Data Browser are the same for both GUDMAP and RBK websites.
 - [Accessing protected human sequencing data (fastq and bam)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-human-sequencing-data)
-- Exporting Data (includes how to export to a GEO-compliant file): [How to export data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data)
 - [Command lines and libraries](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Command-lines-and-libraries)
+
+## Exporting Data
+- [How to export data (includes how to export to a GEO-compliant file)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data)
 
 ## Submitting Data (for members of GUDMAP and RBK)
 
 For members of GUDMAP and RBK to submit data, use our self-curation tools to add or edit data. If the type of data you need to submit is not listed below, please contact [help@gudmap.org](help@gudmap.org) or [help@rebuildingakidney.org](help@rebuildingakidney.org). If you are publishing a paper using GUDMAP or RBK data, it's a good idea to contact us as well to make sure you have an appropriate [Data Collection](Submitting-Data-Collections) for optimal citation.
 
-To use our self-curation tools to add or edit data, see:
+**To add or edit data:**
 - [Standard files and formats for submission](Standard-file-formats-for-data-submission)
 - [Antibodies](Submitting-Antibodies)
 - [Cell Lines](Submitting-Cell-Lines)
@@ -28,7 +30,7 @@ To use our self-curation tools to add or edit data, see:
 - [Specimen Data](Submitting-Specimen-Data)
 - [Color Palette for Image Annotation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Color-palette-for-annotating-histological-images)
 
-For uploading your data files:
+**For uploading your data files:**
 - [Uploading Files via the DERIVA Client Tools](Uploading-files-via-Deriva-client-tools)
 
 **Note that [you must have the correct access](Accessing-GUDMAP-and-RBK-Resources) before you are able to submit any data.**
