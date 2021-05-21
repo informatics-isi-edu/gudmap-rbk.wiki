@@ -145,7 +145,7 @@ bdbag download\path\Study_16-WW2M.zip --materialize
 
 This program outputs messages as it extracts the bag, looks up the remote addresses of the data files and downloads each file. This program also automatically performs **full validation** of the files after they have been downloaded.
 
-The downloaded files are located in the folder `./data/asset/` relevant to the current directory.
+The downloaded files are located in one or more sub-folders under `./data` such as `./data/asset/` or `./data/files/`; all these folders are in the materialized directory.
 
 #### 3.3.2.2 Download to a remote cluster/server
 
@@ -175,14 +175,19 @@ bdbag download\path\Study_16-WW2M.zip --materialize
 
 ### 3.3.3 More `bdbag` options
 
-You may refine the download options further with the following options.
+You may refine the download options further with the following options. To use these options, first unzip the downloaded file. 
+
+```
+unzip download\path\Study_16-WW2M.zip
+```
+This command will unzip the file and create a directory in your current folder.
 
 ##### 3.3.3.1 Download only files with a particular file extension
 
-Useful if you only want, for example, the fastq files (.fastq.gz) from a study:
+To download only the fastq files (.fastq.gz) from a study:
 
 ```
-bdbag --resolve-fetch all --fetch-filter 'filename$*fastq.gz' download\path\Study_16-WW2M.zip
+bdbag --resolve-fetch all --fetch-filter 'filename$*fastq.gz' download\path\Study_16-WW2M
 ```
 
 ##### 3.3.3.2 Download only the missing files with a particular file extensions
