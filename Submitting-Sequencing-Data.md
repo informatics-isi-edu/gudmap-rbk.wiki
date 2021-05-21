@@ -1,4 +1,4 @@
-<!-- uncomment when generating PDF in Atom 
+<!-- uncomment when generating PDF in Atom
 # Submitting Sequencing Data
 -->
 <!-- comment out when generating PDF in Atom -->
@@ -7,30 +7,31 @@
 
 Table of contents:
 * [Submitting sequencing data](#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
-    1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
-    2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#2-sequencing-data-model)
-    3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#3-create-metadata-associated-with-bio-samples-and-sequencing-assays-using-data-explorer)
-    4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#4-uploading-sequencing-and-analysis-files)
+  1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
+  2. [Review Sequencing Data Model](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#2-sequencing-data-model)
+  3. [Create metadata records](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#3-create-metadata-associated-with-bio-samples-and-sequencing-assays-using-data-explorer)
+  4. [Upload files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#4-uploading-sequencing-and-analysis-files)
+  5. [Export for GEO submission](#5-export-for-geo-submission)
 * [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#data-submission-dashboard)
 * [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
 
 Related Material:
 * [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1dHg9LmThF7vXFYcUDmZ1s0IgmRhIT8qHAGnxkue1TCE/edit#slide=id.g3cef0a6f7b_0_412)
-* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment. 
-* [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment. 
+* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
+* [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
 
-## Updates
+## Updates to the unify replicate and biosample metadata
 
-The data model has been updated on 02/01/2019 to unify the replicate and bio-sample metadata among the bulk and single cell RNASeq data. Users can use the same process to submit all sequencing type. The main difference is that single cell data will have "Single Cell Metrics" associated with a replicate. This is not the case for bulk RNASeq data. 
+The data model has been updated on 02/01/2019 to unify the replicate and biosample metadata among the bulk and single cell RNASeq data. Users can use the same process to submit all sequencing type. The main difference is that single cell data will have "Single Cell Metrics" associated with a replicate. This is not the case for bulk RNASeq data.
 
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
-### 1. Join the `kidney-writers` group. 
-* Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). 
-* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts. 
+### 1. Join the `kidney-writers` group.
+* Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about).
+* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts.
 * For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
 
-### 2. Sequencing data model 
+### 2. Sequencing data model
 
 ![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
 
@@ -44,15 +45,16 @@ A **Study** describes high-level objectives and overall design of the experiment
 - [Sequencing Data Model V2](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V2.png)
 
 ### 3. Create metadata associated with bio-samples and sequencing assays using data explorer
+
 * [Create **specimens**](https://www.gudmap.org/chaise/recordedit/#2/Gene_Expression:Specimen?pcid=static/wiki) for each biological replicates involved in the study. Fill in the detail in the `Specimen` form. Provide as much information as you can related to your bio-samples. A `Specimen` record is needed for each biological replicate. A specimen record has an `Internal ID` field that you can use to keep track of different samples; this ID might be handy when you choose a `Specimen` to associate with a `Replicate` later. Note that the plus sign at the upper right corner of the `Specimen` record entry page allows you to create many specimen records simultaneously.  [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides more detail on how to create a proper `Specimen` record.
-  * After a specimen is created, make sure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. Section 3.1 under [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides short cut on how to assign the same Anatomical Source to multiple specimens. 
-  * For kidney organoid specimens, specify the age of the organoid (e.g. "Organoid day 10") in the `Chronological Age` field, and the cell line name (e.g. BJFF6) in the Specimen's `Cell Line` field. Please choose "kidney organoid" as well as "hIPSC" or "hESC" as anatomical sources. 
+  * After a specimen is created, make sure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. Section 3.1 under [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides short cut on how to assign the same Anatomical Source to multiple specimens.
+  * For kidney organoid specimens, specify the age of the organoid (e.g. "Organoid day 10") in the `Chronological Age` field, and the cell line name (e.g. BJFF6) in the Specimen's `Cell Line` field. Please choose "kidney organoid" as well as "hIPSC" or "hESC" as anatomical sources.
 * [Create **studies**](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the `Study` form. Please make sure to fill in all the mandatory fields including `Summary` and `Overall Design` of the study. Hover over the field names on that left that have dotted lines underneath for description of the fields. Once all the fields are filled in, click submit to create a study.  
-* Create **experiments**. On the detail page of the study, click `Add` on top of the `Experiment` table section to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page. Fill in the detail of your experiment, then click submit to create an experiment. Note that multiple experiments can be created simultaneously by clicking the plus button at the upper right corner. 
-* Create **experiment settings**. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table section to add the detail related to the data processing. 
-* Create **Antibodies**. On the detail page of the experiment, click `Add` on top of the `Antibody` table to add the detail related to the antibodies used for cell isolation in the experiment. 
+* Create **experiments**. On the detail page of the study, click `Add` on top of the `Experiment` table section to add new experiments. If you don't see any table listed on the page, please click `Show All Related Records` at the upper right corner of the page. Fill in the detail of your experiment, then click submit to create an experiment. Note that multiple experiments can be created simultaneously by clicking the plus button at the upper right corner.
+* Create **experiment settings**. On the detail page of the experiment, click `Add` on top of the `Experiment Settings` table section to add the detail related to the data processing.
+* Create **Antibodies**. On the detail page of the experiment, click `Add` on top of the `Antibody` table to add the detail related to the antibodies used for cell isolation in the experiment.
 * Create **replicates**. On the detail page of the experiment, click `Add` on top of the `Replicate` table to add new replicates. While creating a replicate record, you will be asked to assign a `Specimen` to the replicate. Different specimens are needed for different biological replicates. Only technical replicates can have the same specimen record assigned to them.  
-  * While selecting a specimen, you can search for the ones that you have created earlier by using the internal IDs or expand the facet panel to refine the search.  If the specimen of interest doesn't exist, you can create a new one by clicking on the plus sign at the upper right corner of the `Specimen` pop-up window. Be sure to provide as much information as you can related to your bio specimen, and ensure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable). 
+  * While selecting a specimen, you can search for the ones that you have created earlier by using the internal IDs or expand the facet panel to refine the search.  If the specimen of interest doesn't exist, you can create a new one by clicking on the plus sign at the upper right corner of the `Specimen` pop-up window. Be sure to provide as much information as you can related to your bio specimen, and ensure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable).
 * For single cell RNASeq data, create Single Cell Metrics. On the detail page of an single cell RNASeq replicate, click `Add` on top of the `Single Cell Metrics` table to add new entry.
 
 * Notes:
@@ -66,11 +68,11 @@ A **Study** describes high-level objectives and overall design of the experiment
 According to the consortium, the fastq files and bam files are mandatory. However, data submitters are encouraged to upload corresponding analysis files if they are available.   
 
 For sequencing files, there should be one R1 (and one R2/I1 if appropriate). This constraint is required for our QC analysis. If a data submitter conducts multiple runs which generates multiple sequencing files per replicate, those fastq's should be concatenated prior to upload.  See [FAQ's](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/_edit#frequently-asked-questions) for example code to do that. Contact the data hub for further help, if needed.
- 
+
 https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#frequently-asked-questions
 
-There are 2 different ways to upload files to our data repository: 
-1. Through the browser GUI. 
+There are 2 different ways to upload files to our data repository:
+1. Through the browser GUI.
   * Replicate-level files: On the `Replicate` detail page, click `Add` on top of the `File` table section to add sequencing and analysis files associated with a specific replicate. Normally, users will need to upload the actual files to the Hub. For sequencing files that are archived in other permanent repositories (e.g. GEO), a URL to get to the archive can be provided. For human-protected sequencing file stored in dbGaP, please provide `dbGaP Accession ID`.   
   * Study-level files: On the `Study` detail page, click `Add` on top of the `Study Analysis File` table section to add new analysis files associated with your study.
 
@@ -78,7 +80,7 @@ There are 2 different ways to upload files to our data repository:
 
 #### 4.1. Supported file extensions
 
-Please follow the following file extension convention below. Remember the fastq and bam files are mandatory: 
+Please follow the following file extension convention below. Remember the fastq and bam files are mandatory:
 
 | Extension | File Type | Description (will appear in file caption) | mandatory |
 |---|---|---|---|
@@ -107,14 +109,14 @@ $userid
   \- deriva
     \- Seq
       \- <Study Internal ID>     
-        \- <Experiment Internal ID> 
+        \- <Experiment Internal ID>
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R1.fastq.gz
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.R2.fastq.gz
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bam
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bed
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.bw
           \- <Biological Replicate Number>_<Technical Replicate Number>_<Custom Text>.txt
-            or 
+            or
           \- <Replicate RID>_<Custom Text>.R1.fastq.gz
           \- <Replicate RID>_<Custom Text>.R2.fastq.gz
           \- <Replicate RID>_<Custom Text>.bam
@@ -123,7 +125,7 @@ $userid
           \- <Replicate RID>_<Custom Text>.txt
 ```
 where
-  - `deriva` is the name of our software 
+  - `deriva` is the name of our software
   - `Seq` is a subfolder of `deriva`. This indicates that everything within is the sequencing data (e.g. non single-cell and single cell)
   - `<Study Internal ID>` is what is specified in the study metadata e.g. `NPC_stability`
   - `<Experiment Internal ID>` is what is specified in the sample metadata e.g. `mNPC_RNA`
@@ -135,14 +137,14 @@ where
 
 **Example 1:**
 
-If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW). 
+If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW).
 
 ```
 $userid
   \- deriva
     \- Seq
       \- NPC_stability  
-        \- mNPC_RNA 
+        \- mNPC_RNA
           \- 1_1.R1.fastq.gz
           \- 1_1.R2.fastq.gz
           \- 1_1_sorted.bed
@@ -159,14 +161,14 @@ $userid
 ```
 
 **Example 2:**
-If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT). 
+If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT).
 
 ```
 $userid
   \- deriva
     \- Seq
       \- mouse_SC_RNASeq  
-        \- m1_e11_cortex 
+        \- m1_e11_cortex
           \- 1_1.R1.fastq.gz
           \- 1_1.R2.fastq.gz
           \- 1_1_sorted.bed
@@ -191,19 +193,19 @@ The layout of folders for analysis files to be linked at the Study level is:
 $userid
   \- deriva
     \- Seq
-      \- <Study Internal ID> 
+      \- <Study Internal ID>
         \- <file 1>
         \- <file 2>
 ```
 where
-  - `deriva` is the name of our software 
+  - `deriva` is the name of our software
   - `Seq` is a subfolder of `deriva`. This indicates that everything within is sequencing data
   - `<Study Internal ID>` is what is specified in the study metadata e.g. `mouse_SC_RNASeq`
-  - `<file 1>`, `<file 2>` are files that you want to uploaded so they can be linked to the study. 
+  - `<file 1>`, `<file 2>` are files that you want to uploaded so they can be linked to the study.
 
-**Example**: 
+**Example**:
 
-If there are analysis files that are results of combining data from different experiments together, those files can be added 
+If there are analysis files that are results of combining data from different experiments together, those files can be added
 
 ```
 $userid
@@ -218,28 +220,32 @@ $userid
 
 Follow the directions for [Uploading files via Deriva client tools](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Uploading-files-via-Deriva-client-tools). The tools expect the file and directory naming conventions described above.  
 
+## 5. Export for GEO submission
+
+Once you've created your sequencing study and uploaded your data, you can then export to a file for submission to GEO. See the [Exporting to submit to GEO](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data#4-exporting-to-submit-to-geo-for-data-submitters) section of the [Exporting Data page](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data).
+
 ## Data Submission Dashboard
-The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser. 
+The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser.
 
 ![Monthly Submission Dashboard](wiki_images/Dashboard.png)
 
 ## Frequently Asked Questions
 **Question**: 10X generates fastq files in the form of `*.R1_001.fastq.gz` (e.g. my_single_cell.R1_001.fastq.gz). How do I rename file names in bulk from `*.R1_001.fastq.gz` to `*.R1.fastq.gz`?
 
-_Answer_**: You can run the following command on the shell prompt to rename files in bulk. 
+_Answer_**: You can run the following command on the shell prompt to rename files in bulk.
 ```
 # to change *.R1_001.fastq.gz to *.R1.fastq.gz
 > for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1_001.fastq.gz$/.R1.fastq.gz/'); done
-``` 
+```
 
 
 **Question**: CellRanger software expects the sequencing files to be in the form of `*.R1_001.fastq.gz`. How do I change the file names from `*.R1.fastq.gz` to `*.R1_001.fastq.gz`?
 
-_Answer_: You can run the following command on the shell prompt to rename files in bulk. 
+_Answer_: You can run the following command on the shell prompt to rename files in bulk.
 ```
 # to change *.R1.fastq.gz to *.R1_001.fastq.gz
 > for file in *.fastq.gz; do mv -v "$file" $(echo "$file" | sed 's/.R1.fastq.gz$/.R1_001.fastq.gz/'); done
-``` 
+```
 **Question**: I have multiple sequencing runs per replicate, so I have multiple R1.fastq.gz. How do I combine these?
 
 _Answer_: You can run the following command in the shell prompt to combine R1.fastq.gz files into one.
