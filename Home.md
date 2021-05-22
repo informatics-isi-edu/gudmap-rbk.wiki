@@ -1,4 +1,4 @@
-# GUDMAP/RBK User Guide
+# GUDMAP/RBK User and Submitter Guide
 
 This is the home of public documentation for the GUDMAP/RBK Consortiums. If you find anything that needs correcting or have suggestions for more documentation, please send email to:
 
