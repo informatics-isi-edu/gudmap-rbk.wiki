@@ -97,7 +97,7 @@ To use the GUI:
 Using the command line client, `bdbag`, requires more steps but offers many more options. In general, the steps are:
 
 1. Authenticate with our **Authentication Agent**.
-2. Use the **DERIVA Command Line Applications** terminal window to run the appropriate `bdbag` command, e.g., `bdbag download\path\dataset_1-DY3G.zip --materialize`
+2. Use the **DERIVA Command Line Applications** terminal window to run the appropriate `bdbag` command, e.g., `bdbag download\path\Study_16-WW2M.zip --materialize`
 
 ### 3.3.1 Log in with DERIVA Authentication
 
@@ -175,7 +175,7 @@ bdbag download\path\Study_16-WW2M.zip --materialize
 
 ### 3.3.3 More `bdbag` options
 
-You may refine the download options further with the following options. To use these options, first unzip the downloaded file. 
+You may refine the download options further with the following options. To use these options, first unzip the downloaded file.
 
 ```
 unzip download\path\Study_16-WW2M.zip
@@ -224,17 +224,17 @@ https://github.com/fair-research/bdbag/blob/master/doc/cli.md#bdbag-command-line
 GUDMAP/RBK members can upload their study to GUDMAP/RBK and then export the study in a GEO-compliant package. This requires [downloading and installing DERIVA Client](#31-download-and-install-deriva-client) to your local environment if you haven't done so already.
 
 1. Create the study in GUDMAP/RBK.
-2. From the Study page, click Export and choose `GEO BDBAG (GEO excel and sequencing files)`. This will create a zip folder that has an Excel spreadsheet containing metadata and file locations. Export `GEO Excel` to check the excel content that will be included in the `GEO BDBAG`. 
+2. From the Study page, click Export and choose `GEO BDBAG (GEO excel and sequencing files)`. This will create a zip folder that has an Excel spreadsheet containing metadata and file locations. Export `GEO Excel` to check the excel content that will be included in the `GEO BDBAG`.
 3. Use the `bdbag` command to export all those files:
     ```
     bdbag download\path\Study_16-WW2M.zip --materialize
     ```
     Alternatively, if the files are local, simply unzip the GEO BDBAG zip file and copy your files into the folder.
-    
+
 4. Zip the directory and **send this file to GEO**.
 
 ### FTP files to GEO
-GEO supports multiple ftp client software including lftp. You can use the graphical user interface tools to transfer the bag folder. This section provides simple instructions using `lftp` on linux which is a common OS for cluster environment. 
+GEO supports multiple ftp client software including lftp. You can use the graphical user interface tools to transfer the bag folder. This section provides simple instructions using `lftp` on linux which is a common OS for cluster environment.
 
 After you create an account with GEO. They will provide you the following information for data submission:
 - ftp server e.g. ftp-private.ncbi.nlm.nih.gov
@@ -242,11 +242,11 @@ After you create an account with GEO. They will provide you the following inform
 - password
 - upload directory related to your submission e.g. `uploads/barmfield@orcid_4vEVKoyE`
 
-To upload files to GEO: 
+To upload files to GEO:
 
-1. login to the ftp server 
+1. login to the ftp server
 ```
-> lftp -u <user name> ftp-private.ncbi.nlm.nih.gov` 
+> lftp -u <user name> ftp-private.ncbi.nlm.nih.gov`
 ```
 This will prompt you for the password. Enter the password. After the password is entered correctly, it will give you a prompt to the ftp server.
 
@@ -257,21 +257,21 @@ This will prompt you for the password. Enter the password. After the password is
 > cd uploads/barmfield@orcid_4vEVKoyE
 ```
 
-  2.2 mirror your local folder with the remote ftp folder. When run the mirror command, specify the path to the completed bag folder. The mirror will try to replicate what's in the local folder to the remote site. See [this site](https://www.cyberciti.biz/faq/lftp-mirror-example/) for more instructions and examples. 
+  2.2 mirror your local folder with the remote ftp folder. When run the mirror command, specify the path to the completed bag folder. The mirror will try to replicate what's in the local folder to the remote site. See [this site](https://www.cyberciti.biz/faq/lftp-mirror-example/) for more instructions and examples.
 ```
 > mirror -R /path/to/your/bag/Study_17-DS7J Study_17-DS7J  
 ```
 You can also upload individual files using `put` or `mput` (for multiple files). Use `mkdir` to create directories at the remote site.  
 
 3. Check that all the files are downloaded properly. Use `cd` and `ls` command to change directory and list files in the directories to make sure that all the files are there. e.g.
-``` 
+```
 > cd Study_17-DS7J
 > ls
 ```
 If everything is there, then the submission is done. When notify the GEO submission, indicate that all relevant files are under the Study_17-DS7J/data folder.
 
 4. To list all available commands, type help.
-``` 
+```
 > help
 ```
 
