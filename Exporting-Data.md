@@ -26,7 +26,7 @@
 
 Available data files displayed on a page may be downloaded individually by clicking the link, but the "Export" button offers many more options:
 
-* **search results (csv)**: Available on every search or detail page, this option downloads a CSV file of the metadata displayed for the search results or detail page. For search results, it will include metadata for all of the results, not just those visible on the current page.
+* * **This record (CSV)**: Available on every page, this option downloads a CSV file of the metadata. For search results, it will include metadata for all of the results, not just those visible on the current page.
 * **BDBAG**: Available only on detail pages. This option downloads a ZIP file with metadata and information about the files you want to download. This ZIP file is used with our tool (see below) to export the files to your desired location (locally or on a remote server). **This is recommended for many files or very large files.**
 * **GEO Excel**: Available on Study detail pages only, this option exports an Excel spreadsheet with metadata suitable for uploading to GEO.
 * **GEO BDBAG (GEO excel and sequencing files)**: Available on Study detail pages only, this option exports an Excel spreadsheet with metadata and a BDBAG (to be used with our tool, see below) that is suitable for uploading to GEO.
