@@ -23,7 +23,7 @@ The following are the minimum requirements:
 1. [Join (if you haven’t already) the `kidney-writers` access group.](#1-join-the-kidney-writers-group)
 2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
-4. [Add at least one **Image** record](#4-add-image-records-all-imaging-data). You can also [batch add images](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](Bulk-uploading-image-files).
+4. [Add at least one imaging data record](#4-add-at-least-one-imaging-data-record)). You can also [batch add images](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](Bulk-uploading-image-files).
 5. [Add a **Specimen Antibody** record](#5-add-an-antibody-record-if-an-antibody-was-used-to-stain-the-slide) if an antibody was used to stain the slide.
 6. [Add a **Specimen Probe Association** record](#6-add-specimen-probe-association-if-a-probe-was-used-to-probe-for-a-gene) if a probe was used to probe for a gene.
 7. [Add **Specimen Expression** records](#7-add-specimen-expression-record-if-gene-expression-was-scored) if gene expression was scored (for ISH).
@@ -153,23 +153,25 @@ The following sections describe how to add these types of records.
 
 <div class="page-break"></div>
 
-## 4. Add Image Records (all imaging data)
+## 4. Add at least one imaging data record
+
+As of August 10, 2021, the system will accept images (2D and 3D) and videos (see [Available Video Platforms](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Video-Players)).
 
 For each image, you will need to add an Image record. Please consult this list of accepted file formats for GUDMAP/RBK data: [Standard file formats for data submission](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Standard-file-formats-for-data-submission#high-resolution-image-formats).
 
 Note: these instructions specify how to add Image records using our web-based GUI. If you have many image files, you can also [upload them using our bulk-upload client tool](Bulk-uploading-image-files).
 
-From your base Specimen record, scroll down and find the **Image** table (for 2-D files) or **Image 3D** table (for 3-D files) and click the `Add record` button to the right.
+From your base Specimen record, scroll down and find the **Image** section (for 2-D files), **Image 3D** section (for 3-D files), or **Video** section (for videos) and click the `Add record` button to the right.
 
 [![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-new-image.png)
 
-This will open the **Create new Image** form.
+This will open a form.
 
 [![Screenshot of the Add button for ](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-image-form-sm.png)](https://raw.githubusercontent.com/informatics-isi-edu/gudmap-rbk/master/wiki_images/submitting-data/specimen/specimen-create-image-form.png)
 
-Fill out the fields on this form. Use the **Original File** field to upload your image file and click `Submit` to save the record.
+Fill out the fields on this form. Use the **Original File** field to upload your data file and click `Submit` to save the record.
 
-We also recommend adding a thumbnail for this image record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
+We also recommend adding a thumbnail for this record. [Read this doc for our thumbnail guidelines.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Thumbnail-creation-guideline)
 
 ### 4.1. Processing CZI files
 
