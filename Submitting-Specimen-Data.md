@@ -155,7 +155,7 @@ The following sections describe how to add these types of records.
 
 ## 4. Add at least one imaging data record
 
-As of August 10, 2021, the system will accept images (2D and 3D) and videos (see [Available Video Platforms](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Video-Players)).
+The system will accept images (2D and 3D) and videos (see [Available Video Platforms](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Video-Players)).
 
 For each image, you will need to add an Image record. Please consult this list of accepted file formats for GUDMAP/RBK data: [Standard file formats for data submission](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Standard-file-formats-for-data-submission#high-resolution-image-formats).
 
