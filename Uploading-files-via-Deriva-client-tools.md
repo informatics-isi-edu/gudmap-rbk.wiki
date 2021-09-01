@@ -19,7 +19,7 @@ Although the process for downloading and running the above tools are different, 
 Before you can use these tools, you'll need to set up your files using certain conventions so the tool can map the files to their appropriate records on our system. 
 
 * **For sequencing data**, please read [this section of Submitting Sequencing Data](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data#4-uploading-sequencing-and-analysis-files).
-* **For imaging data**, please read [Adding specimen records from a spreadsheet or CSV](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV).
+* **For imaging data**, please read [Create a Specimen Record](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data#2-create-a-specimen-record).
 
 ## From a desktop system
 
