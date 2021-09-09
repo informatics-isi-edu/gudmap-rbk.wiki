@@ -16,7 +16,7 @@ Table of contents:
 * [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
 
 Related Material:
-* [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1dHg9LmThF7vXFYcUDmZ1s0IgmRhIT8qHAGnxkue1TCE/edit#slide=id.g3cef0a6f7b_0_412)
+* [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1Ayg8or0c0bO_5D4Z3lpYughXfqkBRWF7USIbzx_J3io)
 * [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
 * [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
 
@@ -33,7 +33,7 @@ The data model has been updated on 02/01/2019 to unify the replicate and biosamp
 
 ### 2. Sequencing data model
 
-![Sequencing Data Model V3](wiki_images/submitting-data/Sequencing_Data_Model_V3.png)
+![Sequencing Data Model V3](https://github.com/informatics-isi-edu/gudmap-rbk/blob/master/wiki_images/submitting-data/sequencing/Sequencing_Data_Model_V3.png)
 
 * Green boxes are the records directly related to this assay type.
 * Yellow boxes indicate links to other assay types (in this case _Specimen_ and _Antibody_, which have their own metadata requirements).
