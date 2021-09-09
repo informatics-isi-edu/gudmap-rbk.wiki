@@ -15,7 +15,7 @@
 * [Data Collections](Submitting-Data-Collections)
 * [Imaging Data (Histology, Immunofluorescence/Immunohistochemistry, In Situ Hybridization)](Submitting-Specimen-Data)
 * [Protocols](Submitting-Protocols)
-* [Sequencing Data](Submitting-Sequencing-Data)
+* [Sequencing Data](Submitting-Sequencing,-Metabolomics,-IMC-Data)
 * [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files)
 * [Specimens](Submitting-Specimen-Data)
 * [Bulk uploading image files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files)
