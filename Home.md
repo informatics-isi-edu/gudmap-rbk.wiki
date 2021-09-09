@@ -29,7 +29,7 @@ For members of GUDMAP and RBK to submit data, use our self-curation tools to add
 - [Data Collections (esp for publications!)](Submitting-Data-Collections)
 - [Imaging Data (Histology, Immunofluorescence/Immunohistochemistry, In Situ Hybridization)](Submitting-Specimen-Data)
 - [Protocols](Submitting-Protocols)
-- [Sequencing, Metabolomics, and Image Mass Cytometry Data](Submitting-Sequencing-Data)
+- [Sequencing, Metabolomics, and Image Mass Cytometry Data](Submitting-Sequencing,-Metabolomics,-IMC-Data)
 - [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files) (DRAFT)
 - [Specimen Data](Submitting-Specimen-Data)
 - [Color Palette for Image Annotation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Color-palette-for-annotating-histological-images)
