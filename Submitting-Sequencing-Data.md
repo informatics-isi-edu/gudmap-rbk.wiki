@@ -17,7 +17,7 @@ Table of contents:
 
 Related Material:
 * [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1Ayg8or0c0bO_5D4Z3lpYughXfqkBRWF7USIbzx_J3io)
-* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1Ee4seF4fgGMH5OuB_N6npaH_tGfUT7yFKKS64I9vbzE/edit#slide=id.g3cef0a6f7b_0_432). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
+* [Tutorial Slides containing screenshots (Sequencing Model 2)](https://docs.google.com/presentation/d/1skkjqLZAbjp6Q2Vcws5tamU-1KBLovof8WFfCjq1UAQ). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
 * [Video of Webinar from 7/11/2018 (1 hour, 5 min), Sequencing Model 2](https://www.youtube.com/watch?v=HiWwYXLWk8Y&feature=youtu.be). Most content is applicable to the latest model except: 1) Replicates should be used for bulk and single cell RNA, and 2) Single Cell Metrics is attached to Replicate instead of Experiment.
 
 ## Updates to the unify replicate and biosample metadata
