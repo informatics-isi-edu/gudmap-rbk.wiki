@@ -10,7 +10,7 @@ This page provides instructions for citing data by submitting Data Collections t
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 We also have the following training materials available:
-* [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-02082018-data_submission_workshop-collections.pptx)
+* [Webinar Slides](https://docs.google.com/presentation/d/1cJBcdiuF67ze1qMSIOykghA569t8gdcALPRR22C5R7s/edit?usp=sharing)
 * [Webinar Replay 02/08/2018 (17:06)](https://youtu.be/OCHq4GwzEFc)
 
 <a name="overview"/>
