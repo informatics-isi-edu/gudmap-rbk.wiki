@@ -1,4 +1,4 @@
-<!-- uncomment when generating PDF in Atom 
+<!-- uncomment when generating PDF in Atom
 # Submitting Cell Lines
 -->
 <!-- comment out when generating PDF in Atom -->
@@ -9,7 +9,9 @@ This page provides instructions for submitting cell lines to the GUDMAP/RBK Data
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
 We also have the following training materials available:
+<!--
 * [Webinar Slides](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/slides/GUDMAP-RBK-02082018-data_submission_workshop-collections.pptx)
+-->
 * [Webinar Replay 02/08/2018 (17:06)](https://youtu.be/OCHq4GwzEFc)
 
 <a name="overview"/>
@@ -30,29 +32,29 @@ From anywhere within the GUDMAP/RBK data repository, go to the top navigation ba
 
 ![Form to create the base record](wiki_images/submitting-data/cell-lines-base-create.png)
 
-Tip: Enter as many fields as you can. The more fields you enter, the more details are available in the filter sidebar for users to search by. 
+Tip: Enter as many fields as you can. The more fields you enter, the more details are available in the filter sidebar for users to search by.
 
 All of the available fields are listed below and required fields are in **bold**:
 
-* **Name**	
+* **Name**
 * Gene
-* Genotype	
-* Source Line	
-* **Parental Line**	
-* Reporter Category	
-* Donor Status	
-* Sex	
-* Organism	
-* Cell Line Type	
-* Reprogramming Method Reference	
-* Targeting Approach	
-* Reporter	
-* Cas9 Protospacer	
-* Pluripotency	
-* Karyotype	
+* Genotype
+* Source Line
+* **Parental Line**
+* Reporter Category
+* Donor Status
+* Sex
+* Organism
+* Cell Line Type
+* Reprogramming Method Reference
+* Targeting Approach
+* Reporter
+* Cas9 Protospacer
+* Pluripotency
+* Karyotype
 * Karyotype File	(Upload file)
 * **Principal Investigator** - Note: Add the PI for your project. When you click the field, a modal window will open. If the name of your PI is not available, add them using "+" sign (Create new record) button.
-* **Consortium**	
+* **Consortium**
 
 Once you have entered your information, scroll back up to the top of the page and click "Submit". Your base record is now created.
 
@@ -66,13 +68,13 @@ Click the `Add` link to the right of the table.
 
 ![Add Cell Type](wiki_images/submitting-data/cell-lines-types-add.png)
 
-A new browser tab will open with the Create Record form. 
+A new browser tab will open with the Create Record form.
 
 ![Form to create the cell type](wiki_images/submitting-data/cell-lines-types-create.png)
 
 In the form, choose values for the following fields:
 
-* Kidney Lineage 
+* Kidney Lineage
 * Cell Type
 
 If the value you need is not available, you can add it using the "+" plus sign button.
@@ -85,13 +87,13 @@ There are three types of validation asset records that you may link to this reco
 
 ![Add Validation asset record](wiki_images/submitting-data/cell-lines-validation-add.png)
 
-A new browser tab will open with the Create Record form (using Pluripotency Validation Asset as an example). 
+A new browser tab will open with the Create Record form (using Pluripotency Validation Asset as an example).
 
 ![Create Validation asset record](wiki_images/submitting-data/cell-lines-validation-create.png)
 
 In the form, enter the following fields.
 
-* Validation Asset	
+* Validation Asset
 * Asset Type	- Choose "microscopy" or "array".
 
 Note that the last field is _Curation Status_. This field should be set initially to "Biocurator Review". Don't change this value. The biocurator will review this record and make sure it's correct.
@@ -104,14 +106,14 @@ Towards the bottom of the page, you'll find the Reporter Vector Map section. Cli
 
 ![Add vector map record](wiki_images/submitting-data/cell-lines-vector-map-add.png)
 
-A new browser tab opens with the Create Record form. 
+A new browser tab opens with the Create Record form.
 
 ![Create vector map record](wiki_images/submitting-data/cell-lines-vector-map-create.png)
 
 Select values for the following fields:
 
 * Vector Map - If the system does not already include the Vector Map you need, use the "+" button to create a new value and then select it.
-* Map Type	
+* Map Type
 
 Note that the last field is _Curation Status_. This field should be set initially to "Biocurator Review". Don't change this value. The biocurator will review this record and make sure it's correct.
 
@@ -132,23 +134,23 @@ The following are all of the fields available. Required fields are in **bold**.
 * **Name**
 * Organism
 * Cell Line Type
-* Transient Modification	
-* Donor Ethnicity	
-* Donor Stage	
-* Donor Sex	
-* Donor Age	
-* Pluripotency	
-* Germ Layer Staining	
-* Sequenced	
-* Tissue	
-* Organ	
-* Reference Source	
-* Precursor Cell Name	
-* Passage Number	
-* Cell Line Made At	
-* Kidney Organoids Status	
+* Transient Modification
+* Donor Ethnicity
+* Donor Stage
+* Donor Sex
+* Donor Age
+* Pluripotency
+* Germ Layer Staining
+* Sequenced
+* Tissue
+* Organ
+* Reference Source
+* Precursor Cell Name
+* Passage Number
+* Cell Line Made At
+* Kidney Organoids Status
 * Comments - Optional text box if you want to add additional information.
-* **Principal Investigator** - Note: Add the PI for your project. When you click the field, a modal window will open. If the name of your PI is not available, add them using "+" sign (Create new record) button.	
+* **Principal Investigator** - Note: Add the PI for your project. When you click the field, a modal window will open. If the name of your PI is not available, add them using "+" sign (Create new record) button.
 * **Consortium**
 
-When you are finished, click the "Submit" button at the top of the page. 
+When you are finished, click the "Submit" button at the top of the page.

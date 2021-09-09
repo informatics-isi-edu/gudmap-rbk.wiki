@@ -1,4 +1,6 @@
-Approved curation workflow for both GUDMAP and RBK.
+This page describes the approved curation workflow for both GUDMAP and RBK data submissions.
+
+* [Tutorial slides](https://docs.google.com/presentation/d/1KPkiTwhDhJ73hr7A6mlKc-1bN27--4SxsHntloXc7Qg/edit?usp=sharing)
 
 ![diagram of Curation Workflow](wiki_images/submitting-data/curation-workflow-v2.png)
 
