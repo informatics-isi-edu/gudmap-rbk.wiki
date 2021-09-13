@@ -257,7 +257,7 @@ You can also click the Images icon in the formatting toolbar and paste the URL i
 
 ## 7. Reviewing and Submitting Protocols 
 
-**Note: By the hard launch of the new GUDMAP site in April, there will be dashboards and email notifications to make this process more straightforward. In the meantime, here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
+**Note: Here is how a project's PI or designated reviewer can find their project's data with a Curation Status of "PI Review"**
 
 * Make sure you are logged in.
 
@@ -267,7 +267,7 @@ You can also click the Images icon in the formatting toolbar and paste the URL i
 
 * In the faceting sidebar, scroll to **Principal Investigator** and choose your project's PI. Now you should see the data you need to review.
 
-* When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)).
+* When your record is approved internally, change _Curation Status_ to _Submitted_ to send it to the Hub (click here for the full [Curation Workflow](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)). It's a good idea to also send email to the Hub to let them know your protocol has been submitted (help@gudmap.org or help@rebuildingakidney.org).
 
 
 <div class="page-break"></div>
