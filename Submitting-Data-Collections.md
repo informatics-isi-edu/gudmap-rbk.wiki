@@ -9,6 +9,8 @@ This page provides instructions for citing data by submitting Data Collections t
 
 If you have any questions or feedback, please send them to your consortium's help email: [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org)
 
+**If you are creating a Collection for an upcoming paper, please make sure you are citing it correctly!** You may find citation instructions here: https://www.rebuildingakidney.org/about/usage.html#citing-data-associated-with-a-publication
+
 We also have the following training materials available:
 * [Webinar Slides](https://docs.google.com/presentation/d/1cJBcdiuF67ze1qMSIOykghA569t8gdcALPRR22C5R7s/edit?usp=sharing)
 * [Webinar Replay 02/08/2018 (17:06)](https://youtu.be/OCHq4GwzEFc)
