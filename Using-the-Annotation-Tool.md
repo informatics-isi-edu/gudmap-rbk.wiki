@@ -2,7 +2,7 @@ This capability allows GUDMAP/RBK members to annotate imaging data to visually i
 
 We offer two paths for annotation: online from your web browser or offline via a third-party tool called [QuPath](https://qupath.github.io/).
 
-# Online annotation in the Data Browser
+## Online annotation in the Data Browser
 
 Scroll down for more specific directions with screenshots. In general, members with editing rights can log in, then:
 * Navigate to the image of choice (click the "View Details" icon)
@@ -19,12 +19,11 @@ Then set the required fields: *Curation Status, Principal Investigator and Conso
 
 Note about "Curation Status": The default "In Preparation" will keep it hidden in Draft mode while you complete your work. When you’re ready, choose "Submitted" for a brief review via the Hub. You also have the option to go ahead and choose “Released” for public access.
 
-# Offline annotation with QuPath
+## Offline annotation with QuPath
 
  [QuPath](https://qupath.github.io/) is a useful tool to use for more complex annotations or if you just prefer to work offline. Now you can take your image (or download one from the GUDMAP/RBK repository), annotate it in QuPath (with x, y, z caveats) and then upload it back to the website where it will be available for viewing by the public along with the original file.
 
-
-# How to Annotate an Image
+## How to Annotate an Image
 
 * [Add a new Annotation](#add-a-new-annotation)
 
