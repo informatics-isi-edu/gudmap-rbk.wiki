@@ -70,3 +70,5 @@ The intent is that we will programmatically show and hide the region that is in 
         * For this same group/layer, please add an image map via Attributes (use the "Polygon" shape) and set the URL to a hashtag (#).
 
         * Example: If you are illustrating the metanephros of the kidney in one file, where the "cap mesenchyme" region is represented, create a group around the relevant layers of the active version and begin the name with: **EMAPA:27621** (After the idea, you can add a space and then add the name to help make it easier to identify which region it represents).
+
+*Cris Williams, 12-07-2021*
