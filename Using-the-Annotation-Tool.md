@@ -4,27 +4,27 @@ We offer two paths for annotation: online from your web browser or offline via a
 
 # Online annotation in the Data Browser
 
-Members with editing rights can log in, navigate to the image of choice (click the "View Details" icon), scroll down to the large image viewer and click the “Show Annotation” button to open the Annotations interface. 
-
-Log in, navigate to the desired image page and scroll down to the large image viewer. If you do not see the annotations interface, click the "Show Annotations" button.
-
-Click the "New" button to start a new annotation. Choose the anatomical region from the “Anatomy” field, then use the drawing tools in the blue bar to the left of the image and outline the region(s) of interest. 
+Scroll down for more specific directions with screenshots. In general, members with editing rights can log in, then:
+* Navigate to the image of choice (click the "View Details" icon)
+* Scroll down to the large image viewer.
+* Click the “Show Annotation” button to open the Annotations interface. 
+* Click the "New" button to start a new annotation. 
+* Choose the anatomical region from the “Anatomy” field, then use the drawing tools in the blue bar to the left of the image and outline the region(s) of interest. 
 
 NOTE: If the anatomical region you want to annotate already exists, but there are additional annotations you want to make, make sure to edit the existing annotation (click the pencil/Edit icon) instead of starting a new one. This ensures they all use the same color (for identification purposes). 
 
 A "Comments" field allows you to enter more information about your annotation, which you can format for readability.
 
-Then set the required fields: Curation Status, Principal Investigator and Consortium.
+Then set the required fields: *Curation Status, Principal Investigator and Consortium*.
 
 Note about "Curation Status": The default "In Preparation" will keep it hidden in Draft mode while you complete your work. When you’re ready, choose "Submitted" for a brief review via the Hub. You also have the option to go ahead and choose “Released” for public access.
 
 # Offline annotation with QuPath
 
- [QuPath](https://qupath.github.io/) allows you to yadda yadda. Good for more complex annotations or if you just prefer to work offline. Now you can take your image (or download one from the GUDMAP/RBK repository), annotate it in QuPath (with x, y, z caveats) and then upload it back to the website where it will be available for viewing by the public along with the original file.
+ [QuPath](https://qupath.github.io/) is a useful tool to use for more complex annotations or if you just prefer to work offline. Now you can take your image (or download one from the GUDMAP/RBK repository), annotate it in QuPath (with x, y, z caveats) and then upload it back to the website where it will be available for viewing by the public along with the original file.
 
-Markdown from viewer help on annotator:
 
-## How to Annotate an Image
+# How to Annotate an Image
 
 * [Add a new Annotation](#add-a-new-annotation)
 
