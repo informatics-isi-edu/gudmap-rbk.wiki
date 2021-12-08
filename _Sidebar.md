@@ -19,7 +19,8 @@
 * [Single Cell Visualization Files](Submitting-Single-Cell-Visualization-Files)
 * [Specimens](Submitting-Specimen-Data)
 * [Bulk uploading image files](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Bulk-uploading-image-files)
-* [Bulk uploading Specimen data (DRAFT)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV)
+* [Bulk uploading Specimen data from a file(DRAFT)](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Adding-specimen-records-from-a-spreadsheet-or-CSV)
+* [Annotating images](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Using-the-Annotation-Tool)
 * [Color palette for image annotation](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Color-palette-for-annotating-histological-images)
 
 # Data Submission Process
