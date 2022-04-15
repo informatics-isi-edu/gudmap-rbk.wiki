@@ -164,7 +164,7 @@ Search through existing entries to find the best possible fit. But if you cannot
 
 This section may be used for adding images to your protocol but is also useful for videos or other supplemental files.
 
-To embed image files in your protocol: add the file to the Attachments section, copy the link and then embed it where desired in the base protocol.
+To embed image files in your protocol: add the file to the Attachments section, copy the link and then embed it where desired in the base protocol. **Important: You may only embed image files in .jpg or .png format.**
 
 * Scroll to the *Attachments* section and click **Add records**.
 
@@ -174,7 +174,7 @@ To embed image files in your protocol: add the file to the Attachments section, 
 
     * Click Save
 
-* Embed Image: Note you can only embed an image file. For video files, you may only add a link to the URI for the figure (for information on how to add a link, see [Formatting with Markdown](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Formatting-with-Markdown)).
+* Embed Image: Note you can only embed an image file (in .jpg or .png format). For video files, you may only add a link to the URI for the figure (for information on how to add a link, see [Formatting with Markdown](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Formatting-with-Markdown)).
 
     * In the record you just added, copy the *URI* field (the link to the image on our system).
 
