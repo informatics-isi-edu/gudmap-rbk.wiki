@@ -74,7 +74,7 @@ You can find more details about this process at [Accessing GUDMAP and RBK Resour
     * _In Preparation_ (still drafting), 
     * _PI Review_ (ready for internal approval), or 
     * _Submitted_ (ready for Hub review). Your data will **not** be viewable publicly until approved for _Release_ by the Hub. [For a complete description of the Curation Process, click here.](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Curation-Workflow)
-
+* We encourage you to fill out the _Anticipated Results_ field in your protocol to help users know if it worked as intended.
 * When finished, scroll back to the top of the page and click _Submit Data_.
 
 <div class="page-break"></div>
