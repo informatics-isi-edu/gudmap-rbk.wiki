@@ -148,6 +148,9 @@ Note that the following fields are required:
 
 * *Curation Status*: Use **In Preparation** while drafting, but when ready, click **Submit**. Cris from the Hub will review and approve.
 
+**We encourage you to include *Anticipated Results* in their protocol to help users know if the protocol worked as intended.**
+
+
 ### Link records for Subject, Keyword, and Authors (Required)
 
 On the Protocol record you just created, scroll down to each of the following sections and click **Link records** to add at least one of each (but you can add as many as applicable):
