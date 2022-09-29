@@ -148,7 +148,7 @@ Note that the following fields are required:
 
 * *Curation Status*: Use **In Preparation** while drafting, but when ready, click **Submit**. Cris from the Hub will review and approve.
 
-**We encourage you to include *Anticipated Results* in their protocol to help users know if the protocol worked as intended.**
+**We encourage you to include *Anticipated Results* in your protocol to help users know if it worked as intended.**
 
 
 ### Link records for Subject, Keyword, and Authors (Required)
