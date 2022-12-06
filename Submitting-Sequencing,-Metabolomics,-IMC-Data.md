@@ -4,7 +4,7 @@
 <!-- comment out when generating PDF in Atom -->
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data.pdf)**
 
-
+<!-- This needs total update 
 Table of contents:
 * [Submitting sequencing data](#submitting-sequencing-data-rna-seq-chip-seq-atac-seq-scrna-seq)
   1. [Join the kidney-writers group](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#1-join-the-kidney-writers-group)
@@ -14,6 +14,7 @@ Table of contents:
   5. [Export for GEO submission](#5-export-for-geo-submission)
 * [Submission Dashboard](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#data-submission-dashboard)
 * [FAQ](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data/#frequently-asked-questions)
+-->
 
 Related Material:
 * [Tutorial slides containing screenshots (Sequencing Model V3---latest)](https://docs.google.com/presentation/d/1Ayg8or0c0bO_5D4Z3lpYughXfqkBRWF7USIbzx_J3io)
