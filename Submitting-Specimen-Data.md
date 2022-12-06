@@ -46,7 +46,7 @@ Once you create this, then you’ll add the Specimen data (ie, upload image file
 
 Make sure you are logged in.
 
-1. Go to a _Specimen_ data page and log in: _Search > Gene Expression > Specimens_ or [use this link](https://www.rebuildingakidney.org/chaise/recordset/#2/Gene_Expression:Specimen@sort(RCT::desc::,Stage_Ordinal,RID)).
+1. Go to a _Specimen_ data page and log in: _Search > Gene Expression > Specimens_ or [use this link](https://www.atlas-d2k.org/chaise/recordset/#2/Gene_Expression:Specimen@sort(RCT::desc::,Stage_Ordinal,RID)).
 
 2. Log in and then click + **Create** in the header.
 
