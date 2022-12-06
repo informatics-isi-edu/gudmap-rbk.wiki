@@ -1,8 +1,9 @@
 <!-- uncomment when generating PDF in Atom
 # Submitting Sequencing Data
 -->
-<!-- comment out when generating PDF in Atom -->
+<!-- comment out when generating PDF in Atom - needs updating
 **[PDF version](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Sequencing-Data.pdf)**
+-->
 
 <!-- This needs total update 
 Table of contents:
