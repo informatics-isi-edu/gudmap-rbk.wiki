@@ -28,10 +28,10 @@ The data model has been updated on 02/01/2019 to unify the replicate and biosamp
 
 ## Submitting sequencing data (RNA-Seq, ChIP-Seq, ATAC-Seq, scRNA-seq)
 
-### 1. Join the `kidney-writers` group.
-* Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about).
-* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts.
-* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Accessing-GUDMAP-and-RBK-Resources). If you have _any_ problems, please email [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
+### 1. Join the Globus group
+* Click the link according to your consortium: [gudmap-writers](https://app.globus.org/groups/3fdf9a4b-6219-11ed-9869-776b7a2f040e/about) or [rbk-writers](https://app.globus.org/groups/6bc69f77-6216-11ed-a6fc-ad4deb8212bc/about)
+* If you have never used Globus before, choose your method for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts.
+* If you have _any_ problems, please email [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org) or [help@gudmap.org](mailto:help@gudmap.org).
 
 ### 2. Sequencing data model
 
@@ -48,7 +48,7 @@ A **Study** describes high-level objectives and overall design of the experiment
 
 ### 3. Create metadata associated with bio-samples and sequencing assays using data explorer
 
-* [Create **specimens**](https://www.gudmap.org/chaise/recordedit/#2/Gene_Expression:Specimen?pcid=static/wiki) for each biological replicates involved in the study. Fill in the detail in the `Specimen` form. Provide as much information as you can related to your bio-samples. A `Specimen` record is needed for each biological replicate. A specimen record has an `Internal ID` field that you can use to keep track of different samples; this ID might be handy when you choose a `Specimen` to associate with a `Replicate` later. Note that the plus sign at the upper right corner of the `Specimen` record entry page allows you to create many specimen records simultaneously.  [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides more detail on how to create a proper `Specimen` record.
+* [Create **specimens**](https://www.atlas-d2k.org/chaise/recordedit/#2/Gene_Expression:Specimen?pcid=static/wiki) for each biological replicates involved in the study. Fill in the detail in the `Specimen` form. Provide as much information as you can related to your bio-samples. A `Specimen` record is needed for each biological replicate. A specimen record has an `Internal ID` field that you can use to keep track of different samples; this ID might be handy when you choose a `Specimen` to associate with a `Replicate` later. Note that the plus sign at the upper right corner of the `Specimen` record entry page allows you to create many specimen records simultaneously.  [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides more detail on how to create a proper `Specimen` record.
   * After a specimen is created, make sure that `Anatomical Sources`, `Specimen Allele` and `Specimen Mouse Strain Contributing to Specimens` are added (if applicable) by clicking `Add` on top of the corresponding tables. Section 3.1 under [Specimen Data Submission Guide](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Submitting-Specimen-Data) provides short cut on how to assign the same Anatomical Source to multiple specimens.
   * For kidney organoid specimens, specify the age of the organoid (e.g. "Organoid day 10") in the `Chronological Age` field, and the cell line name (e.g. BJFF6) in the Specimen's `Cell Line` field. Please choose "kidney organoid" as well as "hIPSC" or "hESC" as anatomical sources.
 * [Create **studies**](https://www.rebuildingakidney.org/chaise/recordedit/#2/RNASeq:Study). Fill in the detail in the `Study` form. Please make sure to fill in all the mandatory fields including `Summary` and `Overall Design` of the study. Hover over the field names on that left that have dotted lines underneath for description of the fields. Once all the fields are filled in, click submit to create a study.  
@@ -139,7 +139,7 @@ where
 
 **Example 1:**
 
-If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW).
+If you have a study called "NPC_stability" with experiments "mNPC_RNA" and "mNPC_ATAC", you'd create two folders `deriva/Seq/NPC_stability/mNPC_RNA` and `deriva/Seq/NPC_stability/mNPC_ATAC` (on Windows, the paths would be `deriva\Seq\NPC_stability\mNPC_RNA` and `deriva\Seq\NPC_stability\mNPC_ATAC`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "mNPC_RNA" and use the Replicate _RID_ to name the files in the experiment "mNPC_ATAC". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the NPC_stability Study](https://www.atlas-d2k.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GW).
 
 ```
 $userid
@@ -163,7 +163,7 @@ $userid
 ```
 
 **Example 2:**
-If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.gudmap.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT).
+If you have a single-cell RNA study called "mouse_SC_RNASeq" with experiments "m1_e11_cortex" and "m2_p0_cortex", you'd create two folders `deriva/scRNASeq/mouse_SC_RNASeq/m1_e11_cortex` and `deriva/scRNASeq/m2_p0_cortex` (on Windows, the paths would be `deriva\scRNASeq\mouse_SC_RNASeq\m1_e11_cortex` and `deriva\scRNASeq\m2_p0_cortex`). All the sequencing files are then placed into the respective experiment folders. In the example below, we use _Biological Replicate Number_ and _Technical Replicate Number_ to name the files in experiment "m1_e11_cortex" and use the Single Cell Metrics _RID_ to name the files in the experiment "m2_p0_cortex". Both file naming conventions will be accepted by the client tool. See actual examples of metadata and files in [the mouse_SC_RNASeq Study](https://www.atlas-d2k.org/chaise/record/#2/RNASeq:Study/RID=Q-Y4GT).
 
 ```
 $userid
@@ -227,7 +227,7 @@ Follow the directions for [Uploading files via Deriva client tools](https://gith
 Once you've created your sequencing study and uploaded your data, you can then export to a file for submission to GEO. See the [Exporting to submit to GEO](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data#4-exporting-to-submit-to-geo-for-data-submitters) section of the [Exporting Data page](https://github.com/informatics-isi-edu/gudmap-rbk/wiki/Exporting-Data).
 
 ## Data Submission Dashboard
-The [monthly data submission dashboard](https://www.gudmap.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser.
+The [monthly data submission dashboard](https://www.atlas-d2k.org/chaise/recordset/#2/Dashboard:Monthly_Submission_Dashboard) is available on the GUDMAP/RBK data browser.
 
 ![Monthly Submission Dashboard](wiki_images/Dashboard.png)
 
