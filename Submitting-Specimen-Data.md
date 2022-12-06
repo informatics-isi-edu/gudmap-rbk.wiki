@@ -20,7 +20,7 @@ The following are the basic steps you’ll take to add specimen and imaging data
 
 The following are the minimum requirements:
 
-1. [Join (if you haven’t already) the `kidney-writers` access group.](#1-join-the-kidney-writers-group)
+1. [Join (if you haven’t already) the Globus group for your consortium.](#1-join-the-Globus-group)
 2. [Create a **Specimen** record](#2-create-a-specimen-record) for each unit of tissue used in an experiment - this is the base metadata record that all related data and tables will link to.
 3. Add an [**Anatomical Source**](#3-add-the-anatomical-source) - this is a metadata field that indicates the anatomical region appearing on the slide as a whole.
 4. [Add at least one imaging data record](#4-add-at-least-one-imaging-data-record). You can also [batch add images/videos](#batch-add-image-records) in the browser or [use our client tools to do a bulk upload](Bulk-uploading-image-files).
@@ -32,16 +32,11 @@ The following are the minimum requirements:
 
 Here are the details for each step.
 
-## 1. Join the kidney-writers group.
+## 1. Join the Globus group.
 
-* Join the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) by [clicking on this link](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about). Note: We use Globus for authentication.
-
-* When you click the [kidney-writers group](https://app.globus.org/groups/af0b4010-5b75-11e6-9575-22000aef184d/about) link, if you have never used Globus before, you will be given various choices for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID.
-We recommend using an existing credential if that is available.
-
-* For detailed instruction on how to join different GUDMAP/RBK group, visit [Accessing GUDMAP and RBK Resources](Accessing-GUDMAP-and-RBK-Resources). If you have *any* problems, please email [help@gudmap.org](mailto:help@gudmap.org) or [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org).
-
-NOTE: We only use Globus for authentication, not for file or data management. Once you are a member of the group, you will perform your data submission on the GUDMAP or RBK website.
+* Click the link according to your consortium: [gudmap-writers](https://app.globus.org/groups/3fdf9a4b-6219-11ed-9869-776b7a2f040e/about) or [rbk-writers](https://app.globus.org/groups/6bc69f77-6216-11ed-a6fc-ad4deb8212bc/about)
+* If you have never used Globus before, choose your method for logging in: via existing credentials (your institution, Google, or ORCID ID) or by creating a new Globus ID. We recommend using an existing credential if that is available. If you decide to use a login with an email different from the one we invited you with - Globus may ask you to link the two emails/accounts.
+* If you have _any_ problems, please email [help@rebuildingakidney.org](mailto:help@rebuildingakidney.org) or [help@gudmap.org](mailto:help@gudmap.org).
 
 ## 2. Create a **Specimen** record
 
