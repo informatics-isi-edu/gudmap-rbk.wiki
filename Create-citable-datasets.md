@@ -1,3 +1,5 @@
+**This page needs to be updated to reflect atlas-d2k.org updates - but the general instructions still apply.**
+
 Create citable datasets or data collections promotes **FAIR**ness (i.e. data that is **F**indable, **A**ccessible, **I**nteroperable, and **R**eusable), which is one of the overarching goals of NIH. GUDMAP/RBK provides a mechanism to support citable data collection especially for your up-coming/recent publications. Here is the instruction. 
 
 ### 1. Create a citable collection in the GUDMAP/RBK site ###
